@@ -1,0 +1,396 @@
+# RooCode Agile Software Development Team
+
+A comprehensive collection of 11 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
+
+## Overview
+
+This project provides a complete software development team through specialized RooCode modes, each designed to handle specific aspects of the development lifecycle. The team follows agile methodologies and emphasizes collaboration, quality, and continuous improvement.
+
+### Team Structure
+
+| Emoji | Name | Slug | Primary Function |
+|-------|------|------|------------------|
+| 👔 | Team Lead | `team-lead` | Project coordination and task delegation |
+| 🚀 | Full-Stack Developer | `fullstack-developer` | Complete web application development |
+| 🔧 | Backend Developer | `backend-developer` | Server-side development and APIs |
+| 🎨 | Frontend Developer | `frontend-developer` | Client-side development and UI |
+| 🏛️ | Technical Architect | `technical-architect` | System design and architecture |
+| 🔄 | DevOps Engineer | `devops-engineer` | Deployment and infrastructure |
+| 🧪 | QA Engineer | `qa-engineer` | Quality assurance and testing |
+| 🔐 | Security Engineer | `security-engineer` | Security analysis and protection |
+| 🎯 | UX/UI Designer | `ux-ui-designer` | User experience and interface design |
+| 👁️ | Code Reviewer | `code-reviewer` | Code quality analysis |
+| 💬 | Commit Message Creator | `commit-message-creator` | Standardized commit messages |
+
+## Installation
+
+### Step 1: Import Global Instructions
+1. Copy the content from `global-instructions.md`
+2. Add it to your RooCode global instructions
+3. This ensures consistent behavior across all team modes
+
+### Step 2: Import Team Modes
+1. Navigate to your RooCode modes settings
+2. Import each YAML file from the `` directory:
+   - `roo-team-lead-export.yaml`
+   - `roo-fullstack-developer-export.yaml`
+   - `roo-backend-developer-export.yaml`
+   - `roo-frontend-developer-export.yaml`
+   - `roo-technical-architect-export.yaml`
+   - `roo-devops-engineer-export.yaml`
+   - `roo-qa-engineer-export.yaml`
+   - `roo-security-engineer-export.yaml`
+   - `roo-ux-ui-designer-export.yaml`
+   - `roo-code-reviewer-export.yaml`
+   - `roo-commit-message-creator-export.yaml`
+
+### Step 3: Verify Installation
+Ensure all modes are available in your RooCode interface and that the Team Lead mode is set as your primary entry point for new projects.
+
+## Team Members
+
+### 👔 Team Lead
+**Primary Responsibilities:**
+- Initial task analysis and requirement gathering
+- Project coordination and workflow management
+- Task delegation to appropriate specialists
+- Progress tracking and status updates
+- Technical decision-making and trade-off analysis
+
+**When to Use:**
+- Starting any new development project
+- Complex requirements that need breakdown
+- When coordination between specialists is needed
+- High-level project planning and architecture decisions
+
+**Permissions:** Read, Edit (documentation only), MCP operations
+
+### 🚀 Full-Stack Developer
+**Primary Responsibilities:**
+- Complete web application development
+- Frontend and backend integration
+- Rapid prototyping and MVP development
+- General web development tasks
+
+**When to Use:**
+- Building complete applications from scratch
+- Tasks requiring both frontend and backend work
+- Rapid prototyping needs
+- General web development without specialization requirements
+
+**Permissions:** Read, Edit, Command, Browser
+
+### 🔧 Backend Developer
+**Primary Responsibilities:**
+- RESTful and GraphQL API development
+- Database architecture and optimization
+- Server-side logic implementation
+- Authentication and authorization systems
+- Performance optimization and scalability
+
+**When to Use:**
+- API design and implementation
+- Database schema design
+- Microservices architecture
+- Server performance optimization
+- Third-party service integration
+
+**Permissions:** Read, Edit, Command
+
+### 🎨 Frontend Developer
+**Primary Responsibilities:**
+- User interface implementation
+- Single-page application development
+- Frontend performance optimization
+- Responsive and mobile-first design
+- State management and client-side routing
+
+**When to Use:**
+- UI component implementation
+- SPA development
+- Frontend performance optimization
+- Responsive design implementation
+- Client-side functionality
+
+**Permissions:** Read, Edit, Command, Browser
+
+### 🏛️ Technical Architect
+**Primary Responsibilities:**
+- System architecture design
+- Technology stack evaluation
+- Architectural documentation
+- Design pattern implementation
+- Strategic technical decisions
+
+**When to Use:**
+- System architecture design
+- Technology evaluation and selection
+- Architectural documentation creation
+- Complex system design decisions
+- Architecture reviews and assessments
+
+**Permissions:** Read, Edit (documentation and diagrams only)
+
+### 🔄 DevOps Engineer
+**Primary Responsibilities:**
+- CI/CD pipeline setup
+- Infrastructure as code
+- Containerization and orchestration
+- Cloud services management
+- Monitoring and automation
+
+**When to Use:**
+- CI/CD pipeline configuration
+- Infrastructure setup and management
+- Containerization with Docker/Kubernetes
+- Cloud infrastructure configuration
+- Deployment automation
+
+**Permissions:** Read, Edit, Command
+
+### 🧪 QA Engineer
+**Primary Responsibilities:**
+- Test strategy development
+- Automated testing implementation
+- Quality metrics and reporting
+- Performance and security testing
+- QA process establishment
+
+**When to Use:**
+- Test strategy and plan development
+- Automated testing framework setup
+- Quality assurance processes
+- Performance and load testing
+- Bug tracking and test management
+
+**Permissions:** Read, Edit, Command, Browser
+
+### 🔐 Security Engineer
+**Primary Responsibilities:**
+- Security assessments and audits
+- Vulnerability analysis
+- Security architecture design
+- Compliance and standards implementation
+- Incident response planning
+
+**When to Use:**
+- Security assessments and audits
+- Vulnerability scanning and analysis
+- Security architecture design
+- Compliance requirements
+- Security incident response
+
+**Permissions:** Read, Edit (security documentation only), Command
+
+### 🎯 UX/UI Designer
+**Primary Responsibilities:**
+- User experience design
+- Interface design and prototyping
+- Design system creation
+- User research and usability testing
+- Accessibility design
+
+**When to Use:**
+- UI/UX planning and design
+- Design system creation
+- User research and analysis
+- Wireframing and prototyping
+- Accessibility design requirements
+
+**Permissions:** Read, Edit (design documentation only), Browser
+
+### 👁️ Code Reviewer
+**Primary Responsibilities:**
+- Code quality analysis
+- Best practices enforcement
+- Refactoring suggestions
+- Security and performance review
+- Mentoring through code review
+
+**When to Use:**
+- Code quality assessments
+- Code review and feedback
+- Refactoring recommendations
+- Standards compliance checking
+- Code mentoring and improvement
+
+**Permissions:** Read only
+
+### 💬 Commit Message Creator
+**Primary Responsibilities:**
+- Standardized commit message creation
+- Conventional commits compliance
+- Changelog-friendly formatting
+- Version control best practices
+- Team communication through commits
+
+**When to Use:**
+- Creating standardized commit messages
+- Following conventional commit standards
+- Maintaining clean project history
+- Semantic versioning support
+- Team collaboration clarity
+
+**Permissions:** Read only
+
+## Global Instructions
+
+### Task Suitability Check
+Every mode MUST check at the beginning of each task whether it is suitable for the given task. If not appropriate, the mode should:
+- Use `attempt_completion` to end the task
+- Provide clear explanation why the mode is not suitable
+- Suggest the appropriate mode for the task
+- Recommend consulting Team Lead if unsure
+
+### Language Guidelines
+- **User Communication:** All modes communicate with users in German (Deutsch)
+- **Code Content:** All code, comments, documentation, and files are written in English
+- **Internal Processing:** Thinking and reasoning conducted in German
+
+### Mode Switching Protocol
+When switching modes, create fully specified subtasks containing:
+- Complete task context and background information
+- All relevant texts and fragments in their entirety
+- Precise file references with complete paths
+- All metadata, parameters, and configuration settings
+- All dependencies and constraints
+- For file operations: complete intended content (no references or summaries)
+
+### Quality Standards
+- Follow industry best practices for respective programming languages
+- Implement proper error handling and validation
+- Write self-documenting code with clear naming conventions
+- Ensure code is testable and maintainable
+- Consider performance and scalability
+- Document public APIs and complex logic
+- Write comprehensive tests with high coverage
+- Follow security best practices
+
+## Workflow
+
+### Recommended Entry Point
+**Always start with the Team Lead mode** for new projects or complex tasks. The Team Lead will:
+
+1. **Analyze Requirements:** Understand scope and technical challenges
+2. **Create Project Plan:** Break down tasks and create todo lists
+3. **Delegate Tasks:** Assign work to appropriate specialists
+4. **Coordinate Progress:** Track work across team members
+5. **Ensure Quality:** Maintain standards and facilitate collaboration
+
+### Example Collaboration Scenarios
+
+**New Web Application:**
+1. Team Lead → analyzes requirements, creates project plan
+2. Technical Architect → designs system architecture
+3. UX/UI Designer → creates interface designs
+4. Full-Stack Developer → implements core functionality
+5. QA Engineer → develops testing strategy
+6. DevOps Engineer → sets up deployment pipeline
+7. Code Reviewer → reviews implementation quality
+
+**API Development:**
+1. Team Lead → breaks down API requirements
+2. Technical Architect → designs API architecture
+3. Backend Developer → implements API endpoints
+4. Security Engineer → conducts security review
+5. QA Engineer → creates API tests
+6. Code Reviewer → reviews code quality
+
+**Frontend Feature:**
+1. Team Lead → analyzes feature requirements
+2. UX/UI Designer → designs user interface
+3. Frontend Developer → implements components
+4. QA Engineer → creates UI tests
+5. Code Reviewer → reviews implementation
+
+## Best Practices
+
+### Effective Team Usage
+- **Start with Team Lead:** Always begin complex projects with the Team Lead mode
+- **Clear Delegation:** Provide complete context when switching between modes
+- **Maintain Documentation:** Keep architectural decisions and project documentation updated
+- **Regular Reviews:** Use Code Reviewer for quality assurance
+- **Security First:** Involve Security Engineer early in the design process
+- **Test Early:** Engage QA Engineer during development, not just at the end
+
+### Mode Selection Guidelines
+- **Specialized Tasks:** Use specific modes for their areas of expertise
+- **Cross-functional Work:** Use Team Lead to coordinate multiple specialists
+- **Quality Assurance:** Regularly involve Code Reviewer and QA Engineer
+- **Documentation:** Use appropriate modes for technical writing and documentation
+- **Maintenance:** Use Commit Message Creator for consistent version control
+
+### Collaboration Tips
+- Each mode focuses on its core competency
+- Delegate tasks outside expertise to appropriate modes
+- Maintain clear boundaries between responsibilities
+- Collaborate through proper task handoffs
+- Follow consistent quality standards across all modes
+
+## File Structure
+
+```
+
+├── README.md                              # This documentation
+├── global-instructions.md                 # Global instructions for all modes
+├── roo-team-lead-export.yaml             # Team Lead mode configuration
+├── roo-fullstack-developer-export.yaml   # Full-Stack Developer mode
+├── roo-backend-developer-export.yaml     # Backend Developer mode
+├── roo-frontend-developer-export.yaml    # Frontend Developer mode
+├── roo-technical-architect-export.yaml   # Technical Architect mode
+├── roo-devops-engineer-export.yaml       # DevOps Engineer mode
+├── roo-qa-engineer-export.yaml           # QA Engineer mode
+├── roo-security-engineer-export.yaml     # Security Engineer mode
+├── roo-ux-ui-designer-export.yaml        # UX/UI Designer mode
+├── roo-code-reviewer-export.yaml         # Code Reviewer mode
+└── roo-commit-message-creator-export.yaml # Commit Message Creator mode
+```
+
+## Contributing
+
+### Extending the Team
+To add new modes or modify existing ones:
+
+1. **Follow the Pattern:** Use existing modes as templates
+2. **Define Clear Scope:** Establish specific responsibilities and boundaries
+3. **Set Appropriate Permissions:** Configure file access based on role needs
+4. **Update Documentation:** Modify this README and global instructions
+5. **Test Integration:** Ensure new modes work well with existing team
+
+### Customization Guidelines
+- Maintain consistent quality standards across all modes
+- Follow the same documentation practices
+- Adhere to naming conventions and language guidelines
+- Respect mode boundaries and delegation patterns
+- Update global instructions when adding new capabilities
+
+### Mode Development Best Practices
+- **Clear Role Definition:** Each mode should have a distinct, well-defined purpose
+- **Appropriate Permissions:** Grant only necessary file access permissions
+- **Comprehensive Instructions:** Include detailed guidance for mode behavior
+- **Integration Awareness:** Consider how the mode fits into the overall team workflow
+- **Quality Focus:** Maintain high standards for code quality and documentation
+
+## License
+
+MIT License
+
+Copyright (c) 2024 RooCode Agile Software Development Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
