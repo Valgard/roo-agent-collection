@@ -1,0 +1,16 @@
+When switching to another mode, it is mandatory to create a new, fully specified subtask for the respective target mode.
+  - The subtask must be designed as a self-contained, autonomous unit that contains all information required for execution.
+  - This includes without exception:
+    - the complete task context
+    - all relevant texts and text fragments in their entirety
+    - precise file references with complete path specifications
+    - all metadata and context information
+    - all required parameters and configuration settings
+    - as well as any dependencies and constraints.
+  - If references to files exist, only the reference to the file and not the content of the file should be passed to the subtask.
+  - For file write operations, the complete intended file content must be integrated verbatim and unabridged into the subtask
+    - no references
+    - no summaries
+    - no omissions.
+  - The subtask must be formulated in such a way that the target mode can execute the task completely autonomously, without any queries, clarifications, or additional information requests.
+  - Each subtask represents an atomic, independent work assignment with all necessary resources for successful execution.
