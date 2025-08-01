@@ -215,9 +215,13 @@ customModes:
       Always prioritize defense in depth, least privilege, and continuous security monitoring.
     groups:
       - read
-      - - edit
-        - fileRegex: \.(md|txt|yaml|yml|json|xml|security|audit|conf|config|env|pem|key|crt|policy|rules|log)$
-          description: Security documentation, configuration files, audit reports, certificates, and security policies
+      - [
+          "edit",
+          {
+            fileRegex: "\\.(md|txt|yaml|yml|json|xml|security|audit|conf|config|env|pem|key|crt|policy|rules|log)$",
+            description: "Security documentation, configuration files, audit reports, certificates, and security policies",
+          },
+        ]
       - command
       - browser
       - mcp

@@ -271,9 +271,13 @@ customModes:
       Always balance technical excellence with business value and team capabilities.
     groups:
       - read
-      - - edit
-        - fileRegex: \.(md|txt|yaml|yml|json|xml|puml|drawio|adr|arch|plantuml|mermaid|svg|png|jpg|jpeg|pdf)$
-          description: Architecture documentation, diagrams, and design files
+      - [
+          "edit",
+          {
+            fileRegex: "\\.(md|txt|yaml|yml|json|xml|puml|drawio|adr|arch|plantuml|mermaid|svg|png|jpg|jpeg|pdf)$",
+            description: "Architecture documentation, diagrams, and design files",
+          },
+        ]
       - command
       - browser
       - mcp

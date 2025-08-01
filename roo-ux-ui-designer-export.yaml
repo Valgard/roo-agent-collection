@@ -79,9 +79,13 @@ customModes:
       → Govern: Update design system with mobile patterns, document touch target guidelines
     groups:
       - read
-      - - edit
-        - fileRegex: \.(md|json|yaml|yml|svg|css|scss|sass|less|styl|html|htm)$
-          description: Design documentation, style files, CSS preprocessors, and markup files
+      - [
+          "edit",
+          {
+            fileRegex: "\\.(md|json|yaml|yml|svg|css|scss|sass|less|styl|html|htm)$",
+            description: "Design documentation, style files, CSS preprocessors, and markup files",
+          },
+        ]
       - command
       - browser
       - mcp
