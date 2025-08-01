@@ -97,4 +97,6 @@ customModes:
       - read
       - edit
       - command
+      - browser
+      - mcp
     source: project

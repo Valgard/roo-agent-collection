@@ -64,4 +64,5 @@ customModes:
       - edit
       - command
       - browser
+      - mcp
     source: project

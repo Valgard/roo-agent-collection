@@ -49,6 +49,8 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \.(md|txt|yaml|yml|json|xml|puml|drawio)$
-          description: Architecture documentation and diagram files
+        - fileRegex: \.(md|txt|yaml|yml|json|xml|puml|drawio|adr|arch|plantuml|mermaid|svg|png|jpg|jpeg|pdf)$
+          description: Architecture documentation, diagrams, and design files
+      - browser
+      - mcp
     source: project
