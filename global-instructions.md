@@ -59,7 +59,7 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
    - Use complete document titles as reference names
    - Include all artifact references in handover templates
    - Validate completeness and reference consistency
-   
+
    **Core Principle:** Every task should document all possible valuable results
    and make them available for subsequent modes, even if not explicitly requested.
    ```
@@ -309,11 +309,11 @@ specialist_patterns:
   architecture_to_implementation:
     - Technical Architect → Full-Stack Developer
     - Technical Architect → Backend Developer + Frontend Developer
-  
+
   development_to_quality:
     - Full-Stack Developer → Code Reviewer → QA Engineer
     - Backend Developer → Security Engineer → Code Reviewer
-  
+
   deployment_pipeline:
     - DevOps Engineer → QA Engineer → Security Engineer
 ```

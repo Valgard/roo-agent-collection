@@ -157,12 +157,12 @@ Team Lead → Architect → Team Lead → [Complexity Assessment] →
 
 ### Handover Quality Metrics
 
-| Metric | Target Value | Description |
-|--------|--------------|-------------|
-| **Handover Success Rate** | ≥ 95% | Successful task delegations |
-| **Context Completeness** | ≥ 98% | Completeness of context transfer |
-| **Autonomous Execution** | ≥ 90% | Independent execution without queries |
-| **Quality Score** | ≥ 4.5/5.0 | Overall quality of handover results |
+| Metric                    | Target Value | Description                           |
+| ------------------------- | ------------ | ------------------------------------- |
+| **Handover Success Rate** | ≥ 95%        | Successful task delegations           |
+| **Context Completeness**  | ≥ 98%        | Completeness of context transfer      |
+| **Autonomous Execution**  | ≥ 90%        | Independent execution without queries |
+| **Quality Score**         | ≥ 4.5/5.0    | Overall quality of handover results   |
 
 ### Validation Checklist
 
@@ -194,7 +194,7 @@ Before any use of `new_task` or `switch_mode`:
 For all handover processes - **MANDATORY COMPREHENSIVE DOCUMENTATION**:
 
 1. **Complete Artifact Creation:** Create **ALL** possible valuable results as artifacts without categorization
-2. **Proactive Storage:** Store all artifacts in `docs/.ai-artefacts/` with URL-safe filenames  
+2. **Proactive Storage:** Store all artifacts in `docs/.ai-artefacts/` with URL-safe filenames
 3. **Full Referencing:** Use complete document titles as reference names in result templates
 4. **Handover Integration:** Include all artifact references in handover templates
 5. **Quality Assurance:** Validate completeness, title uniqueness and reference consistency
@@ -336,14 +336,14 @@ handover_config:
   quality_threshold: 0.90
   max_context_tokens: 4000
   coordination_mode: "team_lead"
-  
+
   pattern_preferences:
     simple_tasks: "sequential"
     complex_projects: "coordinated_sequential"
     parallel_work: "parallel_coordination"
     decision_driven_workflows: "coordinated_conditional"
     adaptive_requirements: "hybrid_coordinated_sequential_conditional"
-  
+
   advanced_features:
     conditional_logic_engine: enabled
     dynamic_specialist_assignment: true
@@ -371,7 +371,7 @@ pattern_specific_rules:
     - specialist_capability_mapping: comprehensive
     - branch_execution_monitoring: continuous
     - result_integration_validation: mandatory
-  
+
   hybrid_coordinated_sequential_conditional:
     - complexity_assessment_objectivity: enforced
     - dynamic_adaptation_logging: detailed
@@ -391,18 +391,18 @@ advanced_patterns:
         performance_impact: 0.25
         compliance_requirements: 0.20
         resource_availability: 0.20
-      
+
       specialist_assignment_matrix:
         high_security_risk: "security_architect"
         high_performance_impact: "performance_engineer"
         compliance_critical: "compliance_officer"
         standard_requirements: "senior_developer"
-    
+
     coordination_protocols:
       oversight_frequency: "risk_based"
       quality_gate_intensity: "requirement_aligned"
       context_preservation_priority: "maximum"
-  
+
   hybrid_coordinated_sequential_conditional:
     adaptation_engine:
       complexity_assessment_criteria:
@@ -410,13 +410,13 @@ advanced_patterns:
         - business_impact_level
         - timeline_constraints
         - resource_availability
-      
+
       dynamic_workflow_rules:
         - complexity_escalation_triggers
         - specialist_upgrade_conditions
         - quality_gate_enhancement_rules
         - coordination_intensification_thresholds
-    
+
     context_optimization:
       layer_management: "intelligent_pruning"
       relevance_filtering: "ml_enhanced"

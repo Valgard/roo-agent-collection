@@ -245,19 +245,19 @@ decision_matrix:
     target_specialist: "security-architect"
     coordination_frequency: "after_each_milestone"
     quality_standards: "enhanced_security_review"
-  
+
   condition_2:
     criteria: "performance_requirements > standard"
     target_specialist: "performance-engineer"
     coordination_frequency: "continuous_monitoring"
     quality_standards: "performance_benchmarking"
-  
+
   condition_3:
     criteria: "compliance_required == true"
     target_specialist: "compliance-officer"
     coordination_frequency: "regulatory_checkpoints"
     quality_standards: "audit_trail_documentation"
-  
+
   default:
     target_specialist: "senior-developer"
     coordination_frequency: "phase_completion"
@@ -298,24 +298,24 @@ hybrid_workflow:
     - phase_2: {coordinator: "team-lead", decision_point: "complexity_assessment"}
     - phase_3: {coordinator: "team-lead", specialist: "conditional_assignment"}
     - phase_4: {coordinator: "team-lead", review: "adaptive_quality_gate"}
-  
+
   conditional_branches:
     complexity_assessment:
       high_complexity:
         specialist: "senior-developer"
         review_type: "expert_review"
         coordination_frequency: "daily_checkins"
-      
+
       medium_complexity:
         specialist: "mid-level-developer"
         review_type: "peer_review"
         coordination_frequency: "milestone_checkins"
-      
+
       low_complexity:
         specialist: "junior-developer"
         review_type: "standard_review"
         coordination_frequency: "completion_checkin"
-  
+
   quality_adaptation:
     - review_depth: "scales_with_complexity"
     - coordination_overhead: "optimized_for_risk_level"
@@ -346,27 +346,27 @@ handover_validation:
     - original_request_included: true/false
     - completed_work_summarized: true/false
     - current_phase_identified: true/false
-  
+
   task_specification:
     - specific_task_defined: true/false
     - scope_boundaries_clear: true/false
     - success_criteria_measurable: true/false
-  
+
   file_references:
     - primary_files_listed: true/false
     - file_purposes_explained: true/false
     - paths_are_complete: true/false
-  
+
   dependencies_constraints:
     - technical_deps_documented: true/false
     - business_constraints_noted: true/false
     - mode_restrictions_considered: true/false
-  
+
   deliverables:
     - expected_outputs_defined: true/false
     - completion_signal_specified: true/false
     - next_steps_indicated: true/false
-  
+
   autonomy_check:
     - no_external_queries_needed: true/false
     - all_info_for_execution_present: true/false
@@ -381,12 +381,12 @@ quality_metrics:
     - task_completed_successfully: true/false
     - all_deliverables_provided: true/false
     - quality_standards_met: true/false
-  
+
   context_preservation:
     - no_information_lost: true/false
     - context_correctly_interpreted: true/false
     - dependencies_properly_handled: true/false
-  
+
   efficiency_metrics:
     - minimal_clarification_requests: true/false
     - execution_time_within_bounds: true/false
@@ -451,16 +451,16 @@ handover_rules:
   - Validate handover completeness before execution
   - Document handover chain for traceability
   - Monitor handover success rates for continuous improvement
-  
+
 mode_specific_rules:
   team-lead:
     - Must use parallel handover template for complex projects
     - Always include project timeline in handover context
-  
+
   code:
     - Must include architecture context in implementation handovers
     - Validate tool availability before accepting handovers
-  
+
   architect:
     - Must provide complete system context in design handovers
     - Include stakeholder requirements in all handovers
@@ -477,7 +477,7 @@ handover_tool_mapping:
       restrictions: ["\.md$"]
     - mode: "team-lead"
       restrictions: ["mcp"]
-  
+
   handover_validation:
     - Check target mode tool groups before handover
     - Validate file access permissions

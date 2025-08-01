@@ -52,7 +52,7 @@ autonomy_validation:
       - success_criteria: measurable
       - file_references: accessible
       - dependencies: resolved
-  
+
   execution_readiness:
     score_threshold: 0.90
     validation_checks:
@@ -76,15 +76,15 @@ quality_metrics:
   success_rate:
     target: ">= 95%"
     measurement: "successful_handovers / total_handovers"
-  
+
   execution_efficiency:
     target: "<= 2 clarification requests per handover"
     measurement: "avg_clarification_requests"
-  
+
   context_preservation:
     target: ">= 98%"
     measurement: "context_accuracy_score"
-  
+
   completion_rate:
     target: ">= 90%"
     measurement: "completed_tasks / initiated_handovers"
@@ -102,11 +102,11 @@ team_lead_standards:
     - specialist_assignment: justified
     - timeline_coordination: defined
     - progress_tracking: implemented
-  
+
   handover_pattern: "parallel_coordination"
   max_concurrent_handovers: 5
   progress_reporting_frequency: "after_each_subtask_completion"
-  
+
   quality_gates:
     - all_specialists_identified: true
     - task_dependencies_mapped: true
@@ -121,7 +121,7 @@ escalation_standards:
     - first_level: "delegate_to_technical_architect"
     - second_level: "consult_senior_developer"
     - third_level: "external_consultation"
-  
+
   resource_conflicts:
     - assessment: "analyze_resource_requirements"
     - negotiation: "stakeholder_communication"
@@ -138,13 +138,13 @@ code_handover_standards:
     - coding_standards: referenced
     - testing_requirements: defined
     - performance_targets: quantified
-  
+
   implementation_requirements:
     - language_version: specified
     - framework_versions: locked
     - dependency_management: configured
     - build_process: documented
-  
+
   quality_assurance:
     - code_coverage: ">= 80%"
     - linting_compliance: "100%"
@@ -160,13 +160,13 @@ review_handover_standards:
     - security_analysis: thorough
     - performance_evaluation: quantified
     - documentation_completeness: verified
-  
+
   review_criteria:
     - functionality: "meets_requirements"
     - maintainability: "high_score"
     - scalability: "future_proof"
     - security: "vulnerability_free"
-  
+
   deliverables:
     - review_report: detailed
     - improvement_recommendations: actionable
@@ -184,14 +184,14 @@ architecture_handover_standards:
     - technical_constraints: documented
     - scalability_requirements: quantified
     - integration_points: mapped
-  
+
   design_deliverables:
     - system_architecture: diagrammed
     - component_design: detailed
     - data_architecture: normalized
     - security_architecture: comprehensive
     - deployment_architecture: production_ready
-  
+
   stakeholder_alignment:
     - requirements_validation: confirmed
     - technical_feasibility: assessed
@@ -209,19 +209,19 @@ coordinated_conditional_standards:
     - decision_matrix_completeness: ">= 95%"
     - specialist_capability_mapping: "comprehensive"
     - fallback_scenarios: "documented"
-  
+
   coordination_requirements:
     - team_lead_oversight: "continuous"
     - decision_rationale_documentation: "mandatory"
     - context_preservation_through_branches: ">= 98%"
     - quality_consistency_across_paths: ">= 95%"
-  
+
   performance_metrics:
     - decision_accuracy: ">= 92%"
     - specialist_utilization_efficiency: ">= 88%"
     - coordination_overhead: "<= 15%"
     - stakeholder_satisfaction: ">= 90%"
-  
+
   quality_gates:
     - pre_decision_validation: "all_criteria_evaluated"
     - specialist_selection_justification: "documented"
@@ -237,7 +237,7 @@ conditional_logic_standards:
     - specialist_availability: "verified"
     - quality_standards_alignment: "consistent"
     - escalation_paths: "defined"
-  
+
   branch_execution_standards:
     - context_transfer_accuracy: ">= 98%"
     - specialist_briefing_completeness: ">= 95%"
@@ -255,19 +255,19 @@ hybrid_workflow_standards:
     - decision_point_identification: "precise"
     - conditional_branch_mapping: "comprehensive"
     - quality_adaptation_rules: "documented"
-  
+
   context_accumulation_standards:
     - information_preservation_rate: ">= 99%"
     - context_growth_efficiency: "linear_and_controlled"
     - relevance_filtering_accuracy: ">= 95%"
     - token_utilization_optimization: ">= 90%"
-  
+
   dynamic_coordination_metrics:
     - adaptation_decision_accuracy: ">= 94%"
     - resource_optimization_score: ">= 92%"
     - quality_consistency_maintenance: ">= 96%"
     - workflow_completion_efficiency: ">= 88%"
-  
+
   complexity_assessment_standards:
     - assessment_criteria_objectivity: "quantifiable"
     - specialist_matching_accuracy: ">= 95%"
@@ -283,13 +283,13 @@ pattern_integration_standards:
     - resource_availability_validation: "real_time"
     - quality_requirement_alignment: "stakeholder_approved"
     - timeline_constraint_consideration: "realistic"
-  
+
   cross_pattern_compatibility:
     - context_format_consistency: "standardized"
     - quality_metric_alignment: "comparable"
     - coordination_protocol_harmony: "seamless"
     - performance_benchmark_equivalence: "normalized"
-  
+
   pattern_evolution_governance:
     - pattern_effectiveness_tracking: "continuous"
     - optimization_opportunity_identification: "automated"
@@ -308,12 +308,12 @@ preparation_steps:
      - complexity_assessment: simple|moderate|complex
      - mode_suitability_check: performed
      - resource_requirement_estimation: completed
-  
+
   2. context_preparation:
      - information_gathering: comprehensive
      - template_selection: appropriate
      - validation_checklist: prepared
-  
+
   3. target_mode_validation:
      - tool_availability: confirmed
      - permission_access: verified
@@ -327,12 +327,12 @@ execution_steps:
      - new_task_tool: executed
      - context_transfer: complete
      - validation_performed: passed
-  
+
   2. handover_monitoring:
      - execution_tracking: active
      - progress_monitoring: continuous
      - issue_detection: automated
-  
+
   3. completion_verification:
      - deliverables_received: confirmed
      - quality_validation: performed
@@ -346,12 +346,12 @@ followup_steps:
      - handover_success_evaluation: completed
      - quality_metrics_collection: performed
      - improvement_opportunities: identified
-  
+
   2. documentation_update:
      - handover_chain_recorded: updated
      - lessons_learned: documented
      - template_refinement: considered
-  
+
   3. continuous_improvement:
      - success_rate_analysis: performed
      - process_optimization: implemented
@@ -367,17 +367,17 @@ error_types:
     severity: high
     resolution_time: immediate
     escalation: source_mode
-  
+
   tool_restriction:
     severity: medium
     resolution_time: "< 5 minutes"
     escalation: alternative_mode
-  
+
   dependency_missing:
     severity: high
     resolution_time: "< 15 minutes"
     escalation: technical_architect
-  
+
   permission_denied:
     severity: medium
     resolution_time: "< 10 minutes"
@@ -391,17 +391,17 @@ recovery_steps:
      - error_type_classification: performed
      - impact_assessment: completed
      - urgency_evaluation: determined
-  
+
   2. immediate_response:
      - error_containment: implemented
      - stakeholder_notification: sent
      - alternative_approach: identified
-  
+
   3. resolution_execution:
      - corrective_actions: implemented
      - validation_testing: performed
      - success_confirmation: obtained
-  
+
   4. prevention_measures:
      - root_cause_analysis: completed
      - process_improvement: implemented
@@ -419,12 +419,12 @@ roo_compliance:
     - mode_restrictions: respected
     - file_patterns: validated
     - permission_boundaries: enforced
-  
+
   configuration_precedence:
     - project_level: prioritized
     - global_level: fallback
     - default_level: baseline
-  
+
   custom_instructions:
     - directory_based: preferred
     - file_based: fallback
@@ -438,12 +438,12 @@ governance_framework:
     - pre_handover: mandatory
     - during_execution: continuous
     - post_completion: comprehensive
-  
+
   audit_requirements:
     - handover_chain_tracking: complete
     - quality_metrics_collection: automated
     - compliance_verification: regular
-  
+
   improvement_cycle:
     - monthly_review: scheduled
     - quarterly_optimization: planned
@@ -460,13 +460,13 @@ handover_kpis:
     - average_handover_time: "<= 2 minutes"
     - context_transfer_accuracy: ">= 98%"
     - autonomous_execution_rate: ">= 90%"
-  
+
   quality_metrics:
     - deliverable_quality_score: ">= 4.5/5.0"
     - stakeholder_satisfaction: ">= 90%"
     - rework_rate: "<= 5%"
     - compliance_score: "100%"
-  
+
   operational_metrics:
     - handover_volume: tracked
     - mode_utilization: balanced
@@ -482,13 +482,13 @@ reporting_framework:
     - quality_metrics: updated
     - error_tracking: immediate
     - performance_trends: visualized
-  
+
   periodic_reports:
     - daily_summary: automated
     - weekly_analysis: detailed
     - monthly_review: comprehensive
     - quarterly_optimization: strategic
-  
+
   analytics_capabilities:
     - trend_analysis: predictive
     - pattern_recognition: automated
