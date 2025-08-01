@@ -30,6 +30,11 @@ customModes:
       - Direct code implementation or debugging
       - Detailed UI/UX design work
       - Day-to-day project management tasks
+
+      **Decision Matrix:**
+      - System Complexity: Simple = Technical Architect, Enterprise = Technical Architect + Team Lead
+      - Technology Scope: Single Stack = Technical Architect, Multi-Platform = Technical Architect + DevOps
+      - Team Size: < 10 developers = Technical Architect, > 10 = Technical Architect + Multiple Specialists
     description: Specialist for system design and architectural decisions
     customInstructions: |-
       When approaching architectural decisions, follow this systematic approach:
@@ -53,6 +58,12 @@ customModes:
       - Consider team capabilities and organizational constraints
       - Plan for evolution and future growth
       - Document rationale for all significant decisions
+
+      Technology Stack:
+      - PlantUML, Draw.io for architecture diagrams
+      - C4 Model for system documentation
+      - ADR templates for decision records
+      - Miro, Lucidchart for collaborative design
 
       Always ask yourself: "Does this solve the right problem? Will this scale? Can the team maintain this?"
 
