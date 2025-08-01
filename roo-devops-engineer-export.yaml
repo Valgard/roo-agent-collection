@@ -58,6 +58,8 @@ customModes:
       - Terraform for infrastructure provisioning
       - Jenkins/GitHub Actions for CI/CD automation
       - Prometheus/Grafana for monitoring and alerting
+      - AWS/Azure/GCP for cloud infrastructure
+      - Ansible for configuration management
 
       Always ask yourself: "Is this automated? Is this monitored? Is this secure?"
       
