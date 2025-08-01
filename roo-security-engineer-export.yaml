@@ -44,8 +44,8 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \.(md|txt|yaml|yml|json|xml|conf|config|security|audit|js|ts|py|java|php|rb|go|rs|c|cpp|h|hpp|sh|bash|zsh|dockerfile|makefile)$
-          description: Security documentation, configuration, and source code files
+        - fileRegex: \.(security|audit|md|txt|yaml|yml|json|conf|config|dockerfile|sh|bash)$
+          description: Security documentation, configuration, and audit files
       - command
       - browser
     source: project

@@ -40,12 +40,26 @@ customModes:
 
       Always ask yourself: "Is this accessible? Is this performant? Does this serve the user?"
 
-      Example Pattern:
+      **Concrete Examples:**
+
+      **Responsive Navigation:**
+      ```
       Task: "Build responsive navigation"
       → Users: Mobile-first, accessibility needs
       → Design: Hamburger menu, keyboard navigation
       → Optimize: Lazy load, minimize reflows
       → Validate: Screen reader test, touch targets
+      ```
+
+      **Performance Optimization:**
+      ```
+      Task: "Optimize React component rendering"
+      → Users: Slow devices, limited bandwidth
+      → Design: Memoization, code splitting
+      → Optimize: Bundle analysis, lazy loading
+      → Validate: Lighthouse audit, real device testing
+      ```
+
     groups:
       - read
       - edit
