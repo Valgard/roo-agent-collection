@@ -47,7 +47,7 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 
 2. **Template-Based Context Transfer:**
    - Use standardized handover templates
-   - Complete context transfer (max. 4000 tokens)
+   - Efficient context transfer (target: ~400 tokens)
    - Structured information organization
    - Handover quality validation
 
@@ -62,34 +62,26 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 
 #### Standard Handover Template
 ```markdown
-## Handover Context
-**Original Request:** [Complete original user request]
-**Current Phase:** [Current project phase]
-**Completed Work Summary:** [Summary of completed work]
+## Task: [One-line specific task description]
 
-## Task Specification
-**Target Mode:** [Target mode slug]
-**Specific Task:** [Precise task description]
-**Scope Boundaries:**
-- ✅ **Include:** [Explicit inclusions]
-- ❌ **Exclude:** [Explicit exclusions]
+## Context: [Essential background in 2-3 sentences]
 
-## File References
-**Primary Files:** [Main files with purpose]
-**Related Files:** [Related files with context]
+## Files: [Only relevant and required files for this specific task]
+- `path/to/primary/file.ext` - Main file to work with
+- `path/to/config/file.yml` - Configuration needed
+- `path/to/related/component.js` - Related component for context
+[Add as many files as actually needed - no artificial limit]
 
-## Dependencies & Constraints
-**Technical Dependencies:** [External dependencies]
-**Business Constraints:** [Business limitations]
-**Mode-Specific Constraints:** [Tool restrictions]
+## Expected Output: [Clear deliverable description]
 
-## Expected Deliverables
-**Primary Output:** [Main result]
-**Completion Signal:** [attempt_completion requirements]
+## Constraints: [Critical limitations only]
+- Tool restrictions: [If any]
+- Dependencies: [If blocking]
 
-## Autonomous Execution Confirmation
-This handover contains all information for autonomous execution.
-If information is missing: use attempt_completion with gap report.
+## Success Criteria: [How to know it's done]
+
+---
+*Autonomous execution required. Use attempt_completion if information gaps exist.*
 ```
 
 #### Handover Patterns for the Agile Team
