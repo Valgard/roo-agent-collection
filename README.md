@@ -21,8 +21,9 @@ This project provides a complete software development team through specialized R
 | 🎯     | UX/UI Designer         | `ux-ui-designer`         | User experience and interface design     |
 | 👁️     | Code Reviewer          | `code-reviewer`          | Code quality analysis                    |
 | 🔀     | Git Specialist        | `git-specialist`         | Git workflows and version control        |
-| 🐛     | Debug Engineer         | `debug-engineer`         | Systematic debugging and root cause analysis |
-| 📚     | Knowledge Engineer     | `knowledge-engineer`     | Technical education and comprehensive explanations |
+| 🐛     | Debug Specialist       | `debug-specialist`       | Systematic debugging and root cause analysis |
+| 📚     | Tech Educator          | `tech-educator`          | Technical education and comprehensive explanations |
+| 📝     | Documentation Writer   | `documentation-writer`   | Technical documentation and knowledge management   |
 
 ## Installation
 
@@ -45,8 +46,9 @@ This project provides a complete software development team through specialized R
    - `roo-ux-ui-designer-export.yaml`
    - `roo-code-reviewer-export.yaml`
    - `roo-git-specialist-export.yaml`
-   - `roo-debug-engineer-export.yaml`
-   - `roo-knowledge-engineer-export.yaml`
+   - `roo-debug-specialist-export.yaml`
+   - `roo-tech-educator-export.yaml`
+   - `roo-documentation-writer-export.yaml`
 
 ### Step 3: Verify Installation
 Ensure all modes are available in your RooCode interface and that the Team Lead mode is set as your primary entry point for new projects.
@@ -237,7 +239,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Implementing semantic versioning processes
 - Resolving complex Git issues
 
-### 🐛 Debug Engineer
+### 🐛 Debug Specialist
 **Primary Responsibilities:**
 - Systematic debugging and root cause analysis
 - Issue reproduction and controlled hypothesis testing
@@ -254,7 +256,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 
 **Permissions:** Read, Edit, Command, Browser, MCP
 
-### 📚 Knowledge Engineer
+### 📚 Tech Educator
 **Primary Responsibilities:**
 - Technical concept explanation and education
 - Comprehensive documentation and tutorial creation
@@ -271,7 +273,22 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 
 **Permissions:** Read, Browser, MCP
 
-**Permissions:** Read, Command
+### 📝 Documentation Writer
+**Primary Responsibilities:**
+- Technical documentation creation and maintenance
+- API documentation and user guides
+- README files and project documentation
+- Architecture Decision Records (ADRs)
+- Knowledge base articles and tutorials
+
+**When to Use:**
+- Creating technical documentation and API docs
+- Writing README files and project documentation
+- Structuring knowledge bases and wikis
+- Creating onboarding materials and tutorials
+- Maintaining documentation consistency
+
+**Permissions:** Read, Edit (documentation files), Browser, MCP
 
 ## Global Instructions
 
@@ -461,8 +478,9 @@ Team Lead → Security Engineer → Team Lead → QA Engineer → Team Lead → 
 ├── roo-ux-ui-designer-export.yaml        # UX/UI Designer mode
 ├── roo-code-reviewer-export.yaml         # Code Reviewer mode
 ├── roo-git-specialist-export.yaml        # Git Specialist mode
-├── roo-debug-engineer-export.yaml        # Debug Engineer mode
-├── roo-knowledge-engineer-export.yaml    # Knowledge Engineer mode
+├── roo-debug-specialist-export.yaml      # Debug Specialist mode
+├── roo-tech-educator-export.yaml         # Tech Educator mode
+├── roo-documentation-writer-export.yaml  # Documentation Writer mode
 └── IMPLEMENTATION-REPORT.md              # Implementation report with optimizations
 ```
 

@@ -121,17 +121,6 @@ Team Lead → [Analysis] → Technical Architect (if complex architecture)
 - Usage: Intelligent specialist assignment based on quantifiable criteria
 - Features: Dynamic decision-making, adaptive quality gates, specialist optimization
 
-**6. Hybrid Coordinated Sequential-Conditional (Adaptive Workflow) ⭐⭐⭐**
-```
-Team Lead → Technical Architect → Team Lead → [Conditional Branch]
-                                            → Backend + Frontend (parallel if independent)
-                                            → Full-Stack (sequential if integrated)
-         → Team Lead → [Quality Assessment] → Security Engineer (if security-critical)
-                                           → QA Engineer (standard path)
-         → Team Lead → Code Reviewer
-```
-- Usage: Complex projects requiring adaptive workflow evolution
-- Features: Real-time workflow adaptation, dynamic context accumulation, cross-pattern transitions
 
 #### File Handling Rules
 - **For file references**: Pass only the reference path, not the file content
