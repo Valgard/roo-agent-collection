@@ -75,7 +75,7 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \\.(md|json|yaml|yml|svg|css)$
+        - fileRegex: \.(md|json|yaml|yml|svg|css)$
           description: Design documentation and style files
       - command
       - browser

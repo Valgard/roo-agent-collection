@@ -75,7 +75,7 @@ customModes:
       - read
       - command
       - - edit
-        - fileRegex: \\.(md|txt|review|analysis|report)$
+        - fileRegex: \.(md|txt|review|analysis|report)$
           description: Review reports and documentation
       - browser
       - mcp

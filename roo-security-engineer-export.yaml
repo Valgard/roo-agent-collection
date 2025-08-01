@@ -180,7 +180,7 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \\.(security|audit|md|txt|yaml|yml|json|conf|config|dockerfile|sh|bash)$
+        - fileRegex: \.(security|audit|md|txt|yaml|yml|json|conf|config|dockerfile|sh|bash)$
           description: Security documentation, configuration, and audit files
       - command
       - browser

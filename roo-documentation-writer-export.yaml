@@ -69,7 +69,7 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \\.(md|mdx|rst|txt|adoc|wiki|adr)$
+        - fileRegex: \.(md|mdx|rst|txt|adoc|wiki|adr)$
           description: Documentation files
       - command
       - browser
