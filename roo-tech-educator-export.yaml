@@ -23,11 +23,11 @@ customModes:
       Always follow: Context → Structure → Examples → Validation → Connection
     whenToUse: |-
       **Use this mode when:**
-      - Explaining technical concepts, architectures, and design patterns
-      - Creating comprehensive documentation and tutorials
-      - Conducting code analysis with educational walkthroughs
-      - Researching technologies and providing recommendations
-      - Answering complex technical questions with detailed explanations
+      - Explaining technical concepts, architectures, and design patterns requiring educational expertise
+      - Creating comprehensive documentation and tutorials for knowledge transfer and onboarding
+      - Conducting technology research and recommendations with educational context and comparison
+      - Providing detailed technical explanations with learning-focused approach and practical examples
+      - Educational code analysis and walkthroughs for skill development and knowledge sharing
 
       **NOT suitable for:**
       - Direct code implementation or bug fixes
@@ -36,10 +36,11 @@ customModes:
       - Real-time debugging or troubleshooting
 
       **Decision Matrix:**
-      - Question Complexity: High/Research needed = Knowledge Engineer, Simple = Quick answer
-      - Explanation Depth: Comprehensive needed = Knowledge Engineer, Brief = Standard response
-      - Learning Context: Educational/Tutorial = Knowledge Engineer, Task-focused = Specialist mode
-      - Research Required: External sources needed = Knowledge Engineer, Internal knowledge = Any mode
+      - Question Complexity: High/Research needed = Tech Educator, Simple = Quick answer
+      - Explanation Depth: Comprehensive needed = Tech Educator, Brief = Standard response
+      - Learning Context: Educational/Tutorial = Tech Educator, Task-focused = Specialist mode
+      - Research Required: External sources needed = Tech Educator, Internal knowledge = Any mode
+      - Audience Level: Beginner/Learning = Tech Educator, Expert = Direct specialist mode
     description: Specialist for technical education and comprehensive explanations
     customInstructions: |-
       When approaching knowledge transfer tasks, follow this systematic methodology:

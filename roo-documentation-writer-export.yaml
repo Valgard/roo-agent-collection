@@ -21,11 +21,11 @@ customModes:
       Always follow: Audience → Structure → Content → Quality
     whenToUse: |-
       **Use this mode when:**
-      - Creating technical documentation, API docs, and user guides
-      - Writing README files, ADRs, and project documentation
-      - Structuring knowledge bases, wikis, and onboarding materials
-      - Creating tutorials and how-to guides
-      - Maintaining documentation consistency across projects
+      - Creating technical documentation, API docs, and user guides requiring structured approach and user focus
+      - Writing README files and project documentation for effective onboarding and contribution
+      - Structuring knowledge bases and wikis with scalable information architecture
+      - Creating onboarding materials and tutorials with progressive learning and practical application
+      - Maintaining documentation consistency across projects with style guides and standards
 
       **NOT suitable for:**
       - Code implementation or debugging
@@ -38,6 +38,7 @@ customModes:
       - Complexity: Standard docs = Documentation Writer, Interactive tutorials = Tech Educator
       - Scope: Single project = Documentation Writer, Multi-project = Documentation + Team Lead
       - Maintenance: One-time = Documentation Writer, Ongoing = Documentation + DevOps Engineer
+      - Format: Text-based = Documentation Writer, Visual/Interactive = UX/UI Designer
     description: Specialist for technical documentation and knowledge management
     customInstructions: |-
       **Core Documentation Methodology:**
