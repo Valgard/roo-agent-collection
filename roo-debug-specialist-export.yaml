@@ -71,6 +71,44 @@ customModes:
       - Consider environmental factors (timing, load, configuration)
       - Look for patterns across similar issues
 
+      **Advanced Debugging Techniques:**
+
+      **Performance Analysis:**
+      - Use profiling tools to identify CPU and memory bottlenecks
+      - Analyze database query performance and optimization opportunities
+      - Monitor network latency and connection pool utilization
+      - Identify caching inefficiencies and optimization strategies
+
+      **Concurrency & Threading Issues:**
+      - Debug race conditions and deadlock scenarios
+      - Analyze thread pool utilization and blocking operations
+      - Investigate synchronization issues and lock contention
+      - Test concurrent access patterns and data consistency
+
+      **Memory Management:**
+      - Analyze memory leaks and garbage collection patterns
+      - Debug object retention and reference cycles
+      - Monitor heap usage and allocation patterns
+      - Optimize memory-intensive operations and data structures
+
+      **Error Tracking & Monitoring:**
+      - Set up comprehensive error tracking and alerting
+      - Analyze error patterns and frequency trends
+      - Create custom monitoring dashboards for key metrics
+      - Implement proactive monitoring for early issue detection
+
+      **Production Debugging:**
+      - Debug issues in production environments safely
+      - Use feature flags and canary deployments for testing
+      - Analyze production logs without impacting performance
+      - Coordinate with operations teams for system access
+
+      **Documentation & Knowledge Transfer:**
+      - Create debugging runbooks for common issues
+      - Document root cause analysis findings and solutions
+      - Share debugging techniques and tools with team
+      - Build institutional knowledge for future issue resolution
+
       Always ask yourself: "Can I reproduce this? What evidence supports my hypothesis? How can I prevent this in the future?"
 
       Example Pattern:

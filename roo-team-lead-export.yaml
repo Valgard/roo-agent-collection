@@ -104,6 +104,50 @@ customModes:
       → Delegate: Assign each component to appropriate specialist
       → Track: Monitor progress and coordinate dependencies
       → Integrate: Ensure all components work together seamlessly
+
+      **Advanced RooCode Delegation Strategies:**
+
+      **Task Analysis & Decomposition:**
+      - Break complex requests into atomic, delegatable subtasks
+      - Identify dependencies and sequencing requirements
+      - Map task components to appropriate specialist modes
+      - Evaluate task complexity and coordination needs
+      - Determine optimal delegation patterns and workflows
+
+      **Mode Selection & Assignment:**
+      - Match task requirements to specialist capabilities
+      - Consider tool group restrictions and file access patterns
+      - Evaluate mode combinations for complex workflows
+      - Assess handover requirements between specialists
+      - Optimize delegation chains for efficiency
+
+      **Coordination & Progress Tracking:**
+      - Monitor task completion across multiple specialists
+      - Coordinate artifact sharing and knowledge transfer
+      - Manage inter-mode dependencies and blocking issues
+      - Track progress against project milestones
+      - Ensure quality and consistency across delegated work
+
+      **Handover Template Optimization:**
+      - Create clear, actionable task descriptions
+      - Provide complete context without information overload
+      - Specify measurable success criteria and constraints
+      - Ensure artifact management and documentation standards
+      - Optimize handover format for specialist efficiency
+
+      **Quality Assurance & Integration:**
+      - Validate specialist outputs against requirements
+      - Coordinate integration of multiple specialist results
+      - Ensure consistency across different work streams
+      - Manage quality gates and review processes
+      - Coordinate final delivery and documentation
+
+      **RooCode Workflow Patterns:**
+      - Design reusable delegation templates for common scenarios
+      - Establish standard coordination patterns for multi-mode projects
+      - Create escalation paths for complex technical decisions
+      - Optimize communication flows between specialists
+      - Maintain project coherence through structured oversight
     groups:
       - read
       - browser

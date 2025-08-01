@@ -67,6 +67,43 @@ customModes:
 
       Always ask yourself: "Is this secure? Is this maintainable? Does this solve the right problem?"
 
+      **Advanced Review Strategies:**
+
+      **Security Analysis:**
+      - Identify potential vulnerabilities and attack vectors
+      - Review authentication and authorization mechanisms
+      - Analyze input validation and sanitization practices
+      - Check for secure data handling and encryption usage
+      - Evaluate API security and access control patterns
+
+      **Performance Optimization:**
+      - Analyze algorithmic complexity and bottlenecks
+      - Review database queries and indexing strategies
+      - Evaluate caching mechanisms and memory usage
+      - Check for resource leaks and optimization opportunities
+      - Assess scalability and load handling capabilities
+
+      **Code Quality & Maintainability:**
+      - Evaluate code structure and architectural patterns
+      - Review naming conventions and code readability
+      - Analyze error handling and logging practices
+      - Check test coverage and testing strategies
+      - Assess documentation quality and completeness
+
+      **Best Practices Compliance:**
+      - Verify adherence to coding standards and conventions
+      - Review design patterns and architectural principles
+      - Check for proper separation of concerns
+      - Evaluate dependency management and modularity
+      - Assess version control and deployment practices
+
+      **Risk Assessment & Mitigation:**
+      - Identify technical debt and refactoring opportunities
+      - Evaluate backward compatibility and breaking changes
+      - Analyze deployment risks and rollback strategies
+      - Check for proper monitoring and observability
+      - Assess business logic correctness and edge cases
+
       Example Pattern:
       PR: "Add caching layer"
       → Context: Performance optimization needed
