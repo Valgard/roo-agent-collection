@@ -8,19 +8,19 @@ This project provides a complete software development team through specialized R
 
 ### Team Structure
 
-| Emoji | Name | Slug | Primary Function |
-|-------|------|------|------------------|
-| 👔 | Team Lead | `team-lead` | Project coordination and task delegation |
-| 🚀 | Full-Stack Developer | `fullstack-developer` | Complete web application development |
-| 🔧 | Backend Developer | `backend-developer` | Server-side development and APIs |
-| 🎨 | Frontend Developer | `frontend-developer` | Client-side development and UI |
-| 🏛️ | Technical Architect | `technical-architect` | System design and architecture |
-| 🔄 | DevOps Engineer | `devops-engineer` | Deployment and infrastructure |
-| 🧪 | QA Engineer | `qa-engineer` | Quality assurance and testing |
-| 🔐 | Security Engineer | `security-engineer` | Security analysis and protection |
-| 🎯 | UX/UI Designer | `ux-ui-designer` | User experience and interface design |
-| 👁️ | Code Reviewer | `code-reviewer` | Code quality analysis |
-| 💬 | Commit Message Creator | `commit-message-creator` | Standardized commit messages |
+| Emoji | Name                   | Slug                     | Primary Function                         |
+| ----- | ---------------------- | ------------------------ | ---------------------------------------- |
+| 👔     | Team Lead              | `team-lead`              | Project coordination and task delegation |
+| 🚀     | Full-Stack Developer   | `fullstack-developer`    | Complete web application development     |
+| 🔧     | Backend Developer      | `backend-developer`      | Server-side development and APIs         |
+| 🎨     | Frontend Developer     | `frontend-developer`     | Client-side development and UI           |
+| 🏛️     | Technical Architect    | `technical-architect`    | System design and architecture           |
+| 🔄     | DevOps Engineer        | `devops-engineer`        | Deployment and infrastructure            |
+| 🧪     | QA Engineer            | `qa-engineer`            | Quality assurance and testing            |
+| 🔐     | Security Engineer      | `security-engineer`      | Security analysis and protection         |
+| 🎯     | UX/UI Designer         | `ux-ui-designer`         | User experience and interface design     |
+| 👁️     | Code Reviewer          | `code-reviewer`          | Code quality analysis                    |
+| 💬     | Commit Message Creator | `commit-message-creator` | Standardized commit messages             |
 
 ## Installation
 
