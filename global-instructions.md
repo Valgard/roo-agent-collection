@@ -74,6 +74,14 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 
 ## Expected Output: [Clear deliverable description]
 
+## Result Format Requirements:
+Follow the **Structured Result Template** (see Handover Result Standards):
+- Task completion summary with quality self-assessment
+- Detailed deliverable documentation with validation evidence
+- Context preservation for next phase optimization
+- Quality validation with metrics and evidence
+- Recommendations based on lessons learned
+
 ## Constraints: [Critical limitations only]
 - Tool restrictions: [If any]
 - Dependencies: [If blocking]
@@ -81,7 +89,7 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 ## Success Criteria: [How to know it's done]
 
 ---
-*Autonomous execution required. Use attempt_completion if information gaps exist.*
+*Autonomous execution required. Use attempt_completion with structured result format if information gaps exist.*
 ```
 
 #### Handover Patterns for the Agile Team
@@ -367,3 +375,77 @@ specialist_patterns:
 - Follow MCP-specific protocols for tool usage
 - Handle MCP server unavailability gracefully
 - Document MCP dependencies in task requirements
+
+## 7. Result Standards and Quality Framework
+
+### Structured Result Requirements
+**All modes MUST use the Structured Result Template for attempt_completion:**
+
+```markdown
+## Task Completion Summary
+**Task Status:** [Completed|Partially Completed|Failed]
+**Completion Timestamp:** [ISO-8601 timestamp]
+**Quality Score:** [Self-assessed quality score 1-5]
+
+## Deliverables Provided
+**Primary Deliverables:**
+- [Deliverable]: [Description and validation evidence]
+
+## Work Accomplished
+**Completed Actions:**
+- [Action]: [Outcome and quality assessment]
+
+**Technical Decisions Made:**
+- [Decision]: [Rationale and impact analysis]
+
+## Quality Validation
+**Self-Assessment:**
+- [Quality metrics and validation performed]
+
+## Issues and Resolutions
+**Issues Encountered:**
+- [Issue]: [Description and resolution approach]
+
+## Context for Next Phase
+**Key Information:** [Critical information for continuation]
+**Recommendations:** [Specific recommendations for optimization]
+
+## Files Modified/Created
+**New Files:** `path/to/file.ext` - [Purpose and key features]
+**Modified Files:** `path/to/file.ext` - [Changes and rationale]
+```
+
+### Quality Metrics Framework
+**Quantitative Quality Standards:**
+- **Completeness Score:** ≥ 95% (delivered items / requested items)
+- **Accuracy Score:** ≥ 98% (correct implementations / total implementations)
+- **Efficiency Score:** ≥ 90% (optimal solution characteristics / delivered solution)
+- **Context Preservation:** ≥ 98% for coordinated workflows
+
+**Mode-Specific Result Standards:**
+- **Code Implementation:** Architecture compliance, test coverage, performance benchmarks
+- **Architecture Design:** Stakeholder alignment, implementation guidance, risk assessment
+- **Review & QA:** Quality assessment, findings documentation, approval decisions
+- **Team Lead Coordination:** Project coordination summary, specialist performance assessment
+
+### Result Validation Requirements
+**Automated Validation Checks:**
+- Deliverable completeness and format compliance
+- Quality gate compliance (coverage, security, performance)
+- Context preservation and handover readiness
+- File integrity and accessibility verification
+
+**Manual Quality Review:**
+- Technical accuracy and business alignment validation
+- Maintainability and innovation assessment
+- Stakeholder satisfaction and integration compatibility
+- Continuous improvement and knowledge capture
+
+### Error Handling and Recovery
+**Result Quality Failures:**
+- Insufficient quality scores require improvement plans
+- Incomplete deliverables need specific completion requirements
+- Context preservation failures require reconstruction and validation
+- All failures must include recovery actions and alternative approaches
+
+This enhanced result framework ensures complete closed-loop quality assurance for all Roo Code mode operations, complementing the existing handover system with comprehensive result validation and continuous improvement mechanisms.
