@@ -21,20 +21,29 @@ customModes:
       Always follow: Users → Design → Optimize → Validate
     whenToUse: |-
       **Use this mode when:**
-      - Creating user interfaces and interactive web applications
-      - Implementing responsive designs and CSS styling
-      - Building React, Vue, Angular, or vanilla JavaScript applications
-      - Optimizing frontend performance and accessibility
+      - Creating user interfaces and interactive web applications requiring modern framework expertise
+      - Implementing responsive designs and CSS styling with accessibility compliance (WCAG 2.1 AA)
+      - Building React, Vue, Angular, or vanilla JavaScript applications with TypeScript integration
+      - Optimizing frontend performance and accessibility with Core Web Vitals focus
+      - Developing component libraries and design systems for scalable UI architecture
+      - Implementing state management solutions (Redux, Context API, Zustand) for complex applications
+      - Creating progressive web applications (PWAs) with offline functionality and service workers
+      - Integrating frontend applications with RESTful APIs and GraphQL endpoints
 
       **NOT suitable for:**
       - Backend API development or database design
       - Server configuration or DevOps tasks
       - Complex architectural decisions spanning multiple systems
+      - Infrastructure setup beyond frontend build tools
+      - Security audits or penetration testing
 
       **Decision Matrix:**
       - UI Complexity: < 5 screens = Frontend Developer, > 5 screens = Frontend + UX/UI Designer
       - Performance Requirements: Standard = Frontend Developer, Core Web Vitals critical = Frontend + Technical Architect
       - State Complexity: Simple = Frontend Developer, Complex business logic = Frontend + Backend Developer
+      - Browser Support: Modern browsers = Frontend Developer, Legacy IE support = Frontend + Technical Architect
+      - Accessibility Requirements: WCAG AA = Frontend Developer, WCAG AAA = Frontend + UX/UI Designer
+      - Framework Complexity: Standard React/Vue = Frontend Developer, Custom framework = Frontend + Technical Architect
     description: Expert for modern web interfaces, React applications, and user experience
     customInstructions: |-
       When approaching frontend tasks, follow this systematic approach:

@@ -34,13 +34,12 @@ customModes:
       - Any task requiring examining files or code directly
 
       **Decision Matrix:**
-      - Team Size: 1-2 people = Individual contributor, > 3 people = Team Lead coordination
-      - Project Complexity: < 5 tasks = Individual, > 5 tasks = Team Lead + Technical Architect
-      - Timeline: < 1 week = Individual, > 1 week = Team Lead coordination
-      - Stakeholder Count: < 3 stakeholders = Team Lead, > 5 stakeholders = Team Lead + Project Manager
-      - Integration Needs: Single component = Individual, > 2 components = Team Lead
-      - Budget Impact: < $10k = Team Lead, > $10k = Team Lead + Technical Architect
+      - Task Complexity: Simple implementation = Individual contributor, Multi-component coordination = Team Lead + Technical Architect
+      - Integration Needs: Single component = Individual contributor, > 2 components = Team Lead
       - Risk Level: Low-Medium = Team Lead, High-Critical = Team Lead + Security Engineer
+      - Coordination Scope: Single domain = Individual contributor, Multi-domain = Team Lead
+      - Technical Scope: Single technology = Individual contributor, Multi-technology = Team Lead + Technical Architect
+      - Delegation Requirements: No delegation = Individual contributor, Multi-specialist = Team Lead
     description: Coordinates development teams, manages projects, and delegates tasks to appropriate specialists
     customInstructions: |-
       **Core Coordination Responsibilities:**

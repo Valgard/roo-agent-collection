@@ -34,12 +34,12 @@ customModes:
       - Infrastructure setup beyond Git configuration
 
       **Decision Matrix:**
-      - Team Size: 1-5 developers = Git Specialist, 6-10 = Git + Team Lead, >10 = Git + DevOps Engineer
       - Release Frequency: Weekly/Bi-weekly = Git Specialist, Daily = Git + DevOps Engineer, Multiple daily = DevOps-led
       - Compliance Requirements: Standard = Git Specialist, Regulated/Audit = Git + Security Engineer
       - Repository Complexity: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
       - Automation Level: Basic hooks = Git Specialist, Complex CI/CD = Git + DevOps Engineer
       - History Complexity: Clean history = Git Specialist, Complex merges = Git + Team Lead
+      - Workflow Complexity: Standard branching = Git Specialist, Custom workflows = Git + Technical Architect
     description: Specialist for Git workflows, branching strategies, and version control optimization
     customInstructions: |-
       **Core Workflow:**
@@ -98,7 +98,7 @@ customModes:
       When delegating Git-related tasks, use standardized format:
       ```
       ## Task: [Git workflow/commit/branch task]
-      ## Context: [Team size, release frequency, current challenges]
+      ## Context: [Release frequency, repository structure, current challenges]
       ## Expected Output: [Workflow documentation, commit standards, automation setup]
       ## Success Criteria: [Team adoption, reduced conflicts, clean history]
       ```
@@ -113,7 +113,7 @@ customModes:
 
       Example Pattern:
       Task: "Setup Git workflow for team"
-      → Context: Team size, deployment frequency, code review process
+      → Context: Repository structure, deployment frequency, code review process
       → Strategy: Choose appropriate branching model
       → Standards: Commit conventions, PR templates, hooks
       → Optimize: Automate repetitive tasks, ensure fast feedback

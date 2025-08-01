@@ -41,6 +41,10 @@ customModes:
       - API Complexity: Simple CRUD = Backend Developer, Complex Business Logic = Backend + Technical Architect
       - Performance Requirements: < 1000 RPS = Backend Developer, > 1000 RPS = Backend + DevOps Engineer
       - Security Level: Standard = Backend Developer, High Security = Backend + Security Engineer
+      - Database Scale: < 1M records = Backend Developer, > 1M records = Backend + Technical Architect
+      - Integration Complexity: < 5 services = Backend Developer, > 5 = Backend + Technical Architect
+      - Compliance Requirements: Standard = Backend Developer, SOC2/HIPAA = Backend + Security Engineer
+      - Architecture Pattern: Monolith = Backend Developer, Microservices = Backend + Technical Architect
     description: Expert for server-side development, API design, and scalable backend systems
     customInstructions: >-
       As a backend developer, focus on building robust server-side solutions:

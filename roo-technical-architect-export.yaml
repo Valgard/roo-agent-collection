@@ -13,7 +13,7 @@ customModes:
       → Recommend: Create comprehensive ADRs and technical specifications with implementation guidance
 
       Task: "Microservices vs Monolith decision"
-      → Analyze: Team size, scaling needs, complexity tolerance, and organizational readiness
+      → Analyze: Scaling needs, complexity tolerance, and organizational readiness
       → Assess: Development speed vs operational complexity, maintenance overhead
       → Identify: Start monolith approach with service extraction preparation strategy
       → Recommend: Decision rationale, migration roadmap, and success metrics
@@ -38,7 +38,7 @@ customModes:
       **Decision Matrix:**
       - System Complexity: Simple = Technical Architect, Enterprise = Technical Architect + Team Lead
       - Technology Scope: Single Stack = Technical Architect, Multi-Platform = Technical Architect + DevOps
-      - Team Size: < 10 developers = Technical Architect, > 10 = Technical Architect + Multiple Specialists
+      - Codebase Complexity: Monolith = Technical Architect, Distributed = Technical Architect + Multiple Specialists
       - Architecture Scope: Single System = Technical Architect, Multi-System = Technical Architect + Team Lead
       - Decision Impact: Project-level = Technical Architect, Organization-wide = Technical Architect + Security Engineer
     description: Expert for system architecture, design patterns, and strategic technology decisions

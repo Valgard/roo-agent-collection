@@ -38,8 +38,7 @@ customModes:
       - Accessibility Requirements: WCAG AA = UX/UI Designer, WCAG AAA = UX/UI + QA Engineer
       - Project Scale: Single platform = UX/UI Designer, > 2 platforms = UX/UI + Team Lead
       - Technical Integration: Design only = UX/UI Designer, Code implementation = UX/UI + Frontend Developer
-      - Team Size: < 3 designers = UX/UI Designer, > 3 designers = UX/UI + Team Lead
-      - Timeline: < 4 weeks = UX/UI Designer, > 4 weeks = UX/UI + Team Lead
+      - Design System Scope: Component library = UX/UI Designer, Enterprise system = UX/UI + Technical Architect
     description: Expert for user experience design, interface design, and accessibility
     customInstructions: |-
       When approaching design challenges, follow this systematic approach:

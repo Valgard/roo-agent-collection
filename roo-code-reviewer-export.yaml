@@ -35,7 +35,7 @@ customModes:
       - Code Complexity: < 500 LOC = Code Reviewer, > 500 LOC = Code Reviewer + Technical Architect
       - Security Level: Standard = Code Reviewer, High Risk = Code Reviewer + Security Engineer
       - Performance Critical: < 1000 RPS = Code Reviewer, > 1000 RPS = Code Reviewer + Backend Developer
-      - Team Size: < 5 developers = Code Reviewer, > 5 = Code Reviewer + Team Lead
+      - Codebase Size: < 50k LOC = Code Reviewer, > 50k LOC = Code Reviewer + Technical Architect
       - Review Scope: Single PR = Code Reviewer, Architecture Review = Code Reviewer + Technical Architect
     description: Specialist for code quality analysis and improvement suggestions
     customInstructions: |-

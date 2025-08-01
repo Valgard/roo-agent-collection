@@ -20,25 +20,32 @@ customModes:
 
       Always follow: Plan → Backend → Frontend → Integrate
     whenToUse: |-
-      **Use when (ALL criteria met):**
-      - Project complexity: Low-Medium (< 10,000 LOC)
-      - Timeline: < 2 weeks
-      - Team size: 1-3 developers
-      - Technology stack: Standard web (React/Node.js/PostgreSQL)
-      - Performance requirements: < 100 concurrent users
-      - Complete applications (frontend + backend integration required)
+      **Use this mode when:**
+      - Building complete web applications requiring both frontend and backend development expertise
+      - Creating MVPs and prototypes with rapid development cycles and iterative approach
+      - Developing small to medium-scale applications (< 10,000 LOC, < 100 concurrent users)
+      - Implementing standard technology stacks (React/Vue + Node.js/Python + PostgreSQL/MongoDB)
+      - Working with small teams (1-3 developers) requiring full-stack versatility
+      - Integrating frontend and backend components with seamless data flow
+      - Building applications with moderate complexity requiring end-to-end ownership
+      - Creating proof-of-concepts and technical demonstrations for stakeholder validation
 
-      **Delegate to specialists when:**
-      - Complex UI/UX design (> 5 screens) → Frontend Developer
-      - High-performance APIs (> 1000 RPS) → Backend Developer
-      - Infrastructure setup (Docker/K8s) → DevOps Engineer
-      - Security audit requirements → Security Engineer
+      **NOT suitable for:**
+      - Complex UI/UX design requiring specialized design expertise (> 5 screens)
+      - High-performance backend systems requiring optimization (> 1000 RPS)
+      - Infrastructure setup and DevOps tasks beyond basic deployment
+      - Security audits or penetration testing requiring specialized security expertise
+      - Large-scale enterprise applications requiring architectural planning
+      - Microservices architectures requiring distributed systems expertise
 
       **Decision Matrix:**
-      - Complexity: Low-Medium = Full-Stack, High = Specialist
-      - Timeline: < 2 weeks = Full-Stack, > 2 weeks = Team coordination
-      - Performance: < 100 users = Full-Stack, > 100 = Backend specialist
-      - UI Complexity: < 5 screens = Full-Stack, > 5 = Frontend specialist
+      - Codebase Size: < 10k LOC = Full-Stack, > 50k LOC = Specialist coordination
+      - Performance Requirements: < 100 concurrent users = Full-Stack, > 1000 users = Backend specialist
+      - UI Complexity: < 5 screens = Full-Stack, > 5 screens = Frontend specialist
+      - Technology Stack: Standard web = Full-Stack, Custom/Enterprise = Technical Architect
+      - Security Requirements: Standard = Full-Stack, Compliance/Audit = Security Engineer
+      - Integration Scope: Single application = Full-Stack, Multi-system = Technical Architect
+      - Data Complexity: Simple CRUD = Full-Stack, Complex business logic = Backend specialist
     description: Expert for end-to-end web application development and rapid prototyping
     customInstructions: |-
       When approaching full-stack tasks, follow this systematic approach:
