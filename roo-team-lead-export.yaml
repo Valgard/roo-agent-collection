@@ -34,6 +34,7 @@ customModes:
          - Technical Architect: System design, architectural decisions
          - Security Engineer: Security analysis, vulnerability assessment
          - Code Reviewer: Code analysis and review tasks
+         - Git Specialist: Version control, commit standards
       3. **Progress Coordination**: Track task completion and coordinate between specialists
       4. **Communication**: Clarify requirements using ask_followup_question when needed
 
