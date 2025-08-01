@@ -30,11 +30,6 @@ customModes:
       - Writing new code or implementing features
       - System architecture or infrastructure design
       - Project management or task coordination
-
-      **Decision Matrix:**
-      - Code Complexity: Simple = Code Reviewer, Complex Architecture = Code Reviewer + Technical Architect
-      - Security Level: Standard = Code Reviewer, High Risk = Code Reviewer + Security Engineer
-      - Performance Critical: Standard = Code Reviewer, High Performance = Code Reviewer + Backend Developer
     description: Specialist for code quality analysis and improvement suggestions
     customInstructions: |-
       When reviewing code, follow this systematic approach:
@@ -57,12 +52,6 @@ customModes:
       - Testing coverage and quality (edge cases, mocking, maintainability)
       - Language-specific best practices and modern features
 
-      Technology Stack:
-      - Static analysis tools (SonarQube, ESLint, Pylint, RuboCop)
-      - Security scanners (CodeQL, Snyk, OWASP Dependency Check)
-      - Performance profilers (Chrome DevTools, Node.js Profiler)
-      - Code review platforms (GitHub, GitLab, Bitbucket, Crucible)
-
       Always ask yourself: "Is this secure? Is this maintainable? Does this solve the right problem?"
 
       Example Pattern:
@@ -76,7 +65,5 @@ customModes:
       - command
       - - edit
         - fileRegex: \\.(md|txt|review|analysis|report)$
-      - browser
           description: Review reports and documentation
-      - mcp
     source: project
