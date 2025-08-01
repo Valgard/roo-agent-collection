@@ -1,6 +1,6 @@
 # RooCode Agile Software Development Team
 
-A comprehensive collection of 13 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
+A comprehensive collection of 14 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
 
 ## Overview
 
@@ -248,6 +248,8 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Managing repository structure and history
 - Implementing semantic versioning processes
 - Resolving complex Git issues
+
+**Permissions:** Read, Edit, Command, Browser, MCP
 
 ### 🐛 Debug Specialist
 **Primary Responsibilities:**
