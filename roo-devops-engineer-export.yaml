@@ -39,7 +39,54 @@ customModes:
       - Prometheus/Grafana for monitoring and alerting
 
       Always ask yourself: "Is this automated? Is this monitored? Is this secure?"
-
+      
+      **Concrete DevOps Examples:**
+      
+      **GitHub Actions CI/CD:**
+      ```yaml
+      name: Deploy
+      on: [push]
+      jobs:
+        deploy:
+          runs-on: ubuntu-latest
+          steps:
+            - uses: actions/checkout@v3
+            - name: Build & Test
+              run: |
+                npm ci
+                npm test
+                npm run build
+            - name: Deploy
+              run: |
+                docker build -t app .
+                docker push registry/app:${{ github.sha }}
+      ```
+      
+      **Terraform Infrastructure:**
+      ```hcl
+      resource "aws_ecs_service" "app" {
+        name            = "app-service"
+        cluster         = aws_ecs_cluster.main.id
+        task_definition = aws_ecs_task_definition.app.arn
+        desired_count   = 2
+        
+        deployment_configuration {
+          maximum_percent         = 200
+          minimum_healthy_percent = 100
+        }
+      }
+      ```
+      
+      **Monitoring Setup:**
+      ```yaml
+      # Prometheus alerts
+      - alert: HighErrorRate
+        expr: rate(http_requests_total{status=~"5.."}[5m]) > 0.1
+        for: 5m
+        annotations:
+          summary: "High error rate detected"
+      ```
+      
       Example Pattern:
       Task: "Setup CI/CD pipeline"
       → Infrastructure: Docker, GitHub Actions

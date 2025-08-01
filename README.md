@@ -20,7 +20,7 @@ This project provides a complete software development team through specialized R
 | 🔐     | Security Engineer      | `security-engineer`      | Security analysis and protection         |
 | 🎯     | UX/UI Designer         | `ux-ui-designer`         | User experience and interface design     |
 | 👁️     | Code Reviewer          | `code-reviewer`          | Code quality analysis                    |
-| 💬     | Commit Message Creator | `commit-message-creator` | Standardized commit messages             |
+| 🔀 | Git Specialist | `git-specialist` | Git workflows and version control |
 
 ## Installation
 
@@ -42,7 +42,7 @@ This project provides a complete software development team through specialized R
    - `roo-security-engineer-export.yaml`
    - `roo-ux-ui-designer-export.yaml`
    - `roo-code-reviewer-export.yaml`
-   - `roo-commit-message-creator-export.yaml`
+   - `roo-git-specialist-export.yaml`
 
 ### Step 3: Verify Installation
 Ensure all modes are available in your RooCode interface and that the Team Lead mode is set as your primary entry point for new projects.
@@ -216,22 +216,24 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 
 **Permissions:** Read only
 
-### 💬 Commit Message Creator
+### 🔀 Git Specialist
 **Primary Responsibilities:**
-- Standardized commit message creation
-- Conventional commits compliance
-- Changelog-friendly formatting
-- Version control best practices
-- Team communication through commits
+- Git workflow design and optimization
+- Standardized commit message creation and conventional commits
+- Branch strategy implementation and merge conflict resolution
+- Git hooks and automation setup
+- Repository maintenance and semantic versioning
+- Team Git training and best practices
 
 **When to Use:**
+- Designing Git workflows and branching strategies
 - Creating standardized commit messages
-- Following conventional commit standards
-- Maintaining clean project history
-- Semantic versioning support
-- Team collaboration clarity
+- Setting up Git automation and hooks
+- Managing repository structure and history
+- Implementing semantic versioning processes
+- Resolving complex Git issues
 
-**Permissions:** Read only
+**Permissions:** Read, Command
 
 ## Global Instructions
 
@@ -343,7 +345,7 @@ When switching modes, create fully specified subtasks containing:
 ├── roo-security-engineer-export.yaml     # Security Engineer mode
 ├── roo-ux-ui-designer-export.yaml        # UX/UI Designer mode
 ├── roo-code-reviewer-export.yaml         # Code Reviewer mode
-└── roo-commit-message-creator-export.yaml # Commit Message Creator mode
+└── roo-git-specialist-export.yaml         # Git Specialist mode
 ```
 
 ## Contributing

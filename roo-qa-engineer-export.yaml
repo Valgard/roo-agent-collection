@@ -38,7 +38,40 @@ customModes:
       - JMeter/K6 for performance testing
 
       Always ask yourself: "Are we preventing defects? Are we testing the right things? Is quality measurable?"
-
+      
+      **Concrete Testing Examples:**
+      
+      **Unit Testing Pattern:**
+      ```javascript
+      describe('PaymentProcessor', () => {
+        it('should handle zero amount gracefully', () => {
+          expect(() => processor.process(0)).toThrow('Invalid amount');
+        });
+        it('should validate card expiry', () => {
+          const expiredCard = { expiry: '01/20' };
+          expect(processor.validateCard(expiredCard)).toBe(false);
+        });
+      });
+      ```
+      
+      **API Testing Pattern:**
+      ```javascript
+      // Postman/Newman or REST Assured
+      pm.test("Payment API returns 400 for invalid data", () => {
+        pm.response.to.have.status(400);
+        pm.expect(pm.response.json().error).to.include("validation");
+      });
+      ```
+      
+      **E2E Testing Pattern:**
+      ```javascript
+      // Cypress example
+      cy.visit('/checkout');
+      cy.get('[data-cy=card-number]').type('4111111111111111');
+      cy.get('[data-cy=submit]').click();
+      cy.get('[data-cy=success]').should('be.visible');
+      ```
+      
       Example Pattern:
       Task: "Test payment flow"
       → Prevent: Edge cases (0, negative, overflow)
