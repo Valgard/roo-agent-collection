@@ -123,7 +123,8 @@ customModes:
   - [
       "edit",
       {
-          fileRegex: "\\.(md|txt|yaml|yml|json|xml|gitignore|gitattributes|gitmodules|gitkeep|gitconfig|mailmap|exclude|hooks|config|log)$",
+          fileRegex: "\\.(md|txt|yaml|yml|json|xml|gitignore|gitattributes|gitmodules|git\
+            keep|gitconfig|mailmap|exclude|hooks|config|log)$",
           description: "Git configuration, hooks, and version control files"
         }
     ]

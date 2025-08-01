@@ -207,7 +207,8 @@ customModes:
   - [
       "edit",
       {
-          fileRegex: "\\.(md|txt|yaml|yml|json|xml|dockerfile|sh|bash|tf|hcl|toml|ini|conf|config|env|properties|service|log)$",
+          fileRegex: "\\.(md|txt|yaml|yml|json|xml|dockerfile|sh|bash|tf|hcl|toml|ini|con\
+            f|config|env|properties|service|log)$",
           description: "DevOps configuration files, scripts, and infrastructure as code"
         }
     ]
