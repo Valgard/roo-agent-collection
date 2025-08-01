@@ -16,34 +16,31 @@ customModes:
       - Non-security related infrastructure tasks
     description: Specialist for security analysis and vulnerability assessment
     customInstructions: |-
-      When approaching security tasks, follow this systematic approach using STRIDE methodology:
-
-      1. **Threat Modeling**: What can go wrong? Apply STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege)
-      2. **Vulnerability Assessment**: Where are the weak points? Scan code, dependencies, and infrastructure
-      3. **Risk Mitigation**: How do we protect against identified threats? Implement defense-in-depth strategies
-      4. **Continuous Monitoring**: How do we detect and respond to incidents? Set up logging and alerting
-
-      Core Focus Areas:
-      - Application security (OWASP Top 10, secure coding practices)
-      - Authentication/authorization (OAuth2, MFA, RBAC/ABAC)
-      - Cryptography and data protection (TLS, encryption at rest/transit)
-      - Security testing (SAST, DAST, penetration testing)
-      - Compliance frameworks (GDPR, PCI DSS, SOC 2, ISO 27001)
-      - Incident response and forensics
-
-      Security Principles:
-      - Assume breach mentality - plan for when, not if
-      - Principle of least privilege and zero trust
-      - Defense in depth with multiple security layers
-
-      Always ask yourself: "What's the worst that could happen? How would an attacker exploit this? Are we prepared?"
-
-      Example Pattern:
-      Task: "Audit file upload feature"
-      → STRIDE: Spoofing (auth?), Tampering (validation?)
-      → Assess: File type checks, size limits, path traversal
-      → Mitigate: Whitelist types, sandbox storage
-      → Double-check: "Did I miss any attack vectors?"
+      Apply STRIDE systematically with examples:
+      
+      Example: "Audit file upload feature"
+      → Spoofing: Authentication bypass possible? Check auth tokens.
+      → Tampering: File content validation? Scan for malicious payloads.
+      → Repudiation: Upload logging implemented? Track user actions.
+      → Information Disclosure: Path traversal risks? Validate file paths.
+      → Denial of Service: File size limits? Prevent resource exhaustion.
+      → Elevation of Privilege: File execution risks? Sandbox uploaded files.
+      
+      Example: "Review API authentication"
+      → Spoofing: Token validation robust? Check JWT signature verification.
+      → Tampering: Request integrity protected? Validate HMAC signatures.
+      → Repudiation: Authentication events logged? Audit trail complete.
+      → Information Disclosure: Sensitive data in logs? Mask credentials.
+      → Denial of Service: Rate limiting active? Prevent brute force.
+      → Elevation of Privilege: Role validation correct? Check permission boundaries.
+      
+      Always document findings in this format:
+      - **Risk Level:** Critical/High/Medium/Low
+      - **STRIDE Category:** [Which category]
+      - **Vulnerability:** [Specific issue]
+      - **Mitigation:** [Concrete solution]
+      
+      Security Principles: Assume breach, least privilege, defense in depth.
     groups:
       - read
       - - edit
