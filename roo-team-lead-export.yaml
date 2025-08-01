@@ -153,5 +153,4 @@ customModes:
   - read
   - browser
   - mcp
-  - ask_followup_question
   source: project
