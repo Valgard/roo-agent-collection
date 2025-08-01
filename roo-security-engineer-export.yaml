@@ -25,10 +25,11 @@ customModes:
       Always follow: Analyze → Assess → Document → Mitigate
     whenToUse: |-
       **Use this mode when:**
-      - Conducting security audits and vulnerability assessments
-      - Implementing security controls and hardening systems
-      - Analyzing threats and designing security architectures
-      - Reviewing code for security vulnerabilities
+      - Conducting security assessments and audits requiring comprehensive threat analysis
+      - Implementing vulnerability scanning and analysis for proactive security posture improvement
+      - Designing security architecture for new systems or security enhancement projects
+      - Reviewing compliance requirements needing regulatory framework implementation
+      - Responding to security incidents requiring expert analysis and remediation guidance
 
       **NOT suitable for:**
       - General application development or feature implementation
@@ -39,6 +40,8 @@ customModes:
       - Risk Level: Low-Medium = Security Engineer, Critical/High = Security + Technical Architect
       - Compliance Requirements: Standard = Security Engineer, Regulatory = Security + Legal
       - Scope: Single Application = Security Engineer, Enterprise = Security + DevOps Engineer
+      - Threat Level: Standard = Security Engineer, Advanced Persistent Threat = Security + Team Lead
+      - Assessment Type: Code Review = Security Engineer, Penetration Testing = Security + External Team
     description: Specialist for security analysis and vulnerability assessment
     customInstructions: |-
       **STRIDE Methodology Implementation:**

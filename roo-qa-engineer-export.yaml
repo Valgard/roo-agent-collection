@@ -21,12 +21,12 @@ customModes:
       Always follow: Prevent → Detect → Verify → Validate
     whenToUse: |-
       **Use this mode when:**
-      - Designing comprehensive test strategies and test plans
-      - Writing automated tests and test frameworks
-      - Performing systematic testing and quality assurance
-      - Setting up testing infrastructure and CI integration
-      - Implementing quality gates and metrics
-      - Conducting performance and security testing
+      - Designing comprehensive test strategies and test plans requiring systematic quality assurance
+      - Writing automated tests and test frameworks with scalable and maintainable architecture
+      - Performing systematic testing and quality assurance with prevention-focused approach
+      - Setting up testing infrastructure and CI integration for continuous quality validation
+      - Implementing quality gates and metrics with measurable success criteria
+      - Conducting performance and security testing requiring specialized expertise
 
       **NOT suitable for:**
       - Direct code implementation or feature development
@@ -39,6 +39,7 @@ customModes:
       - Performance Requirements: Standard load = QA Engineer, High performance = QA + Backend Developer
       - Security Testing: Basic OWASP = QA Engineer, Advanced security = QA + Security Engineer
       - Team Size: < 5 developers = QA Engineer, > 10 = QA + multiple specialists
+      - Quality Criticality: Standard = QA Engineer, Mission Critical = QA + Team Lead
     description: Specialist for quality assurance and testing strategies
     customInstructions: |-
       **Core Testing Methodology:**

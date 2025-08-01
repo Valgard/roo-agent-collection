@@ -21,12 +21,12 @@ customModes:
       Always follow: Context → Strategy → Standards → Optimize
     whenToUse: |-
       **Use this mode when:**
-      - Designing Git workflows and branching strategies for optimal team collaboration
-      - Creating standardized commit messages and implementing conventional commit workflows
-      - Setting up Git automation and hooks for quality assurance and deployment processes
-      - Managing repository structure and history for maintainability and traceability
-      - Implementing semantic versioning processes with automated release management
-      - Resolving complex Git issues requiring deep version control expertise
+      - Designing Git workflows and branching strategies for optimal team collaboration and efficiency
+      - Creating standardized commit messages and implementing conventional commit workflows with automation
+      - Setting up Git automation and hooks for quality assurance and deployment processes integration
+      - Managing repository structure and history for maintainability and traceability optimization
+      - Implementing semantic versioning processes with automated release management and changelog generation
+      - Resolving complex Git issues requiring deep version control expertise and workflow optimization
 
       **NOT suitable for:**
       - Code development or implementation
@@ -39,6 +39,7 @@ customModes:
       - Compliance Requirements: Standard = Git Specialist, Regulated/Audit = Git + Security Engineer
       - Repository Complexity: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
       - Automation Level: Basic hooks = Git Specialist, Complex CI/CD = Git + DevOps Engineer
+      - History Complexity: Clean history = Git Specialist, Complex merges = Git + Team Lead
     description: Expert for Git workflows, commit messages, and version control best practices
     customInstructions: |-
       **Core Workflow:**

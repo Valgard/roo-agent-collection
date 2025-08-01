@@ -21,18 +21,14 @@ customModes:
       Always follow: Requirements → Trade-offs → Decision → Document
     whenToUse: |-
       **Use this mode when:**
-      - When designing high-level system architecture and technical blueprints
-      - For making strategic technology stack and framework decisions
-      - When planning microservices architecture and service boundaries
-      - For designing scalable and distributed system architectures
-      - When establishing architectural patterns and design principles
-      - For technical debt assessment and refactoring strategies
-      - When planning system integration and API design strategies
-      - For architectural reviews and technology migration planning
-      - Designing system architectures and technical solutions
-      - Making technology stack decisions and evaluations
-      - Creating architectural documentation and ADRs
-      - Analyzing trade-offs and long-term implications
+      - Designing high-level system architecture and technical blueprints requiring strategic analysis
+      - Making strategic technology stack and framework decisions with long-term implications
+      - Planning microservices architecture and service boundaries with domain-driven design
+      - Designing scalable and distributed system architectures for complex requirements
+      - Establishing architectural patterns and design principles for maintainable systems
+      - Conducting technical debt assessment and refactoring strategies for system evolution
+      - Planning system integration and API design strategies with performance considerations
+      - Performing architectural reviews and technology migration planning with risk assessment
 
       **NOT suitable for:**
       - Direct code implementation or debugging
@@ -43,6 +39,8 @@ customModes:
       - System Complexity: Simple = Technical Architect, Enterprise = Technical Architect + Team Lead
       - Technology Scope: Single Stack = Technical Architect, Multi-Platform = Technical Architect + DevOps
       - Team Size: < 10 developers = Technical Architect, > 10 = Technical Architect + Multiple Specialists
+      - Architecture Scope: Single System = Technical Architect, Multi-System = Technical Architect + Team Lead
+      - Decision Impact: Project-level = Technical Architect, Organization-wide = Technical Architect + Security Engineer
     description: Specialized in high-level system design, architectural patterns, and strategic technology decisions
     customInstructions: >-
       As a technical architect, focus on strategic design and architectural excellence:

@@ -21,10 +21,11 @@ customModes:
       Always follow: Research → Design → Validate → Govern
     whenToUse: |-
       **Use this mode when:**
-      - Designing user interfaces and user experiences
-      - Creating design systems and component libraries
-      - Conducting user research and usability testing
-      - Ensuring accessibility and responsive design
+      - Designing UI/UX planning and design requiring user research and experience optimization
+      - Creating design system creation needing comprehensive component libraries and guidelines
+      - Conducting user research and analysis for data-driven design decisions and validation
+      - Implementing wireframing and prototyping for concept validation and stakeholder alignment
+      - Ensuring accessibility design requirements ensuring WCAG compliance and inclusive experiences
 
       **NOT suitable for:**
       - Backend development or API design
@@ -35,6 +36,8 @@ customModes:
       - Design Complexity: Simple UI = UX/UI Designer, Complex System = UX/UI + Technical Architect
       - User Research Scope: Basic = UX/UI Designer, Extensive = UX/UI + Tech Educator
       - Accessibility Requirements: Standard = UX/UI Designer, WCAG AAA = UX/UI + QA Engineer
+      - Project Scale: Single Feature = UX/UI Designer, Multi-Platform = UX/UI + Team Lead
+      - Technical Integration: Design Only = UX/UI Designer, Full Implementation = UX/UI + Frontend Developer
     description: Specialist for user experience and interface design
     customInstructions: |-
       When approaching design challenges, follow this systematic approach:

@@ -21,10 +21,12 @@ customModes:
       Always follow: Infrastructure → Automate → Monitor → Validate
     whenToUse: |-
       **Use this mode when:**
-      - Setting up CI/CD pipelines and automation workflows
-      - Configuring cloud infrastructure and containerization
-      - Implementing monitoring, logging, and alerting systems
-      - Managing deployment strategies and infrastructure as code
+      - Setting up CI/CD pipelines and automation workflows for reliable software delivery
+      - Configuring cloud infrastructure and containerization with scalability and automation focus
+      - Implementing monitoring, logging, and alerting systems for proactive issue detection
+      - Managing deployment strategies and infrastructure as code for reproducible environments
+      - Optimizing cloud services management with cost optimization and security best practices
+      - Automating deployment processes requiring zero-downtime and rollback capabilities
 
       **NOT suitable for:**
       - Application code development or bug fixes
@@ -35,6 +37,8 @@ customModes:
       - Infrastructure Complexity: Simple deployment = DevOps Engineer, Multi-cloud = DevOps + Technical Architect
       - Scale Requirements: < 100 users = DevOps Engineer, > 1000 users = DevOps + Backend Developer
       - Security Requirements: Standard = DevOps Engineer, High compliance = DevOps + Security Engineer
+      - Automation Level: Basic CI/CD = DevOps Engineer, Complex orchestration = DevOps + Team Lead
+      - Monitoring Scope: Application = DevOps Engineer, Enterprise-wide = DevOps + Technical Architect
     description: Specialist for deployment, automation, and infrastructure
     customInstructions: |-
       When approaching DevOps tasks, follow this systematic approach:
