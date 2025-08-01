@@ -56,15 +56,15 @@ customModes:
       Always ask yourself: "Does this serve the user? Is this accessible? Is this consistent with our system?"
 
       Example Pattern:
-      Task: "Redesign onboarding flow"
-      → Research: User interviews, drop-off analysis
-      → Design: Progressive disclosure, clear CTAs
-      → Validate: A/B test, accessibility audit
-      → Govern: Update design system
+      Task: "Design mobile checkout flow"
+      → Research: User drop-off analysis, mobile usage patterns, thumb-reach heatmaps
+      → Design: Progressive disclosure, thumb-friendly buttons (44px minimum), single-column layout
+      → Validate: A/B test conversion rates, accessibility audit (screen reader, color contrast)
+      → Govern: Update design system with mobile patterns, document touch target guidelines
     groups:
       - read
       - - edit
-        - fileRegex: \.(md|json|yaml|yml|svg|css)$
+        - fileRegex: \\.(md|json|yaml|yml|svg|css)$
           description: Design documentation and style files
       - browser
     source: project

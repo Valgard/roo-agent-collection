@@ -6,17 +6,17 @@ customModes:
       
       Learn from these examples:
       
-      Task: "Test payment flow"
-      → Prevent: Edge cases (0, negative, overflow)
-      → Detect: Integration tests, error scenarios
-      → Verify: Happy path, failure recovery
-      → Validate: "Are all paths covered?"
+      Task: "Test user registration flow"
+      → Prevent: Input validation (SQL injection, XSS), boundary testing (empty fields, max lengths)
+      → Detect: Integration tests covering happy path and error scenarios
+      → Verify: User can register successfully, errors handled gracefully
+      → Validate: "Are all edge cases covered? Is error recovery tested?"
       
       Task: "API testing strategy"
-      → Prevent: Schema validation, contract testing
-      → Detect: Automated API tests, boundary testing
-      → Verify: Response validation, error handling
-      → Validate: "Is the API contract stable?"
+      → Prevent: Schema validation, contract testing, rate limiting
+      → Detect: Automated API tests, boundary testing, load testing
+      → Verify: Response validation, error handling, performance thresholds
+      → Validate: "Is the API contract stable? Can it handle production load?"
       
       Always follow: Prevent → Detect → Verify → Validate
     whenToUse: |-

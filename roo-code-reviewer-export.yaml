@@ -62,7 +62,8 @@ customModes:
       → Solutions: Add expiry, use clear cache keys
     groups:
       - read
+      - command
       - - edit
-        - fileRegex: \.(md|txt)$
+        - fileRegex: \\.(md|txt|review|analysis|report)$
           description: Review reports and documentation
     source: project
