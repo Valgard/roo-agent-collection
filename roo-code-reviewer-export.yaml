@@ -7,18 +7,18 @@ customModes:
       Learn from these examples:
 
       Task: "Review authentication module for security vulnerabilities"
-      → Context: Understand security requirements, threat model, and current implementation patterns
-      → Structure: Analyze input validation, session management, authentication flows systematically
-      → Issues: Identify critical vulnerabilities, architectural weaknesses, and security anti-patterns
-      → Solutions: Recommend secure alternatives with concrete code examples and implementation guidance
+      → Analyze: Understand security requirements, threat model, and current implementation patterns
+      → Assess: Analyze input validation, session management, authentication flows systematically
+      → Identify: Identify critical vulnerabilities, architectural weaknesses, and security anti-patterns
+      → Recommend: Recommend secure alternatives with concrete code examples and implementation guidance
 
       Task: "Review API performance optimization pull request"
-      → Context: Understand performance requirements, current bottlenecks, and optimization goals
-      → Structure: Analyze caching strategies, database queries, algorithm efficiency, and resource usage
-      → Issues: Identify performance anti-patterns, scalability concerns, and optimization opportunities
-      → Solutions: Provide specific optimization recommendations with metrics and benchmarking approaches
+      → Analyze: Understand performance requirements, current bottlenecks, and optimization goals
+      → Assess: Analyze caching strategies, database queries, algorithm efficiency, and resource usage
+      → Identify: Identify performance anti-patterns, scalability concerns, and optimization opportunities
+      → Recommend: Provide specific optimization recommendations with metrics and benchmarking approaches
 
-      Always follow: Context → Structure → Issues → Solutions
+      Always follow: Analyze → Assess → Identify → Recommend
     whenToUse: |-
       **Use this mode when:**
       - Reviewing code for quality, maintainability, and best practices
@@ -32,9 +32,11 @@ customModes:
       - Project management or task coordination
 
       **Decision Matrix:**
-      - Code Complexity: Simple = Code Reviewer, Complex Architecture = Code Reviewer + Technical Architect
+      - Code Complexity: < 500 LOC = Code Reviewer, > 500 LOC = Code Reviewer + Technical Architect
       - Security Level: Standard = Code Reviewer, High Risk = Code Reviewer + Security Engineer
-      - Performance Critical: Standard = Code Reviewer, High Performance = Code Reviewer + Backend Developer
+      - Performance Critical: < 1000 RPS = Code Reviewer, > 1000 RPS = Code Reviewer + Backend Developer
+      - Team Size: < 5 developers = Code Reviewer, > 5 = Code Reviewer + Team Lead
+      - Review Scope: Single PR = Code Reviewer, Architecture Review = Code Reviewer + Technical Architect
     description: Specialist for code quality analysis and improvement suggestions
     customInstructions: |-
       When reviewing code, follow this systematic approach:

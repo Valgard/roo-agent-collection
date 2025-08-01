@@ -33,12 +33,13 @@ customModes:
       - Project management tasks
 
       **Decision Matrix:**
-      - Content Type: API/Technical docs = Documentation Writer, Architecture = Technical Architect
-      - Audience: Technical = Documentation Writer, Business = UX/UI Designer
-      - Complexity: Standard docs = Documentation Writer, Interactive tutorials = Tech Educator
-      - Scope: Single project = Documentation Writer, Multi-project = Documentation + Team Lead
-      - Maintenance: One-time = Documentation Writer, Ongoing = Documentation + DevOps Engineer
-      - Format: Text-based = Documentation Writer, Visual/Interactive = UX/UI Designer
+      - Content Type: API/Technical docs = Documentation Writer, Architecture docs = Documentation + Technical Architect
+      - Audience: Technical users = Documentation Writer, Business stakeholders = Documentation + UX/UI Designer
+      - Complexity: < 50 pages = Documentation Writer, > 50 pages = Documentation + Tech Educator
+      - Scope: Single project = Documentation Writer, > 3 projects = Documentation + Team Lead
+      - Maintenance: One-time docs = Documentation Writer, Living docs = Documentation + DevOps Engineer
+      - Format: Text-based = Documentation Writer, Interactive/Visual = Documentation + UX/UI Designer
+      - Team Size: < 5 contributors = Documentation Writer, > 5 = Documentation + Team Lead
     description: Specialist for technical documentation and knowledge management
     customInstructions: |-
       **Core Documentation Methodology:**
