@@ -566,24 +566,111 @@ Every mode MUST check at the beginning of each task whether it is suitable for t
 - **Code Content:** All code, comments, documentation, and files are written in English
 - **Internal Processing:** Thinking and reasoning conducted in German
 
-### Enhanced Handover System
-The team uses a structured handover system for optimal task delegation with 6 distinct patterns:
+### Enhanced Handover System with Integrated Artifact Management
+
+The team uses a comprehensive handover system implementing structured task delegation with integrated artifact management for complete documentation of all valuable results.
+
+#### 🏗️ System Architecture
+
+**Core Components:**
+1. **Handover Templates** - Standardized templates for task delegation
+2. **Quality Standards** - Compliance requirements and metrics (≥95% success rate)
+3. **Artifact Management** - Integrated system for comprehensive result documentation
+4. **Validation Framework** - Quality assurance and monitoring
+5. **Implementation Logic** - Integration into all team modes
+
+#### 📁 Integrated Artifact Management
+
+**Core Principles:**
+- **Comprehensive Documentation:** ALL possible valuable results stored as artifacts (whether requested or not)
+- **Flat Structure:** All artifacts in single directory `docs/.ai-artefacts/`
+- **Title-based Referencing:** Reference name equals document title
+- **URL-safe Filenames:** Automatic conversion (lowercase, hyphens, umlauts converted)
+- **No Categorization:** Uniform treatment of all artifacts
+
+**Workflow:**
+1. Create artifacts with descriptive titles for all valuable results
+2. Store in `docs/.ai-artefacts/` with URL-safe filenames
+3. Reference using full document titles in handover templates
+4. Include all artifact references in completion signals
+
+**Example Conversion:**
+`Complete System Architecture with Component Design` → `complete-system-architecture-with-component-design.md`
+
+#### 🔄 Handover Patterns
 
 **Core Handover Patterns:**
 - **Sequential**: Linear workflow (Architect → Code → Review)
 - **Parallel**: Concurrent tasks coordinated by Team Lead
-- **Coordinated Sequential**: Team Lead → Specialist → Team Lead (quality-focused)
+- **Coordinated Sequential ⭐**: Team Lead → Specialist → Team Lead (quality-focused with context accumulation)
 - **Conditional**: Decision-based routing based on results
 
 **Advanced Handover Patterns:**
 - **Coordinated Conditional ⭐⭐**: Intelligent specialist assignment based on quantifiable criteria
 - **Hybrid Coordinated Sequential-Conditional ⭐⭐⭐**: Adaptive workflow evolution with real-time optimization
 
-**Handover Quality Standards:**
-- **Standard Patterns**: ≥ 95% success rate, ≥ 98% context completeness
-- **Advanced Patterns**: ≥ 97% success rate, ≥ 99% context completeness
-- **Autonomous Execution**: ≥ 90% without additional queries
-- **Quality Score**: ≥ 4.5/5.0 overall handover result quality
+#### 📋 Handover Template Structure
+
+```markdown
+## Handover Context
+**Original Request:** [Complete original user request]
+**Current Phase:** [Current project phase]
+**Completed Work Summary:** [Summary of completed work]
+
+## Task Specification
+**Target Mode:** [Target mode slug]
+**Specific Task:** [Precise task description]
+**Scope Boundaries:**
+- ✅ **Include:** [Explicit inclusions]
+- ❌ **Exclude:** [Explicit exclusions]
+
+## Created Artifacts
+- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
+- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
+- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
+
+## Expected Deliverables
+**Primary Output:** [Main result - always as artifact]
+**Mandatory Artifact Creation:**
+- **All possible valuable results** as separate artifacts with descriptive titles
+- **Proactive documentation** of valuable results even when not explicitly requested
+**Completion Signal:** [attempt_completion with complete artifact references]
+```
+
+#### 🎯 Quality Standards
+
+| Metric | Target Value | Description |
+|--------|--------------|-------------|
+| **Handover Success Rate** | ≥ 95% | Successful task delegations |
+| **Context Completeness** | ≥ 98% | Completeness of context transfer |
+| **Autonomous Execution** | ≥ 90% | Independent execution without queries |
+| **Quality Score** | ≥ 4.5/5.0 | Overall quality of handover results |
+| **Advanced Patterns** | ≥ 97% | Success rate for ⭐⭐ and ⭐⭐⭐ patterns |
+
+#### 🔧 Implementation Requirements
+
+**Global Handover Instructions** (for all modes):
+```markdown
+## Mandatory Handover Process
+Before any use of `new_task` or `switch_mode`:
+
+1. **Perform handover validation**
+2. **Template-based context transfer**
+3. **Artifact management integration**
+4. **Chain-of-thought documentation**
+5. **Quality check before execution**
+
+## Artifact Management Requirements
+For all handover processes - **MANDATORY COMPREHENSIVE DOCUMENTATION**:
+
+1. **Complete Artifact Creation:** Create ALL possible valuable results as artifacts
+2. **Proactive Storage:** Store all artifacts in `docs/.ai-artefacts/` with URL-safe filenames
+3. **Full Referencing:** Use complete document titles as reference names
+4. **Handover Integration:** Include all artifact references in handover templates
+5. **Quality Assurance:** Validate completeness and reference consistency
+
+**Core Principle:** Every task should document all possible valuable results and make them available for subsequent modes, even if not explicitly requested.
+```
 
 **Mode Switching Protocol:**
 When switching modes, create fully specified subtasks using standardized templates containing:
@@ -595,6 +682,7 @@ When switching modes, create fully specified subtasks using standardized templat
 - Expected deliverables and success criteria
 - For file operations: complete intended content (no references or summaries)
 - Handover reasoning and workflow integration
+- **Comprehensive artifact management integration**
 
 ### Quality Standards
 - Follow industry best practices for respective programming languages
@@ -739,14 +827,10 @@ Based on advanced prompt engineering techniques:
 
 ```
 
-├── README.md                              # This documentation with Handover-System
+├── README.md                              # This documentation with integrated Handover System
 ├── global-instructions.md                 # Global instructions with Enhanced Handover Protocol
-├── handover-system/                       # Complete Handover-System Documentation
-│   ├── README.md                          # Handover-System Overview
-│   ├── handover-templates.md              # Standardized Handover Templates
-│   ├── handover-standards.md              # Quality Standards and Compliance
-│   ├── handover-implementation.md         # Implementation Logic for Modi
-│   └── handover-validation-testing.md     # Validation and Testing Framework
+├── handover-system/                       # Complete Handover System Documentation
+│   └── README.md                          # Comprehensive Handover System with Artifact Management (v2.0.0)
 ├── roo-team-lead-export.yaml             # Team Lead mode (Coordination specialist)
 ├── roo-fullstack-developer-export.yaml   # Full-Stack Developer mode
 ├── roo-backend-developer-export.yaml     # Backend Developer mode
@@ -763,16 +847,18 @@ Based on advanced prompt engineering techniques:
 └── roo-documentation-writer-export.yaml  # Documentation Writer mode
 ```
 
-### Enhanced Handover System Integration
-The complete handover system is documented in the `handover-system/` directory and provides:
+### Integrated Handover System with Artifact Management
+The enhanced handover system is now **fully integrated** into this main documentation and provides:
 - **6 Distinct Handover Patterns** including advanced Coordinated Conditional ⭐⭐ and Hybrid ⭐⭐⭐ patterns
-- **Structured Templates** for all handover types with pattern-specific variations
+- **Integrated Artifact Management** with comprehensive documentation of ALL valuable results
+- **Structured Templates** for all handover types with artifact management integration
 - **Enhanced Quality Standards** with measurable metrics (≥95% standard, ≥97% advanced patterns)
-- **Intelligent Decision Logic** for automatic specialist assignment based on quantifiable criteria
-- **Implementation Logic** for all team modes with advanced pattern support
-- **Comprehensive Validation Framework** with automated tests for all patterns
-- **Real-time Workflow Adaptation** with cross-pattern transition capabilities
-- **Continuous Improvement** through monitoring, analytics, and pattern optimization
+- **Proactive Documentation** storing all possible valuable results in `docs/.ai-artefacts/`
+- **Title-based Referencing** with URL-safe filename conversion
+- **Flat Storage Structure** without categorization for maximum simplicity
+- **Implementation Logic** for all team modes with comprehensive artifact support
+- **Quality Assurance Framework** with validation and monitoring capabilities
+- **Complete Integration** eliminating redundancy and ensuring consistency
 
 ## Contributing
 

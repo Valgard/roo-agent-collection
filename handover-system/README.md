@@ -13,6 +13,27 @@ The Roo Code Handover System implements a structured, quality-assured process fo
 3. **[Handover Implementation](handover-implementation.md)** - Integration into existing modes
 4. **[Validation & Testing](handover-validation-testing.md)** - Quality assurance and monitoring
 5. **[Result Standards](handover-result-standards.md)** - Comprehensive standards for result return and quality validation
+6. **Artefakt-Management** - Integriertes System für strukturierte Artefakt-Speicherung und -Referenzierung (vollständig in diese Dokumentation integriert)
+
+### Integrated Artifact Management
+
+The Artifact Management System is an **integral component** of the Handover System, implementing proactive documentation of all valuable results during task execution.
+
+**Core Principles:**
+- **Comprehensive Documentation:** All possible valuable results are stored as artifacts (whether requested or not)
+- **Flat Structure:** All artifacts in single directory `docs/.ai-artefacts/`
+- **Title-based Referencing:** Reference name equals document title
+- **URL-safe Filenames:** Automatic conversion (lowercase, hyphens, umlauts converted)
+- **No Categorization:** Uniform treatment of all artifacts
+
+**Workflow:**
+1. Create artifacts with descriptive titles for all valuable results
+2. Store in `docs/.ai-artefacts/` with URL-safe filenames
+3. Reference using full document titles in handover templates
+4. Include all artifact references in completion signals
+
+**Example Conversion:**
+`Complete System Architecture with Component Design` → `complete-system-architecture-with-component-design.md`
 
 ### Handover Patterns
 
@@ -99,14 +120,30 @@ Team Lead → Architect → Team Lead → [Complexity Assessment] →
 **Primary Files:** [Main files with purpose]
 **Related Files:** [Related files with context]
 
+## Created Artifacts
+- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md) - Comprehensive architectural documentation
+- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md) - Detailed implementation planning
+- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md) - Complete system analysis
+- [Risk Assessment and Mitigation Strategies](docs/.ai-artefacts/risk-assessment-and-mitigation-strategies.md) - Identified risks and solutions
+- [Architecture Decision Rationale](docs/.ai-artefacts/architecture-decision-rationale.md) - Why this solution was chosen
+- [Technology Stack Evaluation](docs/.ai-artefacts/technology-stack-evaluation.md) - Comparison of different options
+- [Alternative Implementation Approaches](docs/.ai-artefacts/alternative-implementation-approaches.md) - Rejected but documented options
+- [Future Scaling Alternatives](docs/.ai-artefacts/future-scaling-alternatives.md) - Long-term options
+- [Test Strategies and Validation Plan](docs/.ai-artefacts/test-strategies-and-validation-plan.md) - Comprehensive QA documentation
+- [Performance Benchmarks and Metrics](docs/.ai-artefacts/performance-benchmarks-and-metrics.md) - Measurable quality criteria
+
 ## Dependencies & Constraints
 **Technical Dependencies:** [External dependencies]
 **Business Constraints:** [Business limitations]
 **Mode-Specific Constraints:** [Tool restrictions]
 
 ## Expected Deliverables
-**Primary Output:** [Main result]
-**Completion Signal:** [attempt_completion requirements]
+**Primary Output:** [Main result - always as artifact]
+**Mandatory Artifact Creation:**
+- **All possible valuable results** as separate artifacts with descriptive titles
+- **Without categorization or distinction** - each artifact is treated uniformly
+- **Proactive documentation** of valuable results even when not explicitly requested
+**Completion Signal:** [attempt_completion with **complete** artifact references of all created documents]
 ```
 
 ### Specialized Templates
@@ -149,8 +186,20 @@ Before any use of `new_task` or `switch_mode`:
 
 1. **Perform handover validation**
 2. **Template-based context transfer**
-3. **Chain-of-Thought documentation**
-4. **Quality check before execution**
+3. **Artefakt-Management integration**
+4. **Chain-of-Thought documentation**
+5. **Quality check before execution**
+
+## Artifact Management Requirements
+For all handover processes - **MANDATORY COMPREHENSIVE DOCUMENTATION**:
+
+1. **Complete Artifact Creation:** Create **ALL** possible valuable results as artifacts without categorization
+2. **Proactive Storage:** Store all artifacts in `docs/.ai-artefacts/` with URL-safe filenames  
+3. **Full Referencing:** Use complete document titles as reference names in result templates
+4. **Handover Integration:** Include all artifact references in handover templates
+5. **Quality Assurance:** Validate completeness, title uniqueness and reference consistency
+
+**Core Principle:** Every task should document all possible valuable results and make them available for subsequent modes, even if not explicitly requested.
 ```
 
 **Mode-specific Extensions**:
@@ -168,12 +217,17 @@ Before any use of `new_task` or `switch_mode`:
 ## Handover Context
 [Complete context with template]
 
+## Artefakt-Management Integration
+**Artefakt-Speicherung:** Alle erstellten Artefakte in `docs/.ai-artefacts/` mit beschreibenden Titeln
+**Referenzierung:** Vollständige Dokumenttitel als Referenznamen verwenden
+**Dateinamen:** URL-sichere Konvertierung der Titel (Kleinbuchstaben, Bindestriche)
+
 ## Autonomous Execution Confirmation
 This handover contains all information for autonomous execution.
 If information is missing: attempt_completion with gap report.
 
 ## Completion Signal Required
-Upon task completion: attempt_completion with comprehensive summary.
+Upon task completion: attempt_completion with comprehensive summary including artifact references.
 </message>
 </new_task>
 ```
@@ -378,6 +432,7 @@ advanced_patterns:
 - **Consistent Quality** across all modes and patterns
 - **Improved Project Oversight** with intelligent coordination
 - **Adaptive Quality Assurance** matching complexity and risk levels
+- **Proactive Artifact Management** for complete documentation of **all** possible results in handover processes
 
 ### Efficiency Gains
 - **Faster Task Delegation** with intelligent routing
@@ -387,6 +442,9 @@ advanced_patterns:
 - **Dynamic Resource Optimization** based on real-time assessment
 - **Streamlined Result Processing** with standardized formats
 - **Improved Handover Chain Efficiency** through optimized context transfer
+- **Proactive Artifact Storage** eliminates information loss through documentation of all valuable results
+- **Complete Referencing** improves traceability through comprehensive documentation of all process steps
+- **Comprehensive Knowledge Preservation** through storage of valuable results even when not explicitly requested
 
 ### Advanced Capabilities
 - **Intelligent Decision Making** through conditional logic engines
@@ -412,7 +470,7 @@ advanced_patterns:
 ---
 
 **Status**: ✅ Fully implemented and tested
-**Version**: 1.0.0
-**Last Updated**: 2025-01-01
+**Version**: 2.0.0
+**Last Updated**: 2025-08-01
 
 This handover system ensures that task delegations between Roo Code modes run in a structured, quality-assured, and efficient manner, with special focus on the **Coordinated Sequential Pattern** for complex projects.

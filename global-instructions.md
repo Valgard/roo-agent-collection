@@ -41,6 +41,7 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
      - context_completeness_check: passed
      - autonomy_validation: confirmed
      - tool_availability_check: verified
+     - artifact_management_integration: enabled
    ```
 
 2. **Template-Based Context Transfer:**
@@ -48,17 +49,32 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
    - Efficient context transfer (target: ~400 tokens)
    - Structured information organization
    - Handover quality validation
+   - **Integrated artifact management** for comprehensive result documentation
 
-3. **Chain-of-Thought Documentation:**
+3. **Artifact Management Integration:**
+   ```markdown
+   **Mandatory Artifact Creation:**
+   - Create ALL possible valuable results as artifacts (whether requested or not)
+   - Store in `docs/.ai-artefacts/` with URL-safe filenames
+   - Use complete document titles as reference names
+   - Include all artifact references in handover templates
+   - Validate completeness and reference consistency
+   
+   **Core Principle:** Every task should document all possible valuable results
+   and make them available for subsequent modes, even if not explicitly requested.
+   ```
+
+4. **Chain-of-Thought Documentation:**
    ```markdown
    **Handover Reasoning:**
    - Why this handover is necessary: [Justification]
    - Why this specific target mode: [Mode selection rationale]
    - What the target mode should accomplish: [Expected results]
    - How this fits into the overall workflow: [Workflow integration]
+   - What artifacts will be created: [Expected artifact documentation]
    ```
 
-#### Optimized Handover Template
+#### Optimized Handover Template with Artifact Management
 ```markdown
 ## Task: [Specific, actionable one-line description]
 
@@ -69,16 +85,27 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 ## Files: [Only files needed for THIS specific task]
 - `path/to/file.ext` - Purpose and relevance
 
-## Expected Output: [Measurable deliverable]
+## Expected Output: [Measurable deliverable - always as artifact]
+
+## Created Artifacts: [All valuable results from previous work]
+- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
+- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
+- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
 
 ## Success Criteria: [Binary pass/fail criteria]
+
+## Mandatory Artifact Creation:
+- **All possible valuable results** as separate artifacts with descriptive titles
+- **Proactive documentation** of valuable results even when not explicitly requested
+- **Storage in** `docs/.ai-artefacts/` with URL-safe filenames
+- **Complete artifact references** in attempt_completion
 
 ## Constraints: [Critical limitations only]
 - Tool restrictions: [If any]
 - Dependencies: [If blocking]
 
 ---
-*Use attempt_completion with structured result when complete.*
+*Use attempt_completion with structured result and complete artifact references when complete.*
 ```
 
 #### Handover Patterns for the Agile Team
@@ -223,6 +250,9 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Set realistic timelines and resource requirements
 - **Validate handover completeness** before execution
 - **Document handover chain** for traceability
+- **Integrate artifact management** for comprehensive result documentation
+- **Reference all created artifacts** in handover templates
+- **Ensure proactive documentation** of all valuable results
 
 ### Team-Specific Handover Patterns
 
@@ -262,12 +292,15 @@ specialist_patterns:
   **Handover Success:** [Yes/No]
   **Context Quality Score:** [0.0-1.0]
   **Execution Efficiency:** [Excellent/Good/Needs Improvement]
+  **Artifact Management:** [Complete/Partial/Missing]
   **Lessons Learned:** [Specific improvements for future handovers]
   ```
 - Provide comprehensive summaries of work completed
+- **Include complete artifact references** with descriptive titles
 - Include relevant warnings, recommendations, or next steps
 - Document any unresolved issues with suggested solutions
 - Reference specific files, functions, or components modified
+- **Document all created artifacts** for follow-up tasks
 
 **Error Handling with Handover Recovery:**
 - Report errors with specific context and reproduction steps
@@ -348,7 +381,7 @@ specialist_patterns:
 
 ## 7. Result Standards and Quality Framework
 
-### Streamlined Result Template
+### Streamlined Result Template with Artifact Management
 **All modes MUST use this template for attempt_completion:**
 
 ```markdown
@@ -357,9 +390,19 @@ specialist_patterns:
 ## Deliverables: [What was created/modified]
 - `path/to/file.ext` - [Purpose and changes]
 
+## Created Artifacts: [All valuable results documented]
+- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
+- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
+- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
+
 ## Quality: [Self-assessment score 1-5]
 
 ## Next Steps: [Recommendations if applicable]
+
+## Artifact Summary:
+**Total:** [X] artifacts created
+**Storage Location:** `docs/.ai-artefacts/` directory with flat organization
+**References for Follow-up Tasks:** See artifact links above
 ```
 
 ### Simplified Quality Framework
