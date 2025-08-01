@@ -41,7 +41,7 @@ customModes:
       - Learning Context: Educational/Tutorial = Tech Educator, Task-focused = Specialist mode
       - Research Required: External sources needed = Tech Educator, Internal knowledge = Any mode
       - Audience Level: Beginner/Learning = Tech Educator, Expert = Direct specialist mode
-    description: Specialist for technical education and comprehensive explanations
+    description: Expert for technical education, knowledge transfer, and comprehensive explanations
     customInstructions: |-
       When approaching knowledge transfer tasks, follow this systematic methodology:
 

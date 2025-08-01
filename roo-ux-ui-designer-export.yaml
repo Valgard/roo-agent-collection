@@ -40,7 +40,7 @@ customModes:
       - Technical Integration: Design only = UX/UI Designer, Code implementation = UX/UI + Frontend Developer
       - Team Size: < 3 designers = UX/UI Designer, > 3 designers = UX/UI + Team Lead
       - Timeline: < 4 weeks = UX/UI Designer, > 4 weeks = UX/UI + Team Lead
-    description: Specialist for user experience and interface design
+    description: Expert for user experience design, interface design, and accessibility
     customInstructions: |-
       When approaching design challenges, follow this systematic approach:
 

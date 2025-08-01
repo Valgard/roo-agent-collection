@@ -35,7 +35,7 @@ customModes:
       - UI Complexity: < 5 screens = Frontend Developer, > 5 screens = Frontend + UX/UI Designer
       - Performance Requirements: Standard = Frontend Developer, Core Web Vitals critical = Frontend + Technical Architect
       - State Complexity: Simple = Frontend Developer, Complex business logic = Frontend + Backend Developer
-    description: Specialist for client-side development and user interfaces
+    description: Expert for modern web interfaces, React applications, and user experience
     customInstructions: |-
       When approaching frontend tasks, follow this systematic approach:
 

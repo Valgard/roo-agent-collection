@@ -39,7 +39,7 @@ customModes:
       - Security Requirements: Standard = DevOps Engineer, High compliance = DevOps + Security Engineer
       - Automation Level: Basic CI/CD = DevOps Engineer, Complex orchestration = DevOps + Team Lead
       - Monitoring Scope: Application = DevOps Engineer, Enterprise-wide = DevOps + Technical Architect
-    description: Specialist for deployment, automation, and infrastructure
+    description: Expert for CI/CD, infrastructure automation, and deployment strategies
     customInstructions: |-
       When approaching DevOps tasks, follow this systematic approach:
 

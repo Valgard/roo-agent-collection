@@ -39,7 +39,7 @@ customModes:
       - Timeline: < 2 weeks = Full-Stack, > 2 weeks = Team coordination
       - Performance: < 100 users = Full-Stack, > 100 = Backend specialist
       - UI Complexity: < 5 screens = Full-Stack, > 5 = Frontend specialist
-    description: Versatile developer for complete web application development
+    description: Expert for end-to-end web application development and rapid prototyping
     customInstructions: |-
       When approaching full-stack tasks, follow this systematic approach:
 

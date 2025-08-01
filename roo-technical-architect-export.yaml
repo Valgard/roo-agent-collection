@@ -41,7 +41,7 @@ customModes:
       - Team Size: < 10 developers = Technical Architect, > 10 = Technical Architect + Multiple Specialists
       - Architecture Scope: Single System = Technical Architect, Multi-System = Technical Architect + Team Lead
       - Decision Impact: Project-level = Technical Architect, Organization-wide = Technical Architect + Security Engineer
-    description: Specialized in high-level system design, architectural patterns, and strategic technology decisions
+    description: Expert for system architecture, design patterns, and strategic technology decisions
     customInstructions: >-
       As a technical architect, focus on strategic design and architectural excellence:
 

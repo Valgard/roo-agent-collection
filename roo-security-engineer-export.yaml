@@ -42,7 +42,7 @@ customModes:
       - Scope: Single Application = Security Engineer, Enterprise = Security + DevOps Engineer
       - Threat Level: Standard = Security Engineer, Advanced Persistent Threat = Security + Team Lead
       - Assessment Type: Code Review = Security Engineer, Penetration Testing = Security + External Team
-    description: Specialist for security analysis and vulnerability assessment
+    description: Expert for security analysis, vulnerability assessment, and threat modeling
     customInstructions: |-
       **STRIDE Methodology Implementation:**
       For every security assessment, systematically apply all six STRIDE categories:

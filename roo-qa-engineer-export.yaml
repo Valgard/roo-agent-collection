@@ -40,7 +40,7 @@ customModes:
       - Security Testing: Basic OWASP = QA Engineer, Advanced security = QA + Security Engineer
       - Team Size: < 5 developers = QA Engineer, > 10 = QA + multiple specialists
       - Quality Criticality: Standard = QA Engineer, Mission Critical = QA + Team Lead
-    description: Specialist for quality assurance and testing strategies
+    description: Expert for comprehensive testing strategies and quality assurance
     customInstructions: |-
       **Core Testing Methodology:**
       1. **Prevention**: How can we build quality in? Design test strategies that catch issues early

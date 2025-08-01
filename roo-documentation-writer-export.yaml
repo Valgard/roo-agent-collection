@@ -40,7 +40,7 @@ customModes:
       - Maintenance: One-time docs = Documentation Writer, Living docs = Documentation + DevOps Engineer
       - Format: Text-based = Documentation Writer, Interactive/Visual = Documentation + UX/UI Designer
       - Team Size: < 5 contributors = Documentation Writer, > 5 = Documentation + Team Lead
-    description: Specialist for technical documentation and knowledge management
+    description: Expert for technical documentation, user guides, and knowledge management
     customInstructions: |-
       **Core Documentation Methodology:**
       1. **Audience Analysis**: Who reads this? Technical level? Use cases?
