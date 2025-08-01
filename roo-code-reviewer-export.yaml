@@ -75,10 +75,10 @@ customModes:
       → Solutions: Add expiry, use clear cache keys
     groups:
       - read
-      - command
       - - edit
-        - fileRegex: \.(md|txt|review|analysis|report)$
-          description: Review reports and documentation
+        - fileRegex: \.(md|txt|review|analysis|report|json|yaml|yml)$
+          description: Review reports, analysis documents, and structured data files
+      - command
       - browser
       - mcp
     source: project

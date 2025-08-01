@@ -80,8 +80,8 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \.(md|json|yaml|yml|svg|css|scss|sass|less|styl)$
-          description: Design documentation, style files, and CSS preprocessors
+        - fileRegex: \.(md|json|yaml|yml|svg|css|scss|sass|less|styl|html|htm)$
+          description: Design documentation, style files, CSS preprocessors, and markup files
       - command
       - browser
       - mcp

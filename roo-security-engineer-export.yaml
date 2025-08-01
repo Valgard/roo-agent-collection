@@ -216,8 +216,8 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: \.(md|txt|yaml|yml|json|security|audit|conf|env|pem|key|crt)$
-          description: Security documentation, configuration, audit files, and security certificates
+        - fileRegex: \.(md|txt|yaml|yml|json|xml|security|audit|conf|config|env|pem|key|crt|policy|rules|log)$
+          description: Security documentation, configuration files, audit reports, certificates, and security policies
       - command
       - browser
       - mcp
