@@ -1,6 +1,6 @@
 # RooCode Agile Software Development Team
 
-A comprehensive collection of 11 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
+A comprehensive collection of 13 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
 
 ## Overview
 
@@ -20,7 +20,9 @@ This project provides a complete software development team through specialized R
 | 🔐     | Security Engineer      | `security-engineer`      | Security analysis and protection         |
 | 🎯     | UX/UI Designer         | `ux-ui-designer`         | User experience and interface design     |
 | 👁️     | Code Reviewer          | `code-reviewer`          | Code quality analysis                    |
-| 🔀 | Git Specialist | `git-specialist` | Git workflows and version control |
+| 🔀     | Git Specialist        | `git-specialist`         | Git workflows and version control        |
+| 🐛     | Debug Engineer         | `debug-engineer`         | Systematic debugging and root cause analysis |
+| 📚     | Knowledge Engineer     | `knowledge-engineer`     | Technical education and comprehensive explanations |
 
 ## Installation
 
@@ -43,6 +45,8 @@ This project provides a complete software development team through specialized R
    - `roo-ux-ui-designer-export.yaml`
    - `roo-code-reviewer-export.yaml`
    - `roo-git-specialist-export.yaml`
+   - `roo-debug-engineer-export.yaml`
+   - `roo-knowledge-engineer-export.yaml`
 
 ### Step 3: Verify Installation
 Ensure all modes are available in your RooCode interface and that the Team Lead mode is set as your primary entry point for new projects.
@@ -78,7 +82,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Rapid prototyping needs
 - General web development without specialization requirements
 
-**Permissions:** Read, Edit, Command, Browser
+**Permissions:** Read, Edit, Command, Browser, MCP
 
 ### 🔧 Backend Developer
 **Primary Responsibilities:**
@@ -95,7 +99,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Server performance optimization
 - Third-party service integration
 
-**Permissions:** Read, Edit, Command
+**Permissions:** Read, Edit, Command, Browser, MCP
 
 ### 🎨 Frontend Developer
 **Primary Responsibilities:**
@@ -112,7 +116,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Responsive design implementation
 - Client-side functionality
 
-**Permissions:** Read, Edit, Command, Browser
+**Permissions:** Read, Edit, Command, Browser, MCP
 
 ### 🏛️ Technical Architect
 **Primary Responsibilities:**
@@ -129,7 +133,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Complex system design decisions
 - Architecture reviews and assessments
 
-**Permissions:** Read, Edit (documentation and diagrams only)
+**Permissions:** Read, Edit (documentation and diagrams only), Browser, MCP
 
 ### 🔄 DevOps Engineer
 **Primary Responsibilities:**
@@ -146,7 +150,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Cloud infrastructure configuration
 - Deployment automation
 
-**Permissions:** Read, Edit, Command
+**Permissions:** Read, Edit, Command, Browser, MCP
 
 ### 🧪 QA Engineer
 **Primary Responsibilities:**
@@ -163,7 +167,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Performance and load testing
 - Bug tracking and test management
 
-**Permissions:** Read, Edit, Command, Browser
+**Permissions:** Read, Edit, Command, Browser, MCP
 
 ### 🔐 Security Engineer
 **Primary Responsibilities:**
@@ -180,7 +184,7 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Compliance requirements
 - Security incident response
 
-**Permissions:** Read, Edit (security documentation only), Command
+**Permissions:** Read, Edit (security documentation and source code), Command, Browser
 
 ### 🎯 UX/UI Designer
 **Primary Responsibilities:**
@@ -232,6 +236,40 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Managing repository structure and history
 - Implementing semantic versioning processes
 - Resolving complex Git issues
+
+### 🐛 Debug Engineer
+**Primary Responsibilities:**
+- Systematic debugging and root cause analysis
+- Issue reproduction and controlled hypothesis testing
+- Performance bottleneck identification and resolution
+- Error log analysis and pattern recognition
+- Debugging tool mastery and methodology implementation
+
+**When to Use:**
+- Investigating production issues and critical bugs
+- Analyzing complex error logs and stack traces
+- Reproducing intermittent bugs with reliable test cases
+- Conducting systematic root cause analysis
+- Performance debugging requiring profiling
+
+**Permissions:** Read, Edit, Command, Browser, MCP
+
+### 📚 Knowledge Engineer
+**Primary Responsibilities:**
+- Technical concept explanation and education
+- Comprehensive documentation and tutorial creation
+- Technology research and comparison analysis
+- Code analysis with educational walkthroughs
+- Best practices guidance and rationale
+
+**When to Use:**
+- Explaining complex technical concepts and architectures
+- Creating comprehensive documentation and tutorials
+- Conducting technology research and recommendations
+- Providing detailed technical explanations
+- Educational code analysis and walkthroughs
+
+**Permissions:** Read, Browser, MCP
 
 **Permissions:** Read, Command
 
@@ -422,7 +460,10 @@ Team Lead → Security Engineer → Team Lead → QA Engineer → Team Lead → 
 ├── roo-security-engineer-export.yaml     # Security Engineer mode
 ├── roo-ux-ui-designer-export.yaml        # UX/UI Designer mode
 ├── roo-code-reviewer-export.yaml         # Code Reviewer mode
-└── roo-git-specialist-export.yaml         # Git Specialist mode
+├── roo-git-specialist-export.yaml        # Git Specialist mode
+├── roo-debug-engineer-export.yaml        # Debug Engineer mode
+├── roo-knowledge-engineer-export.yaml    # Knowledge Engineer mode
+└── IMPLEMENTATION-REPORT.md              # Implementation report with optimizations
 ```
 
 ### Enhanced Handover System Integration
