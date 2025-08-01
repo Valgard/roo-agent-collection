@@ -82,7 +82,7 @@ customModes:
       - [
           "edit",
           {
-            fileRegex: "\\.(md|json|yaml|yml|svg|css|scss|sass|less|styl|html|htm)$",
+            fileRegex: "\\.(md|json|yaml|yml|svg|css|scss|sass|less|styl|html|htm|txt)$",
             description: "Design documentation, style files, CSS preprocessors, and markup files",
           },
         ]

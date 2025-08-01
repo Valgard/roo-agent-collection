@@ -119,6 +119,13 @@ customModes:
       → Optimize: Automate repetitive tasks, ensure fast feedback
     groups:
       - read
+      - [
+          "edit",
+          {
+            fileRegex: "\\.(md|txt|yaml|yml|json|xml|gitignore|gitattributes|gitmodules|gitkeep|gitconfig|mailmap|exclude|info|hooks|pre-commit|post-commit|pre-push|post-receive|pre-receive|update|post-update|pre-rebase|post-rewrite|pre-auto-gc|post-checkout|post-merge|prepare-commit-msg|commit-msg|applypatch-msg|pre-applypatch|post-applypatch|rebase-apply|rebase-merge|cherry-pick-head|merge-head|fetch-head|orig-head|packed-refs|shallow|grafts|info-refs|objects-info-packs|config|description|head|index|logs-head|logs-refs|refs-heads|refs-remotes|refs-tags|refs-stash|worktrees|log)$",
+            description: "Git configuration, hooks, and version control files",
+          },
+        ]
       - command
       - browser
       - mcp

@@ -204,7 +204,13 @@ customModes:
       Always prioritize automation, security, and reliability in DevOps solutions.
     groups:
       - read
-      - edit
+      - [
+          "edit",
+          {
+            fileRegex: "\\.(md|txt|yaml|yml|json|xml|dockerfile|sh|bash|zsh|fish|ps1|bat|cmd|tf|hcl|toml|ini|conf|config|env|properties|service|timer|socket|target|mount|automount|swap|path|slice|scope|device|netdev|link|network|dhcp|dnssd|resolve|ntp|timesyncd|journal|coredump|sleep|logind|machined|importd|localed|timedated|hostnamed|networkd|resolved|systemd|override|drop-in|log)$",
+            description: "DevOps configuration files, scripts, and infrastructure as code",
+          },
+        ]
       - command
       - browser
       - mcp
