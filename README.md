@@ -8,49 +8,59 @@ This project provides a complete software development team through specialized R
 
 ### Team Structure
 
-| Emoji | Name                   | Slug                     | Primary Function                         |
-| ----- | ---------------------- | ------------------------ | ---------------------------------------- |
-| 👔     | Team Lead              | `team-lead`              | Project coordination and task delegation |
-| 🚀     | Full-Stack Developer   | `fullstack-developer`    | Complete web application development     |
-| 🔧     | Backend Developer      | `backend-developer`      | Server-side development and APIs         |
-| 🎨     | Frontend Developer     | `frontend-developer`     | Client-side development and UI           |
-| 🏛️     | Technical Architect    | `technical-architect`    | System design and architecture           |
-| 🔄     | DevOps Engineer        | `devops-engineer`        | Deployment and infrastructure            |
-| 🧪     | QA Engineer            | `qa-engineer`            | Quality assurance and testing            |
-| 🔐     | Security Engineer      | `security-engineer`      | Security analysis and protection         |
-| 🎯     | UX/UI Designer         | `ux-ui-designer`         | User experience and interface design     |
-| 👁️     | Code Reviewer          | `code-reviewer`          | Code quality analysis                    |
-| 🔀     | Git Specialist        | `git-specialist`         | Git workflows and version control        |
-| 🐛     | Debug Specialist       | `debug-specialist`       | Systematic debugging and root cause analysis |
-| 📚     | Tech Educator          | `tech-educator`          | Technical education and comprehensive explanations |
-| 📝     | Documentation Writer   | `documentation-writer`   | Technical documentation and knowledge management   |
+| Emoji  | Name                 | Slug                   | Primary Function                                   |
+| ------ | -------------------- | ---------------------- | -------------------------------------------------- |
+| 👔     | Team Lead            | `team-lead`            | Project coordination and task delegation           |
+| 🚀     | Full-Stack Developer | `fullstack-developer`  | Complete web application development               |
+| 🔧     | Backend Developer    | `backend-developer`    | Server-side development and APIs                   |
+| 🎨     | Frontend Developer   | `frontend-developer`   | Client-side development and UI                     |
+| 🏛️     | Technical Architect  | `technical-architect`  | System design and architecture                     |
+| 🔄     | DevOps Engineer      | `devops-engineer`      | Deployment and infrastructure                      |
+| 🧪     | QA Engineer          | `qa-engineer`          | Quality assurance and testing                      |
+| 🔐     | Security Engineer    | `security-engineer`    | Security analysis and protection                   |
+| 🎯     | UX/UI Designer       | `ux-ui-designer`       | User experience and interface design               |
+| 👁️     | Code Reviewer        | `code-reviewer`        | Code quality analysis                              |
+| 🔀     | Git Specialist       | `git-specialist`       | Git workflows and version control                  |
+| 🐛     | Debug Specialist     | `debug-specialist`     | Systematic debugging and root cause analysis       |
+| 📚     | Tech Educator        | `tech-educator`        | Technical education and comprehensive explanations |
+| 📝     | Documentation Writer | `documentation-writer` | Technical documentation and knowledge management   |
 
 ## Installation
 
 ### Step 1: Import Global Instructions
-1. Copy the content from `global-instructions.md`
+1. Copy the content from [`global-instructions.md`](global-instructions.md)
 2. Add it to your RooCode global instructions
 3. This ensures consistent behavior across all team modes
 
 ### Step 2: Import Team Modes
+RooCode supports both YAML (recommended) and JSON formats. **YAML is preferred** for better readability and comment support.
+
 1. Navigate to your RooCode modes settings
 2. Import each YAML file from the `` directory:
-   - `roo-team-lead-export.yaml`
-   - `roo-fullstack-developer-export.yaml`
-   - `roo-backend-developer-export.yaml`
-   - `roo-frontend-developer-export.yaml`
-   - `roo-technical-architect-export.yaml`
-   - `roo-devops-engineer-export.yaml`
-   - `roo-qa-engineer-export.yaml`
-   - `roo-security-engineer-export.yaml`
-   - `roo-ux-ui-designer-export.yaml`
-   - `roo-code-reviewer-export.yaml`
-   - `roo-git-specialist-export.yaml`
-   - `roo-debug-specialist-export.yaml`
-   - `roo-tech-educator-export.yaml`
-   - `roo-documentation-writer-export.yaml`
+   - [`roo-team-lead-export.yaml`](roo-team-lead-export.yaml)
+   - [`roo-fullstack-developer-export.yaml`](roo-fullstack-developer-export.yaml)
+   - [`roo-backend-developer-export.yaml`](roo-backend-developer-export.yaml)
+   - [`roo-frontend-developer-export.yaml`](roo-frontend-developer-export.yaml)
+   - [`roo-technical-architect-export.yaml`](roo-technical-architect-export.yaml)
+   - [`roo-devops-engineer-export.yaml`](roo-devops-engineer-export.yaml)
+   - [`roo-qa-engineer-export.yaml`](roo-qa-engineer-export.yaml)
+   - [`roo-security-engineer-export.yaml`](roo-security-engineer-export.yaml)
+   - [`roo-ux-ui-designer-export.yaml`](roo-ux-ui-designer-export.yaml)
+   - [`roo-code-reviewer-export.yaml`](roo-code-reviewer-export.yaml)
+   - [`roo-git-specialist-export.yaml`](roo-git-specialist-export.yaml)
+   - [`roo-debug-specialist-export.yaml`](roo-debug-specialist-export.yaml)
+   - [`roo-tech-educator-export.yaml`](roo-tech-educator-export.yaml)
+   - [`roo-documentation-writer-export.yaml`](roo-documentation-writer-export.yaml)
 
-### Step 3: Verify Installation
+### Step 3: Configuration Precedence
+RooCode follows a specific configuration precedence order:
+1. **Project-level** configurations (`.roomodes` file - YAML or JSON)
+2. **Global** configurations (`custom_modes.yaml`, then `custom_modes.json`)
+3. **Default** mode configurations
+
+This allows you to customize modes globally and override them per project as needed.
+
+### Step 4: Verify Installation
 Ensure all modes are available in your RooCode interface and that the Team Lead mode is set as your primary entry point for new projects.
 
 ## Team Members
@@ -292,6 +302,43 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 
 ## Global Instructions
 
+### RooCode Mode Configuration Best Practices
+
+#### Mode Definition Components
+Based on RooCode's architecture, each mode consists of:
+
+- **`slug`**: Unique identifier for internal referencing and file associations
+- **`name`**: Display name in the RooCode UI (should include emoji for visual recognition)
+- **`description`**: Short UI summary for mode selector (distinct from roleDefinition)
+- **`roleDefinition`**: Detailed AI persona and expertise definition for system prompt
+- **`whenToUse`**: Guidance for automated mode selection and task orchestration
+- **`customInstructions`**: Specific behavioral guidelines (supports multi-line YAML format)
+- **`groups`**: Tool permissions with optional file restrictions using regex patterns
+
+#### Configuration Syntax Examples
+```yaml
+# YAML Format (Recommended)
+customModes:
+  - slug: example-mode
+    name: 🔧 Example Mode
+    description: A specialized mode for example tasks
+    roleDefinition: >-
+      You are an expert in example domain with expertise in:
+      - Specific skill 1
+      - Specific skill 2
+    whenToUse: Use this mode for example-related tasks and workflows
+    customInstructions: |-
+      When working on tasks:
+      - Follow structured approach
+      - Provide clear explanations
+    groups:
+      - read
+      - - edit
+        - fileRegex: \.(js|ts)$
+          description: JavaScript/TypeScript files only
+      - browser
+```
+
 ### Task Suitability Check
 Every mode MUST check at the beginning of each task whether it is suitable for the given task. If not appropriate, the mode should:
 - Use `attempt_completion` to end the task
@@ -417,6 +464,24 @@ Team Lead → Security Engineer → Team Lead → QA Engineer → Team Lead → 
 
 ## Best Practices
 
+### RooCode Mode Optimization Guidelines
+
+#### Prompt Engineering Best Practices
+Based on advanced prompt engineering techniques:
+
+- **Structured Instructions**: Use clear, step-by-step guidance in `customInstructions`
+- **Chain-of-Thought Reasoning**: Encourage systematic problem-solving approaches
+- **Few-Shot Examples**: Provide concrete examples in mode documentation
+- **Clear Role Definition**: Define specific expertise areas and capabilities
+- **Contextual Guidance**: Use `whenToUse` for precise mode selection criteria
+
+#### Mode Configuration Optimization
+- **YAML Preference**: Use YAML format for better readability and maintainability
+- **Precise File Restrictions**: Use specific regex patterns for file access control
+- **Tool Group Alignment**: Match permissions to actual mode responsibilities
+- **Configuration Precedence**: Leverage project → global → default hierarchy
+- **MCP Integration**: Consider MCP server capabilities for extended functionality
+
 ### Effective Team Usage with Enhanced Handover System
 - **Start with Team Lead:** Always begin complex projects with the Team Lead mode
 - **Use Handover Templates:** Apply standardized templates for all task delegations
@@ -480,8 +545,7 @@ Team Lead → Security Engineer → Team Lead → QA Engineer → Team Lead → 
 ├── roo-git-specialist-export.yaml        # Git Specialist mode
 ├── roo-debug-specialist-export.yaml      # Debug Specialist mode
 ├── roo-tech-educator-export.yaml         # Tech Educator mode
-├── roo-documentation-writer-export.yaml  # Documentation Writer mode
-└── IMPLEMENTATION-REPORT.md              # Implementation report with optimizations
+└── roo-documentation-writer-export.yaml  # Documentation Writer mode
 ```
 
 ### Enhanced Handover System Integration
@@ -500,25 +564,31 @@ The complete handover system is documented in the `handover-system/` directory a
 ### Extending the Team
 To add new modes or modify existing ones:
 
-1. **Follow the Pattern:** Use existing modes as templates
+1. **Follow RooCode Architecture:** Use existing modes as templates following official patterns
 2. **Define Clear Scope:** Establish specific responsibilities and boundaries
-3. **Set Appropriate Permissions:** Configure file access based on role needs
-4. **Update Documentation:** Modify this README and global instructions
-5. **Test Integration:** Ensure new modes work well with existing team
+3. **Configure Tool Groups:** Set appropriate permissions using proper regex syntax
+4. **Optimize Prompt Engineering:** Apply structured instructions and clear role definitions
+5. **Test Configuration Precedence:** Verify project/global/default override behavior
+6. **Update Documentation:** Modify this README and global instructions
+7. **Validate Integration:** Ensure new modes work well with existing team and MCP servers
 
 ### Customization Guidelines
-- Maintain consistent quality standards across all modes
-- Follow the same documentation practices
-- Adhere to naming conventions and language guidelines
-- Respect mode boundaries and delegation patterns
-- Update global instructions when adding new capabilities
+- **YAML Configuration:** Prefer YAML format for better maintainability
+- **Structured Instructions:** Use multi-line YAML format for complex `customInstructions`
+- **Precise File Restrictions:** Implement specific regex patterns for file access control
+- **Chain-of-Thought Approach:** Encourage systematic problem-solving in mode behavior
+- **Clear Role Boundaries:** Distinguish between `description` (UI) and `roleDefinition` (AI behavior)
+- **MCP Integration:** Consider external tool capabilities for enhanced functionality
+- **Configuration Hierarchy:** Leverage project → global → default precedence effectively
 
 ### Mode Development Best Practices
-- **Clear Role Definition:** Each mode should have a distinct, well-defined purpose
-- **Appropriate Permissions:** Grant only necessary file access permissions
-- **Comprehensive Instructions:** Include detailed guidance for mode behavior
-- **Integration Awareness:** Consider how the mode fits into the overall team workflow
-- **Quality Focus:** Maintain high standards for code quality and documentation
+- **Specific Role Definition:** Each mode should have distinct, well-defined expertise areas
+- **Minimal Permissions:** Grant only necessary tool groups and file access permissions
+- **Structured Guidance:** Use clear, step-by-step instructions in `customInstructions`
+- **Contextual Selection:** Provide precise criteria in `whenToUse` for automated mode selection
+- **Integration Awareness:** Consider workflow orchestration and handover patterns
+- **Quality Standards:** Maintain consistent prompt engineering and configuration practices
+- **Documentation Completeness:** Include all required fields with proper YAML formatting
 
 ## License
 
