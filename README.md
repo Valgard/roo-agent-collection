@@ -249,14 +249,35 @@ Every mode MUST check at the beginning of each task whether it is suitable for t
 - **Code Content:** All code, comments, documentation, and files are written in English
 - **Internal Processing:** Thinking and reasoning conducted in German
 
-### Mode Switching Protocol
-When switching modes, create fully specified subtasks containing:
+### Enhanced Handover System
+The team uses a structured handover system for optimal task delegation with 6 distinct patterns:
+
+**Core Handover Patterns:**
+- **Sequential**: Linear workflow (Architect → Code → Review)
+- **Parallel**: Concurrent tasks coordinated by Team Lead
+- **Coordinated Sequential**: Team Lead → Specialist → Team Lead (quality-focused)
+- **Conditional**: Decision-based routing based on results
+
+**Advanced Handover Patterns:**
+- **Coordinated Conditional ⭐⭐**: Intelligent specialist assignment based on quantifiable criteria
+- **Hybrid Coordinated Sequential-Conditional ⭐⭐⭐**: Adaptive workflow evolution with real-time optimization
+
+**Handover Quality Standards:**
+- **Standard Patterns**: ≥ 95% success rate, ≥ 98% context completeness
+- **Advanced Patterns**: ≥ 97% success rate, ≥ 99% context completeness
+- **Autonomous Execution**: ≥ 90% without additional queries
+- **Quality Score**: ≥ 4.5/5.0 overall handover result quality
+
+**Mode Switching Protocol:**
+When switching modes, create fully specified subtasks using standardized templates containing:
 - Complete task context and background information
 - All relevant texts and fragments in their entirety
 - Precise file references with complete paths
 - All metadata, parameters, and configuration settings
 - All dependencies and constraints
+- Expected deliverables and success criteria
 - For file operations: complete intended content (no references or summaries)
+- Handover reasoning and workflow integration
 
 ### Quality Standards
 - Follow industry best practices for respective programming languages
@@ -279,63 +300,119 @@ When switching modes, create fully specified subtasks containing:
 4. **Coordinate Progress:** Track work across team members
 5. **Ensure Quality:** Maintain standards and facilitate collaboration
 
-### Example Collaboration Scenarios
+### Example Collaboration Scenarios mit Handover-System
 
-**New Web Application:**
-1. Team Lead → analyzes requirements, creates project plan
-2. Technical Architect → designs system architecture
-3. UX/UI Designer → creates interface designs
-4. Full-Stack Developer → implements core functionality
-5. QA Engineer → develops testing strategy
-6. DevOps Engineer → sets up deployment pipeline
-7. Code Reviewer → reviews implementation quality
+**New Web Application (Coordinated Sequential Pattern):**
+```
+Team Lead → Technical Architect → Team Lead → UX/UI Designer → Team Lead →
+Full-Stack Developer → Team Lead → QA Engineer → Team Lead → DevOps Engineer →
+Team Lead → Code Reviewer
+```
+1. **Team Lead** → analyzes requirements, creates comprehensive project plan
+2. **Technical Architect** → designs system architecture with detailed specifications
+3. **Team Lead** → reviews architecture, coordinates with stakeholders, plans implementation
+4. **UX/UI Designer** → creates interface designs based on architecture
+5. **Team Lead** → validates design alignment, coordinates development approach
+6. **Full-Stack Developer** → implements core functionality following architecture
+7. **Team Lead** → reviews implementation progress, coordinates quality assurance
+8. **QA Engineer** → develops and executes comprehensive testing strategy
+9. **Team Lead** → validates quality standards, coordinates deployment preparation
+10. **DevOps Engineer** → sets up deployment pipeline and infrastructure
+11. **Team Lead** → coordinates final review and deployment approval
+12. **Code Reviewer** → conducts final quality assessment and approval
 
-**API Development:**
-1. Team Lead → breaks down API requirements
-2. Technical Architect → designs API architecture
-3. Backend Developer → implements API endpoints
-4. Security Engineer → conducts security review
-5. QA Engineer → creates API tests
-6. Code Reviewer → reviews code quality
+**API Development (Sequential Pattern):**
+```
+Team Lead → Technical Architect → Backend Developer → Security Engineer →
+QA Engineer → Code Reviewer
+```
+1. **Team Lead** → breaks down API requirements with complete context
+2. **Technical Architect** → designs API architecture and contracts
+3. **Backend Developer** → implements API endpoints with full specifications
+4. **Security Engineer** → conducts comprehensive security review
+5. **QA Engineer** → creates and executes API tests
+6. **Code Reviewer** → performs final code quality review
 
-**Frontend Feature:**
-1. Team Lead → analyzes feature requirements
-2. UX/UI Designer → designs user interface
-3. Frontend Developer → implements components
-4. QA Engineer → creates UI tests
-5. Code Reviewer → reviews implementation
+**Frontend Feature (Parallel Pattern):**
+```
+Team Lead → UX/UI Designer (parallel with) Technical Architect
+          ↓
+Team Lead → Frontend Developer → QA Engineer → Code Reviewer
+```
+1. **Team Lead** → analyzes feature requirements, delegates parallel tasks
+2. **UX/UI Designer** + **Technical Architect** → work concurrently on design and architecture
+3. **Team Lead** → coordinates integration of design and architecture outputs
+4. **Frontend Developer** → implements components with complete context
+5. **QA Engineer** → creates and executes UI tests
+6. **Code Reviewer** → reviews implementation quality
+
+**Complex Project (Multi-Pattern Coordination):**
+```
+Team Lead → Technical Architect → Team Lead → [Parallel Execution]
+                                            → Backend Developer
+                                            → Frontend Developer
+                                            → DevOps Engineer
+          ↓ [Synchronization Point]
+Team Lead → Security Engineer → Team Lead → QA Engineer → Team Lead → Code Reviewer
+```
+- **Phase 1**: Architecture design with Team Lead coordination
+- **Phase 2**: Parallel implementation across specialists
+- **Phase 3**: Security review and quality assurance
+- **Phase 4**: Final integration and deployment approval
 
 ## Best Practices
 
-### Effective Team Usage
+### Effective Team Usage with Enhanced Handover System
 - **Start with Team Lead:** Always begin complex projects with the Team Lead mode
+- **Use Handover Templates:** Apply standardized templates for all task delegations
+- **Validate Handover Quality:** Ensure ≥95% success rate (≥97% for advanced patterns)
 - **Clear Delegation:** Provide complete context when switching between modes
+- **Monitor Handover Metrics:** Track success rates and optimize continuously
+- **Leverage Advanced Patterns:** Use Coordinated Conditional and Hybrid patterns for complex projects
 - **Maintain Documentation:** Keep architectural decisions and project documentation updated
 - **Regular Reviews:** Use Code Reviewer for quality assurance
 - **Security First:** Involve Security Engineer early in the design process
 - **Test Early:** Engage QA Engineer during development, not just at the end
 
-### Mode Selection Guidelines
-- **Specialized Tasks:** Use specific modes for their areas of expertise
+### Mode Selection Guidelines with Enhanced Handover Patterns
+- **Sequential Tasks:** Use linear handover pattern (Architect → Code → Review)
+- **Parallel Work:** Use Team Lead coordination for concurrent specialist tasks
+- **Quality-Critical Projects:** Use Coordinated Sequential pattern with Team Lead oversight
+- **Conditional Workflows:** Use decision-based routing based on intermediate results
+- **Complex Architecture:** Use Coordinated Conditional pattern for intelligent specialist assignment ⭐⭐
+- **Adaptive Projects:** Use Hybrid Coordinated Sequential-Conditional for real-time workflow evolution ⭐⭐⭐
 - **Cross-functional Work:** Use Team Lead to coordinate multiple specialists
 - **Quality Assurance:** Regularly involve Code Reviewer and QA Engineer
 - **Documentation:** Use appropriate modes for technical writing and documentation
-- **Maintenance:** Use Commit Message Creator for consistent version control
+- **Version Control:** Use Git Specialist for workflow optimization and commit standards
 
-### Collaboration Tips
-- Each mode focuses on its core competency
-- Delegate tasks outside expertise to appropriate modes
+### Collaboration Tips with Advanced Handover Excellence
+- Each mode focuses on its core competency with enhanced handover awareness
+- **Use Pre-Handover Validation:** Check context completeness before delegation
+- **Apply Pattern Selection Logic:** Choose appropriate handover pattern based on project complexity
+- Delegate tasks outside expertise to appropriate modes using structured templates
 - Maintain clear boundaries between responsibilities
-- Collaborate through proper task handoffs
+- **Document Handover Chains:** Track task flow for project transparency
+- **Implement Advanced Quality Gates:** Use milestone-based validation for complex projects
+- Collaborate through proper task handoffs with quality metrics
 - Follow consistent quality standards across all modes
+- **Implement Handover Recovery:** Use failure protocols for incomplete delegations
+- **Continuous Improvement:** Analyze handover patterns and optimize workflows
+- **Cross-Pattern Transitions:** Seamlessly switch between handover patterns as needed
 
 ## File Structure
 
 ```
 
-├── README.md                              # This documentation
-├── global-instructions.md                 # Global instructions for all modes
-├── roo-team-lead-export.yaml             # Team Lead mode configuration
+├── README.md                              # This documentation with Handover-System
+├── global-instructions.md                 # Global instructions with Enhanced Handover Protocol
+├── handover-system/                       # Complete Handover-System Documentation
+│   ├── README.md                          # Handover-System Overview
+│   ├── handover-templates.md              # Standardized Handover Templates
+│   ├── handover-standards.md              # Quality Standards and Compliance
+│   ├── handover-implementation.md         # Implementation Logic for Modi
+│   └── handover-validation-testing.md     # Validation and Testing Framework
+├── roo-team-lead-export.yaml             # Team Lead mode (Coordination specialist)
 ├── roo-fullstack-developer-export.yaml   # Full-Stack Developer mode
 ├── roo-backend-developer-export.yaml     # Backend Developer mode
 ├── roo-frontend-developer-export.yaml    # Frontend Developer mode
@@ -347,6 +424,17 @@ When switching modes, create fully specified subtasks containing:
 ├── roo-code-reviewer-export.yaml         # Code Reviewer mode
 └── roo-git-specialist-export.yaml         # Git Specialist mode
 ```
+
+### Enhanced Handover System Integration
+The complete handover system is documented in the `handover-system/` directory and provides:
+- **6 Distinct Handover Patterns** including advanced Coordinated Conditional ⭐⭐ and Hybrid ⭐⭐⭐ patterns
+- **Structured Templates** for all handover types with pattern-specific variations
+- **Enhanced Quality Standards** with measurable metrics (≥95% standard, ≥97% advanced patterns)
+- **Intelligent Decision Logic** for automatic specialist assignment based on quantifiable criteria
+- **Implementation Logic** for all team modes with advanced pattern support
+- **Comprehensive Validation Framework** with automated tests for all patterns
+- **Real-time Workflow Adaptation** with cross-pattern transition capabilities
+- **Continuous Improvement** through monitoring, analytics, and pattern optimization
 
 ## Contributing
 

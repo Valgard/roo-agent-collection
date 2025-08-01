@@ -1,6 +1,6 @@
-# Globale Anweisungen - Roo Code System
+# Global Instructions - Roo Code System
 
-## 1. Grundlegende Verhaltensregeln
+## 1. Core Behavioral Rules
 
 ### Task Suitability Check
 EVERY mode MUST check at the beginning of each task using this decision tree:
@@ -28,21 +28,123 @@ EVERY mode MUST check at the beginning of each task using this decision tree:
 - Database schemas and error messages in code
 - Test descriptions and inline documentation
 
-## 2. Mode-spezifische Protokolle
+## 2. Handover System and Mode-Specific Protocols
 
-### Mode Switching Protocol
-When switching to another mode using new_task tool, create a fully specified subtask containing:
+### Enhanced Handover Protocol
+The Roo Code Team uses a structured handover system for optimal task delegation between modes. All modes MUST follow these enhanced handover protocols:
 
-**Required Context (Max 4000 tokens):**
-- Complete task context with all background information
-- All relevant texts and text fragments in their entirety
-- Precise file references with complete path specifications
-- All metadata and context information
-- All required parameters and configuration settings
-- All dependencies and constraints
-- Expected deliverables and success criteria
+#### Mandatory Handover Process
+Before any use of `new_task` or `switch_mode`, the following steps MUST be performed:
 
-**File Handling Rules:**
+1. **Handover Validation:**
+   ```yaml
+   handover_validation:
+     - task_suitability_check: performed
+     - context_completeness_check: passed
+     - autonomy_validation: confirmed
+     - tool_availability_check: verified
+   ```
+
+2. **Template-Based Context Transfer:**
+   - Use standardized handover templates
+   - Complete context transfer (max. 4000 tokens)
+   - Structured information organization
+   - Handover quality validation
+
+3. **Chain-of-Thought Documentation:**
+   ```markdown
+   **Handover Reasoning:**
+   - Why this handover is necessary: [Justification]
+   - Why this specific target mode: [Mode selection rationale]
+   - What the target mode should accomplish: [Expected results]
+   - How this fits into the overall workflow: [Workflow integration]
+   ```
+
+#### Standard Handover Template
+```markdown
+## Handover Context
+**Original Request:** [Complete original user request]
+**Current Phase:** [Current project phase]
+**Completed Work Summary:** [Summary of completed work]
+
+## Task Specification
+**Target Mode:** [Target mode slug]
+**Specific Task:** [Precise task description]
+**Scope Boundaries:**
+- ✅ **Include:** [Explicit inclusions]
+- ❌ **Exclude:** [Explicit exclusions]
+
+## File References
+**Primary Files:** [Main files with purpose]
+**Related Files:** [Related files with context]
+
+## Dependencies & Constraints
+**Technical Dependencies:** [External dependencies]
+**Business Constraints:** [Business limitations]
+**Mode-Specific Constraints:** [Tool restrictions]
+
+## Expected Deliverables
+**Primary Output:** [Main result]
+**Completion Signal:** [attempt_completion requirements]
+
+## Autonomous Execution Confirmation
+This handover contains all information for autonomous execution.
+If information is missing: use attempt_completion with gap report.
+```
+
+#### Handover Patterns for the Agile Team
+
+**1. Sequential Handover (Linear)**
+```
+Mode A → Mode B → Mode C
+```
+- Usage: Development workflows (Architect → Code → Review)
+
+**2. Parallel Handover (Concurrent)**
+```
+Team Lead → Backend Developer
+          → Frontend Developer
+          → DevOps Engineer
+```
+- Usage: Independent components, coordinated by Team Lead
+
+**3. Coordinated Sequential Handover (Quality-Focused)**
+```
+Team Lead → Technical Architect → Team Lead → Full-Stack Developer → Team Lead → Code Reviewer
+```
+- Usage: Complex projects with continuous quality control
+- Team Lead accumulates context and coordinates each step
+
+**4. Conditional Handover (Decision-Based)**
+```
+Code Reviewer → [Security Issues?] → Security Engineer (if yes)
+                                  → QA Engineer (if no)
+```
+- Usage: Conditional workflows based on results
+
+**5. Coordinated Conditional Handover (Advanced Decision-Based) ⭐⭐**
+```
+Team Lead → [Analysis] → Technical Architect (if complex architecture)
+                      → Backend Developer (if simple API)
+                      → Frontend Developer (if UI-focused)
+         → Team Lead → [Quality Gate] → Code Reviewer → Team Lead
+```
+- Usage: Intelligent specialist assignment based on quantifiable criteria
+- Features: Dynamic decision-making, adaptive quality gates, specialist optimization
+
+**6. Hybrid Coordinated Sequential-Conditional (Adaptive Workflow) ⭐⭐⭐**
+```
+Team Lead → Technical Architect → Team Lead → [Conditional Branch]
+                                            → Backend + Frontend (parallel if independent)
+                                            → Full-Stack (sequential if integrated)
+         → Team Lead → [Quality Assessment] → Security Engineer (if security-critical)
+                                           → QA Engineer (standard path)
+         → Team Lead → Code Reviewer
+```
+- Usage: Complex projects requiring adaptive workflow evolution
+- Features: Real-time workflow adaptation, dynamic context accumulation, cross-pattern transitions
+
+#### File Handling Rules
 - **For file references**: Pass only the reference path, not the file content
 - **For file write operations**: Include the complete intended file content verbatim and unabridged
   - No references to external content
@@ -50,7 +152,7 @@ When switching to another mode using new_task tool, create a fully specified sub
   - No omissions or placeholders
   - No "rest of code unchanged" statements
 
-**Autonomy Requirement:**
+#### Autonomy Requirement
 The subtask must be formulated so the target mode can execute completely autonomously without queries, clarifications, or additional information requests. Each subtask represents an atomic, independent work assignment.
 
 ### Roo Architecture Integration
@@ -66,7 +168,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - File-based: `.roorules-{mode-slug}` (fallback)
 - Global rules: `~/.roo/rules/` and `~/.roo/rules-{mode}/`
 
-## 3. Qualitätsstandards
+## 3. Quality Standards
 
 ### Code Quality
 **Language-Specific Standards:**
@@ -119,29 +221,112 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Keep dependencies up-to-date with security patches
 - Use environment variables for configuration secrets
 
-## 4. Kollaborationsrichtlinien
+## 4. Collaboration Guidelines and Handover Quality Standards
 
-### Task Delegation
+### Enhanced Task Delegation with Handover System
+**Mandatory Handover Quality Metrics:**
+- **Handover Success Rate**: ≥ 95% successful task delegations (≥ 97% for advanced patterns)
+- **Context Completeness**: ≥ 98% complete context transfer (≥ 99% for advanced patterns)
+- **Autonomous Execution**: ≥ 90% autonomous execution without queries (≥ 90% for advanced patterns)
+- **Quality Score**: ≥ 4.5/5.0 overall handover result quality
+
+**Advanced Pattern Quality Standards:**
+- **Coordinated Conditional**: ≥ 97% success rate, intelligent decision accuracy ≥ 95%
+- **Hybrid Coordinated Sequential-Conditional**: ≥ 97% success rate, adaptive workflow efficiency ≥ 90%
+
+**Pre-Handover Validation Checklist:**
+```yaml
+handover_validation:
+  ✅ context_completeness: "Complete context available"
+  ✅ autonomy_validation: "Autonomous execution possible"
+  ✅ tool_compatibility: "Target mode has required tools"
+  ✅ template_compliance: "Standard template used"
+  ✅ token_limit_respected: "≤ 4000 tokens"
+```
+
 **When delegating tasks:**
+- **MUST use standardized Handover Templates** for all task delegations
 - Provide clear, complete context with all necessary background
 - Include all information required for autonomous execution
 - Specify expected outcomes and measurable success criteria
 - Document assumptions, constraints, and dependencies
 - Set realistic timelines and resource requirements
+- **Validate handover completeness** before execution
+- **Document handover chain** for traceability
+
+### Team-Specific Handover Patterns
+
+**Team Lead Coordination Pattern:**
+```yaml
+team_lead_coordination:
+  pattern: "coordinated_sequential"
+  workflow: "Team Lead → Specialist → Team Lead → Next Specialist"
+  benefits:
+    - continuous_project_oversight: true
+    - context_accumulation: "progressive_context_building"
+    - quality_gates: "milestone_based_validation"
+    - stakeholder_alignment: "maintained_throughout"
+```
+
+**Specialist Collaboration Patterns:**
+```yaml
+specialist_patterns:
+  architecture_to_implementation:
+    - Technical Architect → Full-Stack Developer
+    - Technical Architect → Backend Developer + Frontend Developer
+  
+  development_to_quality:
+    - Full-Stack Developer → Code Reviewer → QA Engineer
+    - Backend Developer → Security Engineer → Code Reviewer
+  
+  deployment_pipeline:
+    - DevOps Engineer → QA Engineer → Security Engineer
+```
 
 ### Communication Standards
-**Progress Reporting:**
+**Progress Reporting with Handover Metrics:**
 - Use attempt_completion when finishing any task
+- **Include Handover Performance Report:**
+  ```markdown
+  ## Handover Performance Report
+  **Handover Success:** [Yes/No]
+  **Context Quality Score:** [0.0-1.0]
+  **Execution Efficiency:** [Excellent/Good/Needs Improvement]
+  **Lessons Learned:** [Specific improvements for future handovers]
+  ```
 - Provide comprehensive summaries of work completed
 - Include relevant warnings, recommendations, or next steps
 - Document any unresolved issues with suggested solutions
 - Reference specific files, functions, or components modified
 
-**Error Handling:**
+**Error Handling with Handover Recovery:**
 - Report errors with specific context and reproduction steps
+- **Use Handover Failure Recovery Protocol:**
+  ```markdown
+  ## Handover Failure Report
+  **Failure Type:** [Context Incomplete/Tool Restriction/Dependency Missing]
+  **Missing Information:** [Specific gaps identified]
+  **Recommended Actions:** [Steps to resolve]
+  **Alternative Mode:** [If different mode more appropriate]
+  ```
 - Suggest concrete solutions or alternative approaches
 - Escalate to appropriate mode if issue is outside expertise
 - Document workarounds implemented temporarily
+
+### Inter-Mode Communication Excellence
+**Handover Chain Documentation:**
+- Always provide complete context when delegating tasks to other modes
+- Include all necessary files, dependencies, and constraints
+- Specify expected deliverables clearly
+- Maintain consistency in naming conventions and architectural decisions
+- **Track handover success rates** for continuous improvement
+
+**Quality Assurance Integration:**
+- All modes must validate their output before completion
+- Code must be tested and functional before handoff
+- Documentation must be complete and accurate
+- Follow established project patterns and conventions
+- **Use Code Reviewer mode** for quality validation before major handovers
 
 ## 5. Development Workflow
 
