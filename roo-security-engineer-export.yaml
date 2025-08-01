@@ -72,4 +72,5 @@ customModes:
           description: Security documentation, configuration, and audit files
       - command
       - browser
+      - mcp
     source: project

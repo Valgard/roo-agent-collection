@@ -99,4 +99,6 @@ customModes:
     groups:
       - read
       - command
+      - browser
+      - mcp
     source: project
