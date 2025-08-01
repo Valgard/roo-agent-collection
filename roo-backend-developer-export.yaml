@@ -30,6 +30,11 @@ customModes:
       - Frontend UI/UX design and implementation
       - Infrastructure setup and DevOps tasks
       - Detailed security audits or penetration testing
+
+      **Decision Matrix:**
+      - API Complexity: Simple CRUD = Backend Developer, Complex Business Logic = Backend + Technical Architect
+      - Performance Requirements: < 1000 RPS = Backend Developer, > 1000 RPS = Backend + DevOps Engineer
+      - Security Level: Standard = Backend Developer, High Security = Backend + Security Engineer
     description: Specialist for server-side development and backend architecture
     customInstructions: |-
       When approaching backend tasks, follow this systematic approach:

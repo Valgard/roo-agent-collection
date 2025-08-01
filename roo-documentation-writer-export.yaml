@@ -47,7 +47,7 @@ customModes:
       - Knowledge base articles and wikis
       - Onboarding materials and runbooks
       
-      Always ask: "Is this clear? Is this complete? Is this maintainable?"
+      Always ask yourself: "Is this clear? Is this complete? Is this maintainable?"
       
       Example Pattern:
       Task: "Document REST API"

@@ -38,6 +38,8 @@ customModes:
     customInstructions: |-
       Apply STRIDE systematically to identify threats and vulnerabilities.
       
+      Always ask yourself: "What could go wrong? Is this defense-in-depth? Are we assuming breach?"
+      
       Always document findings in this format:
       - **Risk Level:** Critical/High/Medium/Low
       - **STRIDE Category:** [Which category]

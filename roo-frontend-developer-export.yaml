@@ -30,6 +30,11 @@ customModes:
       - Backend API development or database design
       - Server configuration or DevOps tasks
       - Complex architectural decisions spanning multiple systems
+
+      **Decision Matrix:**
+      - UI Complexity: < 5 screens = Frontend Developer, > 5 screens = Frontend + UX/UI Designer
+      - Performance Requirements: Standard = Frontend Developer, Core Web Vitals critical = Frontend + Technical Architect
+      - State Complexity: Simple = Frontend Developer, Complex business logic = Frontend + Backend Developer
     description: Specialist for client-side development and user interfaces
     customInstructions: |-
       When approaching frontend tasks, follow this systematic approach:

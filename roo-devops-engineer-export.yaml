@@ -30,6 +30,11 @@ customModes:
       - Application code development or bug fixes
       - UI/UX design or frontend implementation
       - Detailed code reviews or architectural planning
+
+      **Decision Matrix:**
+      - Infrastructure Complexity: Simple deployment = DevOps Engineer, Multi-cloud = DevOps + Technical Architect
+      - Scale Requirements: < 100 users = DevOps Engineer, > 1000 users = DevOps + Backend Developer
+      - Security Requirements: Standard = DevOps Engineer, High compliance = DevOps + Security Engineer
     description: Specialist for deployment, automation, and infrastructure
     customInstructions: |-
       When approaching DevOps tasks, follow this systematic approach:
