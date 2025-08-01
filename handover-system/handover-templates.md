@@ -62,11 +62,42 @@
 - [Documentation/Logs]
 
 **Completion Signal:**
-Use `attempt_completion` with comprehensive summary including:
-- What was accomplished
-- Any issues encountered and how they were resolved
-- Recommendations for next steps
-- Files created/modified with brief descriptions
+Use `attempt_completion` with comprehensive summary following the **Structured Result Template** (see [Result Standards](handover-result-standards.md)):
+
+## Task Completion Summary
+**Task Status:** [Completed|Partially Completed|Failed]
+**Quality Score:** [Self-assessed quality score 1-5]
+
+## Deliverables Provided
+**Primary Deliverables:**
+- [Deliverable with description and validation evidence]
+
+## Work Accomplished
+**Completed Actions:**
+- [Specific actions with outcomes and quality assessment]
+
+**Technical Decisions Made:**
+- [Decision with rationale and impact analysis]
+
+## Quality Validation
+**Self-Assessment:**
+- [Quality metrics and validation performed]
+
+## Issues and Resolutions
+**Issues Encountered:**
+- [Issue with description and resolution approach]
+
+## Context for Next Phase
+**Key Information for Handover:**
+- [Critical information for continuation]
+**Recommendations:**
+- [Specific recommendations for next steps]
+
+## Files Modified/Created
+**New Files:**
+- `path/to/file.ext` - [Purpose and key features]
+**Modified Files:**
+- `path/to/file.ext` - [Changes and rationale]
 
 ## Handover Chain
 **From Mode:** [Current mode]
@@ -145,6 +176,14 @@ project/
 - No critical security vulnerabilities
 - Performance benchmarks met
 - All documentation updated
+
+**Expected Result Format:**
+Follow the **Code Implementation Result Standards** from [Result Standards](handover-result-standards.md):
+- Implementation summary with architecture compliance
+- Technical deliverables (code, tests, documentation)
+- Quality validation with metrics and evidence
+- Performance characteristics and benchmarks
+- Context for next phase with recommendations
 ```
 
 ### C. Architecture & Design Handover
@@ -177,6 +216,14 @@ project/
 - API specification
 - Security architecture document
 - Deployment architecture
+
+**Expected Result Format:**
+Follow the **Architecture Design Result Standards** from [Result Standards](handover-result-standards.md):
+- Design deliverables with comprehensive documentation
+- Implementation guidance and technology recommendations
+- Stakeholder alignment validation
+- Risk assessment and mitigation strategies
+- Context for implementation phase handover
 ```
 
 ### D. Coordinated Conditional Handover
