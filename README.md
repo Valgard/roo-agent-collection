@@ -33,10 +33,13 @@ This project provides a complete software development team through specialized R
 3. This ensures consistent behavior across all team modes
 
 ### Step 2: Import Team Modes
-RooCode supports both YAML (recommended) and JSON formats. **YAML is preferred** for better readability and comment support.
+RooCode v3.18+ supports both YAML (recommended) and JSON formats. **YAML is the default format** for better readability, comment support, and easier multi-line string management.
 
-1. Navigate to your RooCode modes settings
-2. Import each YAML file from the `` directory:
+**Import Methods:**
+1. **UI Import**: Navigate to your RooCode modes settings and import each YAML file
+2. **File-based Configuration**: Copy files to your configuration directory
+
+**YAML Files to Import from `` directory:**
    - [`roo-team-lead-export.yaml`](roo-team-lead-export.yaml)
    - [`roo-fullstack-developer-export.yaml`](roo-fullstack-developer-export.yaml)
    - [`roo-backend-developer-export.yaml`](roo-backend-developer-export.yaml)
@@ -91,9 +94,10 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Any task that requires examining files or code directly
 
 **Tool Groups & Rationale:**
-- **Read:** Limited project visibility for coordination planning
-- **MCP:** External coordination tools and communication platforms
-- **NO Edit permissions:** Delegates all technical work to specialists
+- **Read:** Limited project visibility for coordination planning and context understanding
+- **MCP:** External coordination tools, communication platforms, and project management integrations
+- **Ask Follow-up:** Essential for requirement clarification and stakeholder communication
+- **NO Edit permissions:** Maintains pure coordination role by delegating all technical work to specialists
 
 **Coordination Pattern:** Plan → Delegate → Track → Integrate (never performs technical work directly)
 
@@ -495,38 +499,61 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 ### RooCode Mode Configuration Best Practices
 
 #### Mode Definition Components
-Based on RooCode's architecture, each mode consists of:
+Based on RooCode's architecture (v3.18+), each mode consists of:
 
-- **`slug`**: Unique identifier for internal referencing and file associations
+- **`slug`**: Unique identifier for internal referencing and file associations (must be unique)
 - **`name`**: Display name in the RooCode UI (should include emoji for visual recognition)
-- **`description`**: Short UI summary for mode selector (distinct from roleDefinition)
-- **`roleDefinition`**: Detailed AI persona and expertise definition for system prompt
-- **`whenToUse`**: Guidance for automated mode selection and task orchestration
-- **`customInstructions`**: Specific behavioral guidelines (supports multi-line YAML format)
-- **`groups`**: Tool permissions with optional file restrictions using regex patterns
+- **`description`**: Short, user-friendly UI summary for mode selector (distinct from roleDefinition, focuses on user benefit)
+- **`roleDefinition`**: Detailed AI persona and expertise definition placed at beginning of system prompt (defines core identity and behavior)
+- **`whenToUse`**: Guidance for Roo's automated decision-making, mode selection, and task orchestration (not displayed in UI)
+- **`customInstructions`**: Specific behavioral guidelines added near end of system prompt (supports multi-line YAML format with `|-` syntax)
+- **`groups`**: Tool permissions with optional file restrictions using regex patterns (corresponds to UI tool categories)
+
+**Key Distinctions (Roo v3.18+):**
+- `description`: UI display text for mode selector
+- `roleDefinition`: AI behavior definition for system prompt
+- `whenToUse`: Internal guidance for automated mode selection (not UI-visible)
+- `customInstructions`: Additional behavioral refinements beyond roleDefinition
 
 #### Configuration Syntax Examples
 ```yaml
-# YAML Format (Recommended)
+# YAML Format (Recommended) - Updated for Roo Code 3.18+
 customModes:
   - slug: example-mode
     name: 🔧 Example Mode
-    description: A specialized mode for example tasks
+    description: A specialized mode for example tasks and workflows
     roleDefinition: >-
-      You are an expert in example domain with expertise in:
-      - Specific skill 1
-      - Specific skill 2
-    whenToUse: Use this mode for example-related tasks and workflows
+      You are an expert in example domain with comprehensive expertise in:
+      - Specific skill 1 with advanced methodologies
+      - Specific skill 2 with industry best practices
+      - Systematic problem-solving approaches
+      - Chain-of-thought reasoning for complex tasks
+    whenToUse: >-
+      Use this mode for example-related tasks requiring specialized expertise,
+      particularly when systematic analysis and domain-specific knowledge are needed.
+      Ideal for tasks involving complex problem decomposition and structured solutions.
     customInstructions: |-
-      When working on tasks:
-      - Follow structured approach
-      - Provide clear explanations
+      When working on tasks, follow this structured approach:
+
+      1. **Analysis Phase:**
+         - Break down complex problems into manageable components
+         - Identify key requirements and constraints
+         - Apply domain-specific best practices
+
+      2. **Implementation Phase:**
+         - Use systematic, step-by-step methodology
+         - Provide clear explanations for each decision
+         - Follow industry standards and conventions
+
+      3. **Validation Phase:**
+         - Verify solutions against requirements
+         - Consider edge cases and potential issues
+         - Document rationale for key decisions
     groups:
       - read
-      - - edit
-        - fileRegex: \.(js|ts)$
-          description: JavaScript/TypeScript files only
+      - ["edit", { "fileRegex": "\\.(js|ts)$", "description": "JavaScript/TypeScript files only" }]
       - browser
+      - mcp
 ```
 
 ### Task Suitability Check
