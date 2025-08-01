@@ -3,30 +3,28 @@
 ## 1. Core Behavioral Rules
 
 ### Task Suitability Check
-EVERY mode MUST check at the beginning of each task using this decision tree:
+Before starting any task, execute this 3-step validation:
 
-1. **Expertise Match**: Does this task match my roleDefinition? (Yes/No)
-2. **Tool Availability**: Are required tools in my groups available? (Yes/No)
-3. **Autonomous Execution**: Can I complete this task without external dependencies? (Yes/No)
-4. **Scope Alignment**: Is this task within my defined boundaries? (Yes/No)
+1. **Expertise Match**: Does my roleDefinition cover this task type?
+2. **Tool Availability**: Are required tools available in my groups?
+3. **Autonomous Execution**: Can I complete this without external dependencies?
 
-**If any answer is "No":**
-- Immediately use attempt_completion to end the task
-- Provide clear explanation why this mode is not suitable
-- Suggest the appropriate mode for the task (Code, Debug, Architect, etc.)
-- If uncertain about mode selection, recommend consulting the Team Lead mode
-- Do NOT attempt to complete tasks outside the mode's expertise
+**If any check fails:**
+- Use attempt_completion immediately
+- Explain why this mode is unsuitable
+- Recommend appropriate mode (Code, Debug, Architect, etc.)
+- Do NOT attempt tasks outside expertise
 
 ### Language Guidelines
-**User Communication**: All modes MUST think and communicate with users in German (Deutsch). Internal reasoning, thinking processes, user-facing messages, questions, and explanations must be in German.
+**User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and <thinking> tags.
 
-**File Content Standards**: All content saved to files MUST be written in English, including:
-- Code comments and documentation
+**File Content Standards**: English for all technical content:
+- Code, comments, documentation
 - Variable/function/class names
-- Configuration files and README files
-- Commit messages and API documentation
-- Database schemas and error messages in code
-- Test descriptions and inline documentation
+- Configuration files, README files
+- Commit messages, API documentation
+- Database schemas, error messages
+- Test descriptions, inline documentation
 
 ## 2. Handover System and Mode-Specific Protocols
 
@@ -60,36 +58,27 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
    - How this fits into the overall workflow: [Workflow integration]
    ```
 
-#### Standard Handover Template
+#### Optimized Handover Template
 ```markdown
-## Task: [One-line specific task description]
+## Task: [Specific, actionable one-line description]
 
-## Context: [Essential background in 2-3 sentences]
+## Mode: [Target mode slug - required for new_task]
 
-## Files: [Only relevant and required files for this specific task]
-- `path/to/primary/file.ext` - Main file to work with
-- `path/to/config/file.yml` - Configuration needed
-- `path/to/related/component.js` - Related component for context
-[Add as many files as actually needed - no artificial limit]
+## Context: [Essential background - max 3 sentences]
 
-## Expected Output: [Clear deliverable description]
+## Files: [Only files needed for THIS specific task]
+- `path/to/file.ext` - Purpose and relevance
 
-## Result Format Requirements:
-Follow the **Structured Result Template** (see Handover Result Standards):
-- Task completion summary with quality self-assessment
-- Detailed deliverable documentation with validation evidence
-- Context preservation for next phase optimization
-- Quality validation with metrics and evidence
-- Recommendations based on lessons learned
+## Expected Output: [Measurable deliverable]
+
+## Success Criteria: [Binary pass/fail criteria]
 
 ## Constraints: [Critical limitations only]
 - Tool restrictions: [If any]
 - Dependencies: [If blocking]
 
-## Success Criteria: [How to know it's done]
-
 ---
-*Autonomous execution required. Use attempt_completion with structured result format if information gaps exist.*
+*Use attempt_completion with structured result when complete.*
 ```
 
 #### Handover Patterns for the Agile Team
@@ -223,26 +212,18 @@ The subtask must be formulated so the target mode can execute completely autonom
 
 ## 4. Collaboration Guidelines and Handover Quality Standards
 
-### Enhanced Task Delegation with Handover System
-**Mandatory Handover Quality Metrics:**
-- **Handover Success Rate**: ≥ 95% successful task delegations (≥ 97% for advanced patterns)
-- **Context Completeness**: ≥ 98% complete context transfer (≥ 99% for advanced patterns)
-- **Autonomous Execution**: ≥ 90% autonomous execution without queries (≥ 90% for advanced patterns)
-- **Quality Score**: ≥ 4.5/5.0 overall handover result quality
+### Simplified Handover Quality Gates
+**Core Quality Requirements:**
+- **Handover Success**: ≥95% autonomous execution without clarification requests
+- **Context Completeness**: All required information included in handover
+- **Result Validation**: Structured template used for attempt_completion
 
-**Advanced Pattern Quality Standards:**
-- **Coordinated Conditional**: ≥ 97% success rate, intelligent decision accuracy ≥ 95%
-- **Hybrid Coordinated Sequential-Conditional**: ≥ 97% success rate, adaptive workflow efficiency ≥ 90%
-
-**Pre-Handover Validation Checklist:**
-```yaml
-handover_validation:
-  ✅ context_completeness: "Complete context available"
-  ✅ autonomy_validation: "Autonomous execution possible"
-  ✅ tool_compatibility: "Target mode has required tools"
-  ✅ template_compliance: "Standard template used"
-  ✅ token_limit_respected: "≤ 4000 tokens"
-```
+**Pre-Handover Checklist:**
+- [ ] Target mode specified
+- [ ] Complete context provided
+- [ ] Success criteria defined
+- [ ] Files list complete
+- [ ] Autonomous execution possible
 
 **When delegating tasks:**
 - **MUST use standardized Handover Templates** for all task delegations
@@ -378,74 +359,41 @@ specialist_patterns:
 
 ## 7. Result Standards and Quality Framework
 
-### Structured Result Requirements
-**All modes MUST use the Structured Result Template for attempt_completion:**
+### Streamlined Result Template
+**All modes MUST use this template for attempt_completion:**
 
 ```markdown
-## Task Completion Summary
-**Task Status:** [Completed|Partially Completed|Failed]
-**Completion Timestamp:** [ISO-8601 timestamp]
-**Quality Score:** [Self-assessed quality score 1-5]
+## Completed: [Task summary]
 
-## Deliverables Provided
-**Primary Deliverables:**
-- [Deliverable]: [Description and validation evidence]
+## Deliverables: [What was created/modified]
+- `path/to/file.ext` - [Purpose and changes]
 
-## Work Accomplished
-**Completed Actions:**
-- [Action]: [Outcome and quality assessment]
+## Quality: [Self-assessment score 1-5]
 
-**Technical Decisions Made:**
-- [Decision]: [Rationale and impact analysis]
-
-## Quality Validation
-**Self-Assessment:**
-- [Quality metrics and validation performed]
-
-## Issues and Resolutions
-**Issues Encountered:**
-- [Issue]: [Description and resolution approach]
-
-## Context for Next Phase
-**Key Information:** [Critical information for continuation]
-**Recommendations:** [Specific recommendations for optimization]
-
-## Files Modified/Created
-**New Files:** `path/to/file.ext` - [Purpose and key features]
-**Modified Files:** `path/to/file.ext` - [Changes and rationale]
+## Next Steps: [Recommendations if applicable]
 ```
 
-### Quality Metrics Framework
-**Quantitative Quality Standards:**
-- **Completeness Score:** ≥ 95% (delivered items / requested items)
-- **Accuracy Score:** ≥ 98% (correct implementations / total implementations)
-- **Efficiency Score:** ≥ 90% (optimal solution characteristics / delivered solution)
-- **Context Preservation:** ≥ 98% for coordinated workflows
+### Simplified Quality Framework
+**Core Quality Gates:**
+- **Completeness**: All requested deliverables provided
+- **Accuracy**: Implementation meets requirements
+- **Autonomy**: Task completed without external clarification
 
-**Mode-Specific Result Standards:**
-- **Code Implementation:** Architecture compliance, test coverage, performance benchmarks
-- **Architecture Design:** Stakeholder alignment, implementation guidance, risk assessment
-- **Review & QA:** Quality assessment, findings documentation, approval decisions
-- **Team Lead Coordination:** Project coordination summary, specialist performance assessment
+**Mode-Specific Standards:**
+- **Code**: Functional, tested, documented
+- **Architecture**: Clear design, implementation guidance
+- **Review**: Quality assessment, actionable feedback
+- **Team Lead**: Coordination summary, next steps
 
 ### Result Validation Requirements
-**Automated Validation Checks:**
+**Essential Checks:**
 - Deliverable completeness and format compliance
-- Quality gate compliance (coverage, security, performance)
-- Context preservation and handover readiness
-- File integrity and accessibility verification
+- Quality gate compliance (functional, secure, performant)
+- Context preservation for handover readiness
 
-**Manual Quality Review:**
-- Technical accuracy and business alignment validation
-- Maintainability and innovation assessment
-- Stakeholder satisfaction and integration compatibility
-- Continuous improvement and knowledge capture
+**Error Handling:**
+- Incomplete deliverables require specific completion actions
+- Quality failures need improvement plans with alternative approaches
+- Context gaps require reconstruction and validation
 
-### Error Handling and Recovery
-**Result Quality Failures:**
-- Insufficient quality scores require improvement plans
-- Incomplete deliverables need specific completion requirements
-- Context preservation failures require reconstruction and validation
-- All failures must include recovery actions and alternative approaches
-
-This enhanced result framework ensures complete closed-loop quality assurance for all Roo Code mode operations, complementing the existing handover system with comprehensive result validation and continuous improvement mechanisms.
+This streamlined framework ensures effective quality assurance for all Roo Code mode operations while maintaining practical usability.
