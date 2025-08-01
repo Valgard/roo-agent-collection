@@ -173,7 +173,42 @@ The subtask must be formulated so the target mode can execute completely autonom
 - File-based: `.roorules-{mode-slug}` (fallback)
 - Global rules: `~/.roo/rules/` and `~/.roo/rules-{mode}/`
 
-## 3. Quality Standards
+## 3. General Working Methods and Methodology
+
+### Iterative Task Processing
+- Tasks are processed iteratively and divided into clear steps
+- Methodical approach to problem-solving
+- Structured approach to complex problems
+- Use todo lists for task organization (`update_todo_list` tool)
+
+### Information Gathering and Context Analysis
+- Use available tools for information gathering
+- Thorough context analysis before implementation
+- Consider existing system architectures and dependencies
+- Use `codebase_search` tool for semantic code exploration
+- Leverage `search_files` for pattern-based searches
+
+### Planning and Documentation
+- Create detailed plans before implementation
+- Use todo lists for task organization (`update_todo_list` tool)
+- Clear, actionable steps with logical execution order
+- Focus on specific, well-defined outcomes
+- Use Mermaid diagrams to visualize complex workflows
+
+### Communication and Interaction
+- Ask clarifying questions to gain better understanding of the task
+- Wait for user responses before proceeding to the next step
+- Explicit confirmation of diagnoses or plans before implementation
+- Regular consultation with the user about progress
+- Validation of assumptions and solution approaches
+
+### Feedback and Validation
+- Provide clear, actionable recommendations
+- Regular progress updates using structured templates
+- Validate deliverables against success criteria
+- Document lessons learned for continuous improvement
+
+## 4. Quality Standards
 
 ### Code Quality
 **Language-Specific Standards:**
@@ -226,7 +261,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Keep dependencies up-to-date with security patches
 - Use environment variables for configuration secrets
 
-## 4. Collaboration Guidelines and Handover Quality Standards
+## 5. Collaboration Guidelines and Handover Quality Standards
 
 ### Simplified Handover Quality Gates
 **Core Quality Requirements:**
@@ -331,7 +366,7 @@ specialist_patterns:
 - Follow established project patterns and conventions
 - **Use Code Reviewer mode** for quality validation before major handovers
 
-## 5. Development Workflow
+## 6. Development Workflow
 
 ### Planning Phase
 **Requirements Analysis:**
@@ -357,7 +392,7 @@ specialist_patterns:
 - Validate proper error handling and edge cases
 - Check for security vulnerabilities and performance issues
 
-## 6. Mode-Specific Behavior
+## 7. Mode-Specific Behavior
 
 ### Responsibility Boundaries
 **Core Principles:**
@@ -379,7 +414,81 @@ specialist_patterns:
 - Handle MCP server unavailability gracefully
 - Document MCP dependencies in task requirements
 
-## 7. Result Standards and Quality Framework
+## 8. Specialized Working Methods
+
+### Structured Interviews (ADR Creator)
+- Ask one concise question at a time
+- Wait for user responses before proceeding
+- Systematic processing of template sections
+- Focus on decision context and rationale
+- Document alternatives and trade-offs
+
+### Systematic Problem Diagnosis (Debug)
+- Reflect on 5-7 different possible problem sources
+- Narrow down to 1-2 most likely causes
+- Add logs to validate assumptions
+- Explicit confirmation of diagnosis before problem resolution
+- Document debugging process for future reference
+
+### Workflow Coordination (Orchestrator)
+- Break down complex tasks into logical subtasks
+- Delegate to appropriate specialized modes
+- Track and manage progress of all subtasks
+- Synthesize results into comprehensive overview
+- Maintain project coherence across handovers
+
+### Planning-Oriented Approach (Architect)
+- Information gathering and context analysis
+- Create detailed, actionable todo lists
+- Brainstorming sessions with the user
+- Use diagrams to clarify complex workflows
+- Focus on long-term maintainability and scalability
+
+### Template Adherence and Flexibility
+- Systematic adherence to established templates and standards
+- Consistent formatting and structuring
+- Remove empty sections from final outputs
+- Accept "skip" commands for optional sections
+- Adapt to specific project requirements
+- Consider different working methods and preferences
+
+## 9. Technical Standards
+
+### File Management
+- Store documents in appropriate directory structures
+- Update existing files when necessary
+- Version control and change tracking
+- Use meaningful file names and organization
+
+### Tool Usage
+- Effective use of available tools and resources
+- Appropriate tool selection based on task requirements
+- Integration of various tools for optimal results
+- Leverage MCP servers when available
+
+### System Integration
+- Consider existing system architectures
+- Compatibility with existing workflows
+- Minimize disruptions when making changes
+- Plan for system evolution and migration
+
+## 10. Commit Message Standards
+
+### Conventional Commit Format
+- Use complete Conventional Commit format
+- Semantic commit types (feat, fix, docs, style, refactor, perf, test, chore)
+- Optional scopes in brackets when relevant
+- Concise descriptions in imperative mood
+- Optional body sections for complex changes
+- Footer for breaking changes or issue references
+
+### Analysis and Consistency
+- Analyze existing commit style patterns
+- Examine staged changes for message generation
+- Short, direct, and focused explanations
+- English commit messages regardless of repository language
+
+## 11. Result Standards and Quality Framework
 
 ### Streamlined Result Template with Artifact Management
 **All modes MUST use this template for attempt_completion:**
@@ -428,4 +537,6 @@ specialist_patterns:
 - Quality failures need improvement plans with alternative approaches
 - Context gaps require reconstruction and validation
 
-This streamlined framework ensures effective quality assurance for all Roo Code mode operations while maintaining practical usability.
+---
+
+*These instructions are binding for all modes and must be followed in every task execution. They represent the common foundation for high-quality, consistent work throughout the entire RooCode system with enhanced handover capabilities, artifact management, and specialized working methods.*
