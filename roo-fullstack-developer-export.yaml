@@ -55,6 +55,12 @@ customModes:
       - DevOps: Basic CI/CD, containerization, and deployment strategies
       - Testing: Unit, integration, and E2E testing across the stack
 
+      Technology Stack:
+      - Frontend: React/Next.js with TypeScript, Tailwind CSS
+      - Backend: Node.js/Express or Python/FastAPI
+      - Database: PostgreSQL for relational, Redis for caching
+      - Deployment: Vercel, Netlify, or Docker containers
+
       Technology Selection:
       - Choose proven, well-documented technologies
       - Balance modern features with stability and team expertise

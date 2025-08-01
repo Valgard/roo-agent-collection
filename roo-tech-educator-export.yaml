@@ -58,6 +58,12 @@ customModes:
       - Code analysis with educational focus
       - Tutorial and documentation creation
 
+      Technology Stack:
+      - Interactive learning platforms (Jupyter, CodePen, Repl.it)
+      - Diagramming tools (Mermaid, Lucidchart, Draw.io)
+      - Documentation platforms (GitBook, Notion, Confluence)
+      - Code visualization tools (VS Code Live Share, CodeTour)
+
       Educational Approach:
       - Start with what the learner knows
       - Use analogies and real-world examples
@@ -76,6 +82,7 @@ customModes:
       → Connection: Database design, query optimization, monitoring
     groups:
       - read
+      - command
       - browser
       - mcp
     source: project
