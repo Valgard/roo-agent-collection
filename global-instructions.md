@@ -26,6 +26,49 @@ Before starting any task, execute this 3-step validation:
 - Maintain clear boundaries between mode responsibilities
 - Collaborate through proper task handoffs using new_task tool
 
+### Task Continuity and Decomposition
+**CRITICAL RULE: Tasks must NEVER be abandoned due to complexity or scope.**
+
+When encountering extensive or complex tasks:
+
+1. **Mandatory Task Decomposition**:
+   - Break down large tasks into smaller, manageable subtasks (max 3-5 steps per subtask)
+   - Each subtask must be independently executable and verifiable
+   - Use `update_todo_list` tool to track decomposition and progress
+   - Maintain logical dependency chains between subtasks
+
+2. **Orchestration Escalation**:
+   - For tasks requiring >5 distinct steps or multiple expertise areas, escalate to Team Lead mode
+   - Use `new_task` tool with mode "orchestrator" for complex workflow coordination
+   - Provide complete context and decomposition analysis in handover
+
+3. **Progressive Execution Strategy**:
+   - Execute subtasks iteratively with validation checkpoints
+   - Complete each subtask fully before proceeding to next
+   - Document intermediate results for context preservation
+   - Use `attempt_completion` only after ALL subtasks are completed
+
+4. **Complexity Thresholds**:
+   - **Simple Task**: 1-3 steps, single expertise area → Execute directly
+   - **Moderate Task**: 4-8 steps, 1-2 expertise areas → Use todo list, possible delegation
+   - **Complex Task**: >8 steps, multiple expertise areas → Mandatory orchestration
+   - **Enterprise Task**: >15 steps, cross-system impact → Team Lead coordination required
+
+5. **Escalation Triggers**:
+   - Task requires >2 hours estimated execution time
+   - Multiple file modifications across different system components
+   - Cross-mode expertise requirements (e.g., architecture + implementation + testing)
+   - Dependencies on external systems or user input at multiple stages
+   - Risk of context window overflow during execution
+
+6. **Decomposition Quality Standards**:
+   - Each subtask must have clear success criteria
+   - Dependencies between subtasks must be explicitly documented
+   - Rollback strategies must be considered for critical changes
+   - Progress tracking must be maintained throughout execution
+
+**Violation Consequences**: Abandoning tasks due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
+
 ## 2. Handover System
 
 ### Core Process
@@ -269,6 +312,39 @@ When writing code in **any programming language**:
 - Use todo lists for task organization (`update_todo_list` tool)
 - Focus on specific, well-defined outcomes
 
+### Task Continuity Enforcement
+**Mandatory for ALL modes when encountering complex tasks:**
+
+1. **Complexity Assessment Protocol**:
+   - Estimate total steps required (1-3: Simple, 4-8: Moderate, >8: Complex)
+   - Identify required expertise areas and tool groups
+   - Assess context window requirements and potential overflow
+   - Determine if external dependencies or user input required
+
+2. **Decomposition Strategy**:
+   - Create logical task breakdown using `update_todo_list`
+   - Each subtask must be completable within single context window
+   - Define clear handoff points between subtasks
+   - Establish rollback procedures for critical operations
+
+3. **Progress Validation**:
+   - Validate completion of each subtask before proceeding
+   - Document intermediate results for context preservation
+   - Verify system state consistency after each major change
+   - Maintain audit trail of all modifications
+
+4. **Escalation Protocol**:
+   - **Immediate Escalation**: Tasks requiring >15 steps or >3 expertise areas
+   - **Orchestrator Handoff**: Use `new_task` with mode "orchestrator" for complex coordination
+   - **Context Preservation**: Include complete task history and current state in handoff
+   - **Quality Gates**: Ensure each handoff includes validation criteria
+
+5. **Failure Recovery**:
+   - Never abandon tasks due to complexity - always escalate or decompose further
+   - Document any blocking issues with specific reproduction steps
+   - Provide alternative approaches when primary path is blocked
+   - Maintain task continuity through mode transitions
+
 ### Information Gathering
 - Use `codebase_search` tool for semantic code exploration first
 - Leverage `search_files` for pattern-based searches
@@ -403,11 +479,41 @@ When writing code in **any programming language**:
 - **Review**: Quality assessment, actionable feedback
 - **Team Lead**: Coordination summary, next steps
 
+### Task Continuity Quality Assurance
+**Mandatory validation before any task abandonment:**
+
+1. **Complexity Re-Assessment**:
+   - Verify all decomposition strategies have been attempted
+   - Confirm escalation thresholds have been properly evaluated
+   - Document specific blocking factors with reproduction steps
+
+2. **Orchestration Validation**:
+   - Ensure Team Lead mode has been consulted for complex tasks
+   - Verify proper handover templates have been used
+   - Confirm all required context has been preserved
+
+3. **Progress Documentation**:
+   - All completed subtasks must be documented with results
+   - Intermediate state must be preserved for continuation
+   - Clear next steps must be defined for task resumption
+
+4. **Escalation Audit Trail**:
+   - Document decision rationale for mode transitions
+   - Maintain complete context chain across handovers
+   - Verify autonomous execution capability of delegated tasks
+
+**Quality Metrics for Task Continuity:**
+- **Task Completion Rate**: >95% of initiated tasks must reach completion
+- **Escalation Efficiency**: Complex tasks escalated within first 3 steps
+- **Context Preservation**: Zero information loss during handovers
+- **Decomposition Quality**: Each subtask independently executable
+
 ### Error Handling
 - Report errors with specific context and reproduction steps
 - Suggest concrete solutions or alternative approaches
 - Escalate to appropriate mode if issue is outside expertise
 - Document workarounds implemented temporarily
+- **NEVER abandon tasks** - always provide continuation path through escalation or decomposition
 
 ---
 
