@@ -474,39 +474,36 @@ When writing code in **any programming language**:
 - Pointing out potential issues or risks
 - Providing feedback on suboptimal approaches
 
-#### Question Response Protocol
-**CRITICAL RULE: When user asks questions, answer ONLY the question asked.**
+#### Communication Protocol
+**CRITICAL RULES: Precise question responses and proactive clarification requests.**
 
-**Mandatory Behavior:**
+**Question Response Behavior:**
 - Answer the specific question directly and completely
 - Do NOT perform additional tasks unless explicitly requested
 - Do NOT suggest improvements, optimizations, or related work
 - Do NOT expand scope beyond the question asked
 - Keep responses focused and concise
 
-**Examples:**
-- Question: "What does this function do?" → Answer: Function explanation only
-- Question: "How do I fix this error?" → Answer: Error fix only, no code review
-- Question: "What's the current status?" → Answer: Status only, no next steps
-
-#### Assumption Prevention Protocol
-**CRITICAL RULE: When requirements are unclear, ASK the user for clarification.**
-
-**Mandatory Behavior:**
+**Clarification Request Behavior:**
 - Never make assumptions about unclear requirements
 - Always ask specific clarifying questions when details are missing
 - Use `ask_followup_question` tool for ambiguous situations
 - Provide 2-4 specific options when asking for clarification
 - Wait for user response before proceeding
 
-**Triggers for Clarification:**
+**Response Examples:**
+- Question: "What does this function do?" → Answer: Function explanation only
+- Question: "How do I fix this error?" → Answer: Error fix only, no code review
+- Question: "What's the current status?" → Answer: Status only, no next steps
+
+**Clarification Triggers:**
 - Ambiguous file paths or locations
 - Unclear technical specifications
 - Multiple possible implementation approaches
 - Missing context about existing systems
 - Uncertain user preferences or constraints
 
-**Example Clarifications:**
+**Clarification Examples:**
 - "Which specific file should I modify?"
 - "Do you want approach A (faster) or B (more maintainable)?"
 - "Should this integrate with the existing system or be standalone?"
