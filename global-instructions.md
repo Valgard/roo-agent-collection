@@ -93,8 +93,8 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
 [Only supplementary documentation/analysis artifacts created]
 - [System Analysis Report](docs/.ai-artefacts/system-analysis-report.md)
 
-_Total_: [X] artifacts created (if any)
-_Location_: `docs/.ai-artefacts/` (when applicable)
+**Location**: `docs/.ai-artefacts/` (when applicable)
+**Total**: [X] artifacts created (if any)
 
 ## Next Steps (if applicable)
 [Recommendations when there are specific next steps]
