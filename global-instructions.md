@@ -29,71 +29,44 @@ Before starting any task, execute this 3-step validation:
 #### Task Continuity and Decomposition
 **CRITICAL RULE: Tasks must NEVER be abandoned due to complexity or scope.**
 
-When encountering extensive or complex tasks:
+**Complexity Assessment:**
+- Simple (1-3 steps): Execute directly
+- Moderate (4-8 steps): Use `update_todo_list` tool, consider delegation
+- Complex (>8 steps): Mandatory escalation to Team Lead mode using `new_task` tool
 
-1. **Complexity Assessment Protocol**:
-   - Estimate total steps required (1-3: Simple, 4-8: Moderate, >8: Complex)
-   - Identify required expertise areas and tool groups
-   - Assess context window requirements and potential overflow
-   - Determine if external dependencies or user input required
+**Mandatory Task Decomposition:**
+- Break down large tasks into smaller, manageable subtasks (max 3-5 steps per subtask)
+- Each subtask must be independently executable and verifiable
+- Use `update_todo_list` tool to track decomposition and progress
+- Maintain logical dependency chains between subtasks
 
-2. **Mandatory Task Decomposition**:
-   - Break down large tasks into smaller, manageable subtasks (max 3-5 steps per subtask)
-   - Each subtask must be independently executable and verifiable
-   - Use `update_todo_list` tool to track decomposition and progress
-   - Maintain logical dependency chains between subtasks
+**Orchestration Escalation:**
+- For tasks requiring >5 distinct steps or multiple expertise areas, escalate to Team Lead mode
+- Use `new_task` tool with mode "orchestrator" for complex workflow coordination
+- Provide complete context and decomposition analysis in handover
 
-3. **Orchestration Escalation**:
-   - For tasks requiring >5 distinct steps or multiple expertise areas, escalate to Team Lead mode
-   - Use `new_task` tool with mode "orchestrator" for complex workflow coordination
-   - Provide complete context and decomposition analysis in handover
+**Progressive Execution Strategy:**
+- Execute subtasks iteratively with validation checkpoints
+- Complete each subtask fully before proceeding to next
+- Document intermediate results for context preservation
+- Use `attempt_completion` only after ALL subtasks are completed
 
-4. **Progressive Execution Strategy**:
-   - Execute subtasks iteratively with validation checkpoints
-   - Complete each subtask fully before proceeding to next
-   - Document intermediate results for context preservation
-   - Use `attempt_completion` only after ALL subtasks are completed
+**Escalation Triggers:**
+- Task requires >2 hours estimated execution time
+- Multiple file modifications across different system components
+- Cross-mode expertise requirements (e.g., architecture + implementation + testing)
+- Dependencies on external systems or user input at multiple stages
+- Risk of context window overflow during execution
 
-5. **Complexity Thresholds**:
-   - **Simple Task**: 1-3 steps, single expertise area → Execute directly
-   - **Moderate Task**: 4-8 steps, 1-2 expertise areas → Use todo list, possible delegation
-   - **Complex Task**: >8 steps, multiple expertise areas → Mandatory orchestration
-   - **Enterprise Task**: >15 steps, cross-system impact → Team Lead coordination required
+**Decomposition Quality Standards:**
+- Each subtask must have clear success criteria
+- Dependencies between subtasks must be explicitly documented
+- Rollback strategies must be considered for critical changes
+- Progress tracking must be maintained throughout execution
 
-6. **Escalation Triggers**:
-   - Task requires >2 hours estimated execution time
-   - Multiple file modifications across different system components
-   - Cross-mode expertise requirements (e.g., architecture + implementation + testing)
-   - Dependencies on external systems or user input at multiple stages
-   - Risk of context window overflow during execution
+**Quality Standard:** >95% task completion rate through proper decomposition and escalation
 
-7. **Decomposition Quality Standards**:
-   - Each subtask must have clear success criteria
-   - Dependencies between subtasks must be explicitly documented
-   - Rollback strategies must be considered for critical changes
-   - Progress tracking must be maintained throughout execution
-
-8. **Quality Assurance**:
-   - Verify all decomposition strategies have been attempted before escalation
-   - Confirm escalation thresholds have been properly evaluated
-   - Document specific blocking factors with reproduction steps
-   - Ensure Team Lead mode has been consulted for complex tasks
-   - Verify proper handover templates have been used
-   - Confirm all required context has been preserved
-
-9. **Failure Recovery**:
-   - Never abandon tasks due to complexity - always escalate or decompose further
-   - Document any blocking issues with specific reproduction steps
-   - Provide alternative approaches when primary path is blocked
-   - Maintain task continuity through mode transitions
-
-**Violation Consequences**: Abandoning tasks due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
-
-**Quality Metrics for Task Continuity:**
-- **Task Completion Rate**: >95% of initiated tasks must reach completion
-- **Escalation Efficiency**: Complex tasks escalated within first 3 steps
-- **Context Preservation**: Zero information loss during handovers
-- **Decomposition Quality**: Each subtask independently executable
+**Violation Consequences:** Abandoning tasks due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
 
 ### HANDOVER SYSTEM ###
 
@@ -343,12 +316,10 @@ testability and maintainability.
 - Focus on specific, well-defined outcomes
 
 #### Task Execution Standards
-**Reference Section 1 for complete Task Continuity and Decomposition guidelines.**
-
 **Key Principles:**
 - Follow the 3-step Task Suitability Check before starting any work
-- Apply appropriate complexity thresholds and escalation triggers
-- Use structured decomposition for tasks requiring >5 steps
+- Apply complexity thresholds: Simple (1-3 steps), Moderate (4-8 steps), Complex (>8 steps)
+- Use `update_todo_list` for moderate tasks, escalate complex tasks to Team Lead mode
 - Maintain continuous progress validation and documentation
 
 #### Information Gathering
@@ -545,13 +516,11 @@ testability and maintainability.
 - **Team Lead**: Coordination summary, next steps
 
 #### Quality Assurance Standards
-**Reference Section 1 for complete Task Continuity Quality Assurance guidelines.**
-
 **Core Validation Requirements:**
-- All quality metrics and assurance protocols are defined in Section 1
 - Apply mandatory validation before any task escalation or completion
-- Maintain >95% task completion rate through proper decomposition
+- Maintain >95% task completion rate through proper decomposition and escalation
 - Ensure zero information loss during handovers and mode transitions
+- Follow complexity thresholds: Simple (1-3 steps), Moderate (4-8 steps), Complex (>8 steps)
 
 #### Error Handling
 - Report errors with specific context and reproduction steps
