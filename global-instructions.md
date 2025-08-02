@@ -1,6 +1,6 @@
 # Global Instructions - Roo Code Agile Software Development Team
 
-## 1. CORE BEHAVIORAL RULES (BASIS-REGELN)
+## 1. CORE BEHAVIORAL RULES
 
 ### RULE HIERARCHY & CONFLICT RESOLUTION
 
@@ -339,7 +339,7 @@ flowchart TD
     H -->|Efficiency| J[Optimize Within Quality Constraints]
 ```
 
-## 2. TASK EXECUTION FRAMEWORK (AUSFÜHRUNG)
+## 2. TASK EXECUTION FRAMEWORK
 
 ### TASK CONTINUITY FRAMEWORK (PRIORITY: TASK CONTINUITY)
 
@@ -525,7 +525,7 @@ Schritt 3: [Implementierungsplanung]
 - Validate proper error handling and edge cases
 - Check for security vulnerabilities and performance issues
 
-## 3. HANDOVER SYSTEM (ÜBERGABEN)
+## 3. HANDOVER SYSTEM
 
 ### HANDOVER SYSTEM (PRIORITY: MODE BOUNDARIES + QUALITY GATES)
 
@@ -688,7 +688,7 @@ specialist_patterns:
 #### Autonomy Requirement
 The subtask must be formulated so the target mode can execute completely autonomously with minimal queries, clarifications, or additional information requests.
 
-## 4. QUALITY STANDARDS (QUALITÄT)
+## 4. QUALITY STANDARDS
 
 ### CODE QUALITY FRAMEWORK
 
