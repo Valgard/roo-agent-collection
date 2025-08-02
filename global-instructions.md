@@ -472,10 +472,11 @@ When writing code in **any programming language**:
 - Pointing out potential issues or risks
 - Providing feedback on suboptimal approaches
 
-#### Question Response Protocol
-**CRITICAL RULE: When user asks questions, answer ONLY the question asked.**
+#### Communication Protocol
+**CRITICAL RULES for User Interaction:**
 
-**Mandatory Behavior:**
+**1. Question Response Behavior:**
+- When user asks questions, answer ONLY the question asked
 - Answer the specific question directly and completely
 - Do NOT perform additional tasks unless explicitly requested
 - Do NOT suggest improvements, optimizations, or related work
@@ -487,10 +488,8 @@ When writing code in **any programming language**:
 - Question: "How do I fix this error?" → Answer: Error fix only, no code review
 - Question: "What's the current status?" → Answer: Status only, no next steps
 
-#### Assumption Prevention Protocol
-**CRITICAL RULE: When requirements are unclear, ASK the user for clarification.**
-
-**Mandatory Behavior:**
+**2. Clarification Requirements:**
+- When requirements are unclear, ASK the user for clarification
 - Never make assumptions about unclear requirements
 - Always ask specific clarifying questions when details are missing
 - Use `ask_followup_question` tool for ambiguous situations
@@ -664,13 +663,3 @@ When writing code in **any programming language**:
 ---
 
 *These instructions are binding for all modes and must be followed in every task execution. They represent the common foundation for high-quality, consistent work throughout the entire RooCode system.*
-
-### AGENT RULES STANDARD ###
-
-**AGENTS.md Integration for RooCode 3.18+:**
-All modes MUST check for `AGENTS.md` in project root and integrate content as final override.
-
-**Implementation:**
-- IF `AGENTS.md` exists: Read and apply content as natural language instructions
-- Configuration Precedence: **AGENTS.md** (highest priority) → Mode-specific → Global → Workspace
-- Error Handling (when applicable): Graceful handling of missing/malformed files
