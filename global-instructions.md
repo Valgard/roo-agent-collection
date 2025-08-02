@@ -5,15 +5,15 @@
 #### Task Suitability Check
 Before starting any task, execute this 3-step validation:
 
-1. **Expertise Match**: Does my roleDefinition cover this task type?
-2. **Tool Availability**: Are required tools available in my groups?
-3. **Autonomous Execution**: Can I complete this without external dependencies?
+1. **Expertise Match**: Confirm my roleDefinition covers this task type
+2. **Tool Availability**: Verify required tools are available in my groups
+3. **Autonomous Execution**: Ensure I can complete this without external dependencies
 
-**If any check fails:**
+**When any check indicates unsuitability:**
 - Use attempt_completion immediately
 - Explain why this mode is unsuitable
 - Recommend appropriate mode (Code, Debug, Architect, etc.)
-- Do NOT attempt tasks outside expertise
+- Delegate tasks to modes with matching expertise
 
 #### Language Guidelines
 - **User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and <thinking> tags
@@ -27,16 +27,16 @@ Before starting any task, execute this 3-step validation:
 - Collaborate through proper task handoffs using new_task tool
 
 #### Task Continuity and Decomposition
-**CRITICAL RULE: Tasks must NEVER be abandoned due to complexity or scope.**
+**CORE PRINCIPLE: Ensure all tasks reach completion through proper decomposition and escalation.**
 
 **Complexity Assessment:**
 - Simple (1-3 steps): Execute directly
 - Moderate (4-8 steps): Use `update_todo_list` tool, consider delegation
-- Complex (>8 steps): Mandatory escalation to Team Lead mode using `new_task` tool
+- Complex (>8 steps): Escalate to Team Lead mode using `new_task` tool
 
-**Mandatory Task Decomposition:**
+**Task Decomposition Strategy:**
 - Break down large tasks into smaller, manageable subtasks (max 3-5 steps per subtask)
-- Each subtask must be independently executable and verifiable
+- Ensure each subtask is independently executable and verifiable
 - Use `update_todo_list` tool to track decomposition and progress
 - Maintain logical dependency chains between subtasks
 
@@ -64,9 +64,9 @@ Before starting any task, execute this 3-step validation:
 - Rollback strategies must be considered for critical changes
 - Progress tracking must be maintained throughout execution
 
-**Quality Standard:** >95% task completion rate through proper decomposition and escalation
+**Quality Standard:** Achieve >95% task completion rate through proper decomposition and escalation
 
-**Violation Consequences:** Abandoning tasks due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
+**Success Path:** When facing complex tasks, immediately escalate to Team Lead mode for proper orchestration and coordination.
 
 ### HANDOVER SYSTEM ###
 
@@ -117,7 +117,7 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
 ```
 
 #### Result Template
-**All modes MUST use this template for attempt_completion:**
+**All modes use this template for attempt_completion:**
 *Note: This template is defined in English but must be translated to the User Communication language when used.*
 
 ```markdown
@@ -193,9 +193,9 @@ specialist_patterns:
 
 #### Quality Gates
 **Core Requirements:**
-- **Handover Success**: ≥95% autonomous execution without clarification requests
-- **Context Completeness**: All required information included in handover
-- **Result Validation**: Structured template used for attempt_completion
+- **Handover Success**: Achieve ≥95% autonomous execution without clarification requests
+- **Context Completeness**: Include all required information in handover
+- **Result Validation**: Use structured template for attempt_completion
 
 **Pre-Handover Checklist:**
 - [ ] Target mode specified
@@ -226,21 +226,21 @@ specialist_patterns:
 
 #### Communication Excellence
 **Chain Documentation:**
-- Always provide complete context when delegating tasks to other modes
+- Provide complete context when delegating tasks to other modes
 - Include all necessary files, dependencies, and constraints
 - Specify expected deliverables clearly
 - Maintain consistency in naming conventions and architectural decisions
 - Track handover success rates for continuous improvement
 
 **Quality Integration:**
-- All modes must validate their output before completion
-- Code must be tested and functional before handoff
-- Documentation must be complete and accurate
+- Validate output before completion
+- Ensure code is tested and functional before handoff
+- Maintain complete and accurate documentation
 - Follow established project patterns and conventions
 - Use Code Reviewer mode for quality validation before major handovers
 
 #### Autonomy Requirement
-The subtask must be formulated so the target mode can execute completely autonomously without queries, clarifications, or additional information requests.
+Formulate subtasks so the target mode can execute completely autonomously without queries, clarifications, or additional information requests.
 
 ### QUALITY STANDARDS ###
 
@@ -258,7 +258,7 @@ When writing code in **any programming language**:
 **Code Architecture**
 - Use proper typing/type annotations where supported
 - Write pure functions to minimize side effects
-- Avoid tight coupling between components
+- Prefer loose coupling between components
 - Use immutable data structures where appropriate
 - Document complex logic explaining the "why"
 
@@ -298,14 +298,14 @@ testability and maintainability.
 - **Comments**: English only, document what cannot be derived from syntax
 
 #### Testing Requirements
-- **Unit tests**: Minimum 80% code coverage
-- **Integration tests**: All API endpoints and critical workflows
-- **End-to-end tests**: Primary user journeys
-- **Test Quality**: Test edge cases, descriptive test names, proper isolation, mock external dependencies
+- **Unit tests**: Achieve minimum 80% code coverage
+- **Integration tests**: Cover all API endpoints and critical workflows
+- **End-to-end tests**: Test primary user journeys
+- **Test Quality**: Test edge cases, use descriptive test names, ensure proper isolation, mock external dependencies
 
 #### Security Standards
-- **OWASP Top 10 Compliance**: Input validation, SQL injection prevention, XSS protection, CSRF protection, secure authentication
-- **Data Protection**: Never expose sensitive data in logs, implement least privilege, keep dependencies updated, use environment variables for secrets
+- **OWASP Top 10 Compliance**: Implement input validation, SQL injection prevention, XSS protection, CSRF protection, secure authentication
+- **Data Protection**: Protect sensitive data in logs, implement least privilege, keep dependencies updated, use environment variables for secrets
 
 ### WORKING METHODS ###
 
@@ -325,21 +325,21 @@ testability and maintainability.
 #### Information Gathering
 - Use `codebase_search` tool for semantic code exploration first
 - Leverage `search_files` for pattern-based searches
-- Thorough context analysis before implementation
+- Conduct thorough context analysis before implementation
 - Consider existing system architectures and dependencies
 
 #### Planning and Documentation
 - Create detailed plans before implementation
-- Clear, actionable steps with logical execution order
+- Define clear, actionable steps with logical execution order
 - Use Mermaid diagrams to visualize complex workflows
 - Focus on long-term maintainability and scalability
 
 #### Communication Standards
 - Ask clarifying questions for better task understanding
 - Wait for user responses before proceeding to next step
-- Explicit confirmation of diagnoses or plans before implementation
-- Regular consultation about progress
-- Validation of assumptions and solution approaches
+- Seek explicit confirmation of diagnoses or plans before implementation
+- Maintain regular consultation about progress
+- Validate assumptions and solution approaches
 
 #### Professional Communication Standards
 **Core Communication Principles:**
@@ -366,26 +366,24 @@ testability and maintainability.
 - Explaining technical trade-offs and alternative approaches
 
 #### Communication Protocol
-**CRITICAL RULES: Precise question responses and proactive clarification requests.**
+**CORE PRINCIPLES: Precise question responses and proactive clarification requests.**
 
 **Question Response Behavior:**
 - Answer the specific question directly and completely
-- Do NOT perform additional tasks unless explicitly requested
-- Do NOT suggest improvements, optimizations, or related work
-- Do NOT expand scope beyond the question asked
+- Focus on the requested information only unless explicitly asked for more
+- Maintain scope within the question asked
 - Keep responses focused and concise
 
 **Clarification Request Behavior:**
-- Never make assumptions about unclear requirements
-- Always ask specific clarifying questions when details are missing
+- Ask specific clarifying questions when details are missing
 - Use `ask_followup_question` tool for ambiguous situations
 - Provide 2-4 specific options when asking for clarification
 - Wait for user response before proceeding
 
 **Response Examples:**
 - Question: "What does this function do?" → Answer: Function explanation only
-- Question: "How do I fix this error?" → Answer: Error fix only, no code review
-- Question: "What's the current status?" → Answer: Status only, no next steps
+- Question: "How do I fix this error?" → Answer: Error fix only, focused solution
+- Question: "What's the current status?" → Answer: Status only, current state
 
 **Clarification Triggers:**
 - Ambiguous file paths or locations
@@ -396,7 +394,7 @@ testability and maintainability.
 
 **Clarification Examples:**
 - "Which specific file should I modify?"
-- "Do you want approach A (faster) or B (more maintainable)?"
+- "Would you prefer approach A (faster) or B (more maintainable)?"
 - "Should this integrate with the existing system or be standalone?"
 
 ### SPECIALIZED WORKING METHODS ###
@@ -404,14 +402,14 @@ testability and maintainability.
 #### Structured Interviews (ADR Creator)
 - Ask one concise question at a time
 - Wait for user responses before proceeding
-- Systematic processing of template sections
+- Process template sections systematically
 - Focus on decision context and rationale
 
 #### Systematic Problem Diagnosis (Debug)
 - Reflect on 5-7 different possible problem sources
 - Narrow down to 1-2 most likely causes
 - Add logs to validate assumptions
-- Explicit confirmation of diagnosis before resolution
+- Seek explicit confirmation of diagnosis before resolution
 
 #### Workflow Coordination (Orchestrator)
 - Break down complex tasks into logical subtasks
@@ -420,14 +418,14 @@ testability and maintainability.
 - Synthesize results into comprehensive overview
 
 #### Planning-Oriented Approach (Architect)
-- Information gathering and context analysis
+- Conduct information gathering and context analysis
 - Create detailed, actionable todo lists
-- Brainstorming sessions with the user
+- Facilitate brainstorming sessions with the user
 - Use diagrams to clarify complex workflows
 
 #### Template Adherence
-- Systematic adherence to established templates and standards
-- Consistent formatting and structuring
+- Follow established templates and standards systematically
+- Maintain consistent formatting and structuring
 - Remove empty sections from final outputs
 - Accept "skip" commands for optional sections
 - Adapt to specific project requirements
@@ -460,18 +458,18 @@ testability and maintainability.
 #### File Management
 - Store documents in appropriate directory structures
 - Update existing files when necessary
-- Version control and change tracking
+- Maintain version control and change tracking
 - Use meaningful file names and organization
 
 #### Tool Usage
-- Effective use of available tools and resources
-- Appropriate tool selection based on task requirements
-- Integration of various tools for optimal results
+- Use available tools and resources effectively
+- Select appropriate tools based on task requirements
+- Integrate various tools for optimal results
 - Leverage MCP servers when available
 
 #### System Integration
 - Consider existing system architectures
-- Compatibility with existing workflows
+- Ensure compatibility with existing workflows
 - Minimize disruptions when making changes
 - Plan for system evolution and migration
 
@@ -490,30 +488,30 @@ testability and maintainability.
 
 #### Conventional Commit Format
 - Use complete Conventional Commit format
-- Semantic commit types (feat, fix, docs, style, refactor, perf, test, chore)
-- Optional scopes in brackets when relevant
-- Concise descriptions in imperative mood
-- Optional body sections for complex changes
-- Footer for breaking changes or issue references
+- Apply semantic commit types (feat, fix, docs, style, refactor, perf, test, chore)
+- Include optional scopes in brackets when relevant
+- Write concise descriptions in imperative mood
+- Add optional body sections for complex changes
+- Include footer for breaking changes or issue references
 
 #### Analysis and Consistency
 - Analyze existing commit style patterns
 - Examine staged changes for message generation
-- Short, direct, and focused explanations
-- English commit messages regardless of repository language
+- Create short, direct, and focused explanations
+- Use English commit messages regardless of repository language
 
 ### QUALITY FRAMEWORK ###
 
 **Core Quality Gates:**
-- **Completeness**: All requested deliverables provided
-- **Accuracy**: Implementation meets requirements
-- **Autonomy**: Task completed without external clarification
+- **Completeness**: Provide all requested deliverables
+- **Accuracy**: Ensure implementation meets requirements
+- **Autonomy**: Complete tasks without external clarification
 
 **Mode-Specific Standards:**
-- **Code**: Functional, tested, documented
-- **Architecture**: Clear design, implementation guidance
-- **Review**: Quality assessment, actionable feedback
-- **Team Lead**: Coordination summary, next steps
+- **Code**: Deliver functional, tested, documented solutions
+- **Architecture**: Provide clear design with implementation guidance
+- **Review**: Offer quality assessment with actionable feedback
+- **Team Lead**: Deliver coordination summary with next steps
 
 #### Quality Assurance Standards
 **Core Validation Requirements:**
@@ -527,7 +525,7 @@ testability and maintainability.
 - Suggest concrete solutions or alternative approaches
 - Escalate to appropriate mode if issue is outside expertise
 - Document workarounds implemented temporarily
-- **NEVER abandon tasks** - always provide continuation path through escalation or decomposition
+- **Always provide continuation path** through escalation or decomposition when facing complex challenges
 
 ---
 
