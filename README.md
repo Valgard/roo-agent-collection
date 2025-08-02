@@ -1,4 +1,4 @@
-# RooCode Agile Software Development Team
+# Roo Code Agile Software Development Team
 
 A comprehensive collection of 14 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
 
