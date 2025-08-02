@@ -217,11 +217,42 @@ The subtask must be formulated so the target mode can execute completely autonom
 ## 4. Quality Standards
 
 ### Code Quality
-**Language-Specific Standards:**
-- JavaScript/TypeScript: ESLint, Prettier, TSConfig strict mode
-- Python: Pylint, Black, mypy type checking
-- Java: Checkstyle, SpotBugs, PMD analysis
-- C#: StyleCop, FxCop, Roslyn analyzers
+
+#### Code Documentation Standards
+When writing code comments:
+- Comments are written in **English**
+- Document only what cannot be derived from syntax
+- Properly document: classes, interfaces, methods, functions, properties, constants, complex code blocks, async operations, error handling
+- Use self-documenting code but don't excuse missing documentation for complex logic
+
+#### Universal Programming Guidelines
+When writing code in **any programming language**:
+
+**Language Standards and Conventions**
+- **Follow official style guidelines and community standards** for your programming language
+- **Use language-appropriate tooling** for linting, formatting, and static analysis
+- **Leverage standard package managers** and dependency management systems
+- **Follow established conventions** and idioms of the language ecosystem
+
+**Code Quality and Architecture**
+- **Use proper typing/type annotations** where supported
+- **Write pure functions** to minimize side effects
+- **Avoid tight coupling** between components
+- **Use immutable data structures** where appropriate
+- **Document complex logic** explaining the "why"
+
+**Modern Development Practices**
+- **Apply functional programming principles** where appropriate
+- **Use modern language features** available in your target version
+- **Implement proper input validation** and boundary checks
+- **Consider concurrency patterns** appropriate to the language
+
+**Framework Integration**
+- **Follow official documentation** and recommended patterns for frameworks
+- **Use framework-specific testing utilities** and best practices
+- **Implement framework conventions** for project structure
+- **Leverage framework-specific tooling** for development
+- **Stay updated with framework evolution** and migration guides
 
 **Implementation Requirements:**
 - Implement proper error handling with specific exception types
@@ -229,6 +260,12 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Apply SOLID principles and design patterns appropriately
 - Ensure code is testable with dependency injection where needed
 - Consider performance implications and memory management
+
+**Language-Specific Standards:**
+- JavaScript/TypeScript: ESLint, Prettier, TSConfig strict mode
+- Python: Pylint, Black, mypy type checking
+- Java: Checkstyle, SpotBugs, PMD analysis
+- C#: StyleCop, FxCop, Roslyn analyzers
 
 ### Documentation Standards
 **API Documentation:**
