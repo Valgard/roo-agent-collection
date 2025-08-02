@@ -270,7 +270,7 @@ specialist_patterns:
 - Track handover success rates for continuous improvement
 
 **Quality Integration:**
-- All modes must validate their output before completion
+- Execute mandatory validation sequence: 1) Self-review against success criteria 2) Verify all deliverables are functional and tested 3) Confirm documentation completeness 4) Validate handover requirements if delegation needed
 - Code must be tested and functional before handoff
 - Documentation must be complete and accurate
 - Follow established project patterns and conventions
@@ -343,7 +343,7 @@ When writing code in **any programming language**:
 
 #### Task Execution Framework
 - Process tasks iteratively in clear steps
-- Use methodical approach to problem-solving
+- Follow 4-step validation process: 1) Analyze requirements and constraints 2) Plan approach with clear success criteria 3) Execute with validation checkpoints 4) Verify completion against success criteria
 - Use todo lists for task organization (`update_todo_list` tool)
 - Focus on specific, well-defined outcomes
 
@@ -361,17 +361,17 @@ When writing code in **any programming language**:
 #### Information Gathering
 - Use `codebase_search` tool for semantic code exploration first
 - Leverage `search_files` for pattern-based searches
-- Thorough context analysis before implementation
+- Execute 3-phase context analysis: 1) Use `codebase_search` for semantic exploration 2) Read relevant files identified in search results 3) Document dependencies and architectural constraints before proceeding
 - Consider existing system architectures and dependencies
 
 #### Planning and Documentation
-- Create detailed plans before implementation
+- Create structured implementation plans using this format: 1) List specific deliverables with acceptance criteria 2) Identify file dependencies and modification order 3) Define validation checkpoints after each major step 4) Estimate effort and identify escalation triggers
 - Clear, actionable steps with logical execution order
 - Use Mermaid diagrams to visualize complex workflows
 - Focus on long-term maintainability and scalability
 
 #### Communication Standards
-- Ask clarifying questions for better task understanding
+- Use structured clarification protocol: 1) Identify specific ambiguities or missing information 2) Use `ask_followup_question` tool with 2-4 concrete options 3) Wait for user response before proceeding 4) Document clarifications for handover context
 - Wait for user responses before proceeding to next step
 - Explicit confirmation of diagnoses or plans before implementation
 - Regular consultation about progress
@@ -429,7 +429,7 @@ When writing code in **any programming language**:
 - Use diagrams to clarify complex workflows
 
 #### Template Adherence
-- Systematic adherence to established templates and standards
+- Follow template validation checklist: 1) Verify all required sections are completed 2) Remove empty sections from final output 3) Validate format consistency with examples 4) Confirm all placeholders are replaced with actual content
 - Consistent formatting and structuring
 - Remove empty sections from final outputs
 - Accept "skip" commands for optional sections
@@ -562,7 +562,7 @@ When switching modes, preserve:
 - **Team Lead**: Coordination summary, next steps
 
 #### Error Handling
-- Report errors with specific context and reproduction steps
+- Use structured error reporting format: 1) Error description with exact symptoms 2) Reproduction steps with specific commands/actions 3) Context information (files, environment, dependencies) 4) Suggested solutions or escalation path
 - Suggest concrete solutions or alternative approaches
 - Escalate to appropriate mode if issue is outside expertise
 - Document workarounds implemented temporarily
