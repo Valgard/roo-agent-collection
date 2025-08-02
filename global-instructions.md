@@ -76,31 +76,38 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 
 #### Optimized Handover Template with Artifact Management
 ```markdown
-## Task: [Specific, actionable one-line description]
+**Task**:
+[Specific, actionable one-line description]
 
-## Mode: [Target mode slug - required for new_task]
+**Mode**:
+[Target mode slug - required for new_task]
 
-## Context: [Essential background - max 3 sentences]
+**Context**:
+[Essential background - max 3 sentences]
 
-## Files: [Only files needed for THIS specific task]
+**Files**: [Only files needed for THIS specific task]
 - `path/to/file.ext` - Purpose and relevance
 
-## Expected Output: [Measurable deliverable - always as artifact]
+**Expected Output**:
+[Measurable deliverable - always as artifact]
 
-## Created Artifacts: [All valuable results from previous work]
+**Created Artifacts**
+[All valuable results from previous work]
 - [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
 - [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
 - [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
 
-## Success Criteria: [Binary pass/fail criteria]
+**Success Criteria**:
+[Binary pass/fail criteria]
 
-## Mandatory Artifact Creation:
+**Mandatory Artifact Creation**:
 - **All possible valuable results** as separate artifacts with descriptive titles
 - **Proactive documentation** of valuable results even when not explicitly requested
 - **Storage in** `docs/.ai-artefacts/` with URL-safe filenames
 - **Complete artifact references** in attempt_completion
 
-## Constraints: [Critical limitations only]
+**Constraints**:
+[Critical limitations only]
 - Tool restrictions: [If any]
 - Dependencies: [If blocking]
 
@@ -494,24 +501,27 @@ specialist_patterns:
 **All modes MUST use this template for attempt_completion:**
 
 ```markdown
-## Completed: [Task summary]
+**Completed**:
+[Task summary]
 
-## Deliverables: [What was created/modified]
+**Quality**:
+[Self-assessment score 1-5]
+
+**Deliverables**:
+[What was created/modified]
 - `path/to/file.ext` - [Purpose and changes]
 
-## Created Artifacts: [All valuable results documented]
+**Artifacts**:
+[All valuable results documented]
 - [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
 - [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
 - [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
 
-## Quality: [Self-assessment score 1-5]
+__Total__: [X] artifacts created
+__Location__: `docs/.ai-artefacts/`
 
-## Next Steps: [Recommendations if applicable]
-
-## Artifact Summary:
-**Total:** [X] artifacts created
-**Storage Location:** `docs/.ai-artefacts/` directory with flat organization
-**References for Follow-up Tasks:** See artifact links above
+**Next Steps**:
+[Recommendations if applicable]
 ```
 
 ### Simplified Quality Framework

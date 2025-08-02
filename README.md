@@ -2,6 +2,67 @@
 
 A comprehensive collection of 14 specialized modes for RooCode that form a complete agile software development team. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
 
+## Table of Contents
+
+- [Overview](#overview)
+  - [Team Structure](#team-structure)
+- [Installation](#installation)
+  - [Prerequisites](#prerequisites)
+  - [Step 1: Import Global Instructions](#step-1-import-global-instructions)
+  - [Step 2: Choose Your Installation Method](#step-2-choose-your-installation-method)
+    - [Option A: Quick Setup with All-in-One File (Recommended)](#option-a-quick-setup-with-all-in-one-file-recommended)
+    - [Option B: Individual Mode Files](#option-b-individual-mode-files)
+  - [Step 3: Configuration Precedence](#step-3-configuration-precedence)
+  - [Step 4: Verify Installation](#step-4-verify-installation)
+  - [Installation Comparison](#installation-comparison)
+  - [Troubleshooting](#troubleshooting)
+- [Team Members](#team-members)
+  - [👔 Team Lead](#-team-lead)
+  - [🚀 Full-Stack Developer](#-full-stack-developer)
+  - [🔧 Backend Developer](#-backend-developer)
+  - [🎨 Frontend Developer](#-frontend-developer)
+  - [🏛️ Technical Architect](#️-technical-architect)
+  - [🔄 DevOps Engineer](#-devops-engineer)
+  - [🧪 QA Engineer](#-qa-engineer)
+  - [🔐 Security Engineer](#-security-engineer)
+  - [🎯 UX/UI Designer](#-uxui-designer)
+  - [👁️ Code Reviewer](#️-code-reviewer)
+  - [🔀 Git Specialist](#-git-specialist)
+  - [🐛 Debug Specialist](#-debug-specialist)
+  - [📚 Tech Educator](#-tech-educator)
+  - [📝 Documentation Writer](#-documentation-writer)
+- [Global Instructions](#global-instructions)
+  - [RooCode Mode Configuration Best Practices](#roocode-mode-configuration-best-practices)
+    - [Mode Definition Components](#mode-definition-components)
+    - [Configuration Syntax Examples](#configuration-syntax-examples)
+  - [Task Suitability Check](#task-suitability-check)
+  - [Language Guidelines](#language-guidelines)
+  - [Enhanced Handover System with Integrated Artifact Management](#enhanced-handover-system-with-integrated-artifact-management)
+    - [🏗️ System Architecture](#️-system-architecture)
+    - [📁 Integrated Artifact Management](#-integrated-artifact-management)
+    - [🔄 Handover Patterns](#-handover-patterns)
+    - [📋 Handover Template Structure](#-handover-template-structure)
+    - [🎯 Quality Standards](#-quality-standards)
+    - [🔧 Implementation Requirements](#-implementation-requirements)
+  - [Quality Standards](#quality-standards)
+- [Workflow](#workflow)
+  - [Recommended Entry Point](#recommended-entry-point)
+  - [Example Collaboration Scenarios mit Handover-System](#example-collaboration-scenarios-mit-handover-system)
+- [Best Practices](#best-practices)
+  - [RooCode Mode Optimization Guidelines](#roocode-mode-optimization-guidelines)
+    - [Prompt Engineering Best Practices](#prompt-engineering-best-practices)
+    - [Mode Configuration Optimization](#mode-configuration-optimization)
+  - [Effective Team Usage with Enhanced Handover System](#effective-team-usage-with-enhanced-handover-system)
+  - [Mode Selection Guidelines with Enhanced Handover Patterns](#mode-selection-guidelines-with-enhanced-handover-patterns)
+  - [Collaboration Tips with Advanced Handover Excellence](#collaboration-tips-with-advanced-handover-excellence)
+- [File Structure](#file-structure)
+  - [Integrated Handover System with Artifact Management](#integrated-handover-system-with-artifact-management)
+- [Contributing](#contributing)
+  - [Extending the Team](#extending-the-team)
+  - [Customization Guidelines](#customization-guidelines)
+  - [Mode Development Best Practices](#mode-development-best-practices)
+- [License](#license)
+
 ## Overview
 
 This project provides a complete software development team through specialized RooCode modes, each designed to handle specific aspects of the development lifecycle. The team follows agile methodologies and emphasizes collaboration, quality, and continuous improvement.
@@ -1181,7 +1242,7 @@ To add new modes or modify existing ones:
 
 MIT License
 
-Copyright (c) 2024 RooCode Agile Software Development Team
+Copyright (c) 2025 Valgard Trontheim
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
