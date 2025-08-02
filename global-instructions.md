@@ -453,10 +453,50 @@ When writing code in **any programming language**:
 - **Custom Instructions**: Directory-based (.roo/rules-{mode-slug}/) → File-based (.roorules-{mode-slug}) → Global rules
 
 #### MCP Server Integration
-- Leverage MCP servers for enhanced capabilities
-- Follow MCP-specific protocols for tool usage
-- Handle MCP server unavailability gracefully
-- Document MCP dependencies in task requirements
+
+##### Core Protocol Requirements
+- **JSON-RPC 2.0 Compliance**: All MCP communications must follow JSON-RPC 2.0 standard
+- **Transport Selection**: Choose appropriate transport (STDIO for local, Streamable HTTP for remote, SSE for legacy)
+- **Configuration Hierarchy**: Project-level (`.roo/mcp.json`) > Global > Default
+
+##### Error Handling Strategy
+- **Graceful Degradation**: Continue task execution when MCP servers are unavailable
+- **Retry Logic**: Implement exponential backoff for temporary failures
+- **Fallback Behavior**: Use cached results or alternative approaches when servers fail
+- **Circuit Breaker**: Disable failing servers temporarily to prevent cascade failures
+
+##### Configuration Best Practices
+```json
+{
+  "mcpServers": {
+    "server-name": {
+      "command": "node",
+      "args": ["./server.js"],
+      "timeout": 60,
+      "retryAttempts": 3,
+      "alwaysAllow": ["trusted-tool"],
+      "disabled": false
+    }
+  }
+}
+```
+
+##### Integration Guidelines
+- **Argument Validation**: Validate all tool arguments before sending to MCP servers
+- **Security**: Use environment variables for sensitive configuration (API keys, tokens)
+- **Performance**: Configure appropriate timeouts (1-3600 seconds) based on tool complexity
+- **Monitoring**: Log MCP operations for debugging and performance analysis
+
+##### Mode-Specific Usage
+- **Code Mode**: Prefer formatting, linting, and analysis tools
+- **Debug Mode**: Use diagnostic and profiling tools with extended timeouts
+- **Architect Mode**: Leverage analysis tools with caching enabled
+
+##### Task Handover Context
+When switching modes, preserve:
+- Active MCP server connections and their status
+- Recent tool usage history and any error states
+- Server-specific permissions and configuration overrides
 
 ### COMMIT MESSAGE STANDARDS ###
 
