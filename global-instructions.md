@@ -18,7 +18,7 @@ Before starting any task, execute this 3-step validation:
 ### Language Guidelines
 - **User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and <thinking> tags
 - **Technical Content**: English for code, comments, documentation, variable/function names, configuration files, commit messages, API documentation, database schemas, error messages, test descriptions
-- **Templates**: Handover and result templates are defined in English but must be translated to the target language when used
+- **Templates**: Handover and result templates are defined in English but must be translated to the User Communication language when used
 
 ### Mode Responsibility Boundaries
 - Each mode focuses exclusively on its area of expertise
@@ -47,7 +47,7 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
    - Handover quality validation
 
 ### Handover Template
-*Note: This template is defined in English but must be translated to the target language when used.*
+*Note: This template is defined in English but must be translated to the User Communication language when used.*
 
 ```markdown
 # Task
@@ -76,7 +76,7 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
 
 ### Result Template
 **All modes MUST use this template for attempt_completion:**
-*Note: This template is defined in English but must be translated to the target language when used.*
+*Note: This template is defined in English but must be translated to the User Communication language when used.*
 
 ```markdown
 # Task Result
