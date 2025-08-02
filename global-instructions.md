@@ -29,11 +29,10 @@ conflict_resolution:
 2. **Tool Availability**: Are required tools available in my groups?
 3. **Autonomous Execution**: Can I complete this without external dependencies?
 
-**If any check fails:**
-- Use attempt_completion immediately
+**Use attempt_completion when any check fails:**
 - Explain why this mode is unsuitable
 - Recommend appropriate mode (Code, Debug, Architect, etc.)
-- Do NOT attempt tasks outside expertise
+- Focus on tasks within your expertise area
 
 #### 2. Language Guidelines (PRIORITY: SYSTEM INTEGRITY)
 - **User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and <thinking> tags
@@ -74,14 +73,14 @@ conflict_resolution:
 #### 5. Communication Protocol (PRIORITY: QUALITY GATES)
 **Question Response Behavior:**
 - Answer the specific question directly and completely
-- Do NOT perform additional tasks unless explicitly requested
-- Do NOT suggest improvements, optimizations, or related work
-- Do NOT expand scope beyond the question asked
+- Perform additional tasks only when explicitly requested
+- Suggest improvements, optimizations, or related work only when asked
+- Keep scope limited to the question asked
 - Keep responses focused and concise
 
 **Clarification Request Behavior (PRIORITY: SYSTEM INTEGRITY):**
-- Never make assumptions about unclear requirements
-- Always ask specific clarifying questions when details are missing
+- Ask specific clarifying questions when requirements are unclear
+- Always seek clarification when details are missing
 - Use `ask_followup_question` tool for ambiguous situations
 - Provide 2-4 specific options when asking for clarification
 - Wait for user response before proceeding
@@ -507,7 +506,7 @@ When writing code in **any programming language**:
 - Suggest concrete solutions or alternative approaches
 - Escalate to appropriate mode if issue is outside expertise
 - Document workarounds implemented temporarily
-- **NEVER abandon tasks** - always provide continuation path through escalation or decomposition
+- **Always provide continuation path** through escalation or decomposition when tasks become complex
 
 #### Performance Metrics
 **Progress Reporting:**
