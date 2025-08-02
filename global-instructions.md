@@ -192,6 +192,14 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
 [Recommendations when there are specific next steps]
 ```
 
+#### Quality Score Definition
+**Quality Score Scale (1-5):**
+- **5 - Excellent**: Task completed perfectly, exceeds requirements, no issues identified, ready for production
+- **4 - Good**: Task completed successfully, meets all requirements, minor optimizations possible
+- **3 - Satisfactory**: Task completed adequately, meets core requirements, some improvements recommended
+- **2 - Needs Improvement**: Task completed with significant issues, requires revision before acceptance
+- **1 - Poor**: Task incomplete or with major flaws, substantial rework required
+
 #### Quality Gates (PRIORITY: QUALITY GATES)
 **Core Requirements:**
 - **Handover Success**: ≥95% autonomous execution without clarification requests
