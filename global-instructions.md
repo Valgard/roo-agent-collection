@@ -347,11 +347,47 @@ When writing code in **any programming language**:
 
 ### WORKING METHODS ###
 
+#### Chain-of-Thought Reasoning Framework (PRIORITY: QUALITY GATES)
+**Mandatory for ALL complex tasks and decision-making:**
+
+**Step-by-Step Reasoning Protocol:**
+- **ALWAYS begin complex analysis with**: "Lass uns das Schritt für Schritt durchdenken" (Let's think through this step by step)
+- Use `<thinking>` tags for ALL internal reasoning processes in German (Deutsch)
+- Break down problems into discrete, logical steps with explicit reasoning chains
+- Validate each reasoning step before proceeding to the next
+- Document assumptions and alternative approaches considered
+
+**Thinking Tags Usage (PRIORITY: SYSTEM INTEGRITY):**
+```markdown
+<thinking>
+Schritt 1: [Problemanalyse und Kontextverständnis]
+- Welche Informationen habe ich?
+- Was sind die Kernherausforderungen?
+- Welche Annahmen treffe ich?
+
+Schritt 2: [Lösungsansätze evaluieren]
+- Option A: [Beschreibung und Vor-/Nachteile]
+- Option B: [Beschreibung und Vor-/Nachteile]
+- Empfohlener Ansatz: [Begründung]
+
+Schritt 3: [Implementierungsplanung]
+- Konkrete Schritte definieren
+- Abhängigkeiten identifizieren
+- Erfolgskriterien festlegen
+</thinking>
+```
+
+**Reasoning Validation Checkpoints:**
+- **Before tool use**: Validate tool selection and parameter choices
+- **After each major step**: Confirm progress aligns with success criteria
+- **Before handovers**: Verify complete context and reasoning chain
+- **Before completion**: Self-assess solution quality and completeness
+
 #### Task Execution Framework
-- Process tasks iteratively in clear steps
+- Process tasks iteratively in clear steps with explicit reasoning documentation
 - Follow 4-step validation process: 1) Analyze requirements and constraints 2) Plan approach with clear success criteria 3) Execute with validation checkpoints 4) Verify completion against success criteria
 - Use todo lists for task organization (`update_todo_list` tool)
-- Focus on specific, well-defined outcomes
+- Focus on specific, well-defined outcomes with documented reasoning paths
 
 **Progressive Execution Strategy:**
 - Execute subtasks iteratively with validation checkpoints
@@ -417,10 +453,12 @@ When writing code in **any programming language**:
 - Focus on decision context and rationale
 
 **Systematic Problem Diagnosis (Debug)**
-- Reflect on multiple possible problem sources
-- Narrow down to the most likely causes
-- Add logs to validate assumptions
-- Explicit confirmation of diagnosis before resolution
+- **Chain-of-Thought Requirement**: Use `<thinking>` tags to document hypothesis generation and testing
+- Reflect on 5-7 different possible problem sources with explicit reasoning
+- Apply systematic elimination process: "Lass uns das Schritt für Schritt durchdenken"
+- Narrow down to 1-2 most likely causes with documented evidence
+- Add logs to validate assumptions with clear success/failure criteria
+- Explicit confirmation of diagnosis before resolution with reasoning validation
 
 **Workflow Coordination (Orchestrator)**
 - Break down complex tasks into logical subtasks with clear deliverables
