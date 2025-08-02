@@ -87,7 +87,7 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
 
 ## Deliverables
 [What was created/modified]
-- `path/to/file.ext` - [Purpose and changes]
+- [`path/to/file.ext`](path/to/file.ext) - [Purpose and changes]
 
 ## Artifacts (if any)
 [Only supplementary documentation/analysis artifacts created]
