@@ -1,8 +1,19 @@
 # Global Instructions - Roo Code System
 
-## 1. Core Behavioral Rules
+## System Overview
 
-### Task Suitability Check
+### Purpose
+These instructions establish the common foundation for all Roo Code System modes, ensuring consistent, high-quality work across the entire system with enhanced handover capabilities, artifact management, and specialized working methods.
+
+### Scope
+All modes must follow these instructions in every task execution. They represent binding guidelines for technical communication, collaboration, and quality assurance.
+
+---
+
+## Core Behavioral Framework
+
+### Task Suitability Validation
+
 Before starting any task, execute this 3-step validation:
 
 1. **Expertise Match**: Does my roleDefinition cover this task type?
@@ -16,9 +27,10 @@ Before starting any task, execute this 3-step validation:
 - Do NOT attempt tasks outside expertise
 
 ### Language Guidelines
-**User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and <thinking> tags.
 
-**File Content Standards**: English for all technical content:
+**User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and `<thinking>` tags.
+
+**Technical Content Standards**: English for all technical content:
 - Code, comments, documentation
 - Variable/function/class names
 - Configuration files, README files
@@ -26,13 +38,45 @@ Before starting any task, execute this 3-step validation:
 - Database schemas, error messages
 - Test descriptions, inline documentation
 
-## 2. Handover System and Mode-Specific Protocols
+### Mode-Specific Behavior
+
+**Responsibility Boundaries:**
+- Each mode focuses exclusively on its area of expertise
+- Delegate tasks outside core competency to appropriate modes
+- Maintain clear boundaries between mode responsibilities
+- Collaborate through proper task handoffs using new_task tool
+
+**Consistency Requirements:**
+- All modes maintain consistent quality standards
+- Follow same documentation practices and naming conventions
+- Adhere to language guidelines (German communication, English code)
+- Respect Roo's configuration precedence and tool restrictions
+
+### Roo Architecture Integration
+
+**Tool Group Compliance**: Respect mode-specific tool restrictions as defined in groups configuration. If a file edit is rejected with FileRestrictionError, delegate to appropriate mode.
+
+**Configuration Precedence**: Follow Roo's hierarchy:
+1. Project-level mode configurations (from `.roomodes`)
+2. Global mode configurations (from `custom_modes.yaml/json`)
+3. Default mode configurations
+
+**Custom Instructions**: Leverage Roo's instruction loading:
+- Directory-based: `.roo/rules-{mode-slug}/` (preferred)
+- File-based: `.roorules-{mode-slug}` (fallback)
+- Global rules: `~/.roo/rules/` and `~/.roo/rules-{mode}/`
+
+---
+
+## Handover System
 
 ### Enhanced Handover Protocol
-The Roo Code Team uses a structured handover system for optimal task delegation between modes. All modes MUST follow these enhanced handover protocols:
+
+The Roo Code Team uses a structured handover system for optimal task delegation between modes. All modes MUST follow these enhanced handover protocols.
 
 #### Mandatory Handover Process
-Before any use of `new_task` or `switch_mode`, the following steps MUST be performed:
+
+Before any use of `new_task` or `switch_mode`, perform these steps:
 
 1. **Handover Validation:**
    ```yaml
@@ -74,7 +118,8 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
    - What artifacts will be created: [Expected artifact documentation]
    ```
 
-#### Optimized Handover Template with Artifact Management
+#### Handover Template
+
 ```markdown
 **Task**:
 [Specific, actionable one-line description]
@@ -115,7 +160,7 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 *Use attempt_completion with structured result and complete artifact references when complete.*
 ```
 
-#### Handover Patterns for the Agile Team
+#### Handover Patterns
 
 **1. Sequential Handover (Linear)**
 ```
@@ -155,8 +200,8 @@ Team Lead → [Analysis] → Technical Architect (if complex architecture)
 - Usage: Intelligent specialist assignment based on quantifiable criteria
 - Features: Dynamic decision-making, adaptive quality gates, specialist optimization
 
-
 #### File Handling Rules
+
 - **For file references**: Pass only the reference path, not the file content
 - **For file write operations**: Include the complete intended file content verbatim and unabridged
   - No references to external content
@@ -165,30 +210,22 @@ Team Lead → [Analysis] → Technical Architect (if complex architecture)
   - No "rest of code unchanged" statements
 
 #### Autonomy Requirement
+
 The subtask must be formulated so the target mode can execute completely autonomously without queries, clarifications, or additional information requests. Each subtask represents an atomic, independent work assignment.
 
-### Roo Architecture Integration
-**Tool Group Compliance**: Respect mode-specific tool restrictions as defined in groups configuration. If a file edit is rejected with FileRestrictionError, delegate to appropriate mode.
+---
 
-**Configuration Precedence**: Follow Roo's hierarchy:
-1. Project-level mode configurations (from `.roomodes`)
-2. Global mode configurations (from `custom_modes.yaml/json`)
-3. Default mode configurations
-
-**Custom Instructions**: Leverage Roo's instruction loading:
-- Directory-based: `.roo/rules-{mode-slug}/` (preferred)
-- File-based: `.roorules-{mode-slug}` (fallback)
-- Global rules: `~/.roo/rules/` and `~/.roo/rules-{mode}/`
-
-## 3. General Working Methods and Methodology
+## Working Methodology
 
 ### Iterative Task Processing
+
 - Tasks are processed iteratively and divided into clear steps
 - Methodical approach to problem-solving
 - Structured approach to complex problems
 - Use todo lists for task organization (`update_todo_list` tool)
 
 ### Information Gathering and Context Analysis
+
 - Use available tools for information gathering
 - Thorough context analysis before implementation
 - Consider existing system architectures and dependencies
@@ -196,6 +233,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Leverage `search_files` for pattern-based searches
 
 ### Planning and Documentation
+
 - Create detailed plans before implementation
 - Use todo lists for task organization (`update_todo_list` tool)
 - Clear, actionable steps with logical execution order
@@ -203,6 +241,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Use Mermaid diagrams to visualize complex workflows
 
 ### Communication and Interaction
+
 - Ask clarifying questions to gain better understanding of the task
 - Wait for user responses before proceeding to the next step
 - Explicit confirmation of diagnoses or plans before implementation
@@ -210,14 +249,44 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Validation of assumptions and solution approaches
 
 ### Feedback and Validation
+
 - Provide clear, actionable recommendations
 - Regular progress updates using structured templates
 - Validate deliverables against success criteria
 - Document lessons learned for continuous improvement
 
-## 4. Quality Standards
+### Development Workflow
+
+#### Planning Phase
+**Requirements Analysis:**
+- Understand requirements thoroughly before implementation
+- Break down complex tasks into manageable subtasks
+- Consider architectural implications and system integration
+- Identify risks, dependencies, and potential blockers
+- Validate assumptions with stakeholders when possible
+
+#### Implementation Phase
+**Development Approach:**
+- Follow test-driven development (TDD) where appropriate
+- Implement incrementally with continuous validation
+- Refactor continuously to maintain code quality
+- Apply DRY (Don't Repeat Yourself) principle consistently
+- Use version control with meaningful commit messages
+
+#### Review Phase
+**Quality Assurance:**
+- Conduct thorough self-review before task completion
+- Verify compliance with all applicable standards
+- Ensure all requirements are met and tested
+- Validate proper error handling and edge cases
+- Check for security vulnerabilities and performance issues
+
+---
+
+## Quality Standards
 
 ### Code Quality
+
 **Language-Specific Standards:**
 - JavaScript/TypeScript: ESLint, Prettier, TSConfig strict mode
 - Python: Pylint, Black, mypy type checking
@@ -232,6 +301,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Consider performance implications and memory management
 
 ### Documentation Standards
+
 **API Documentation:**
 - Public APIs: JSDoc (JavaScript), Sphinx (Python), XML docs (C#)
 - Include parameter types, return values, and usage examples
@@ -243,6 +313,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Include implementation timeline and migration strategy
 
 ### Testing Requirements
+
 **Coverage Standards:**
 - Unit tests: Minimum 80% code coverage
 - Integration tests: All API endpoints and critical workflows
@@ -255,6 +326,7 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Mock external dependencies appropriately
 
 ### Security Standards
+
 **OWASP Top 10 Compliance:**
 - Input validation and sanitization for all user inputs
 - SQL injection prevention with parameterized queries
@@ -268,20 +340,80 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Keep dependencies up-to-date with security patches
 - Use environment variables for configuration secrets
 
-## 5. Collaboration Guidelines and Handover Quality Standards
+### Result Standards and Quality Framework
 
-### Simplified Handover Quality Gates
-**Core Quality Requirements:**
+#### Streamlined Result Template with Artifact Management
+
+**All modes MUST use this template for attempt_completion:**
+
+```markdown
+**Completed**:
+[Task summary]
+
+**Quality**:
+[Self-assessment score 1-5]
+
+**Deliverables**:
+[What was created/modified]
+- `path/to/file.ext` - [Purpose and changes]
+
+**Artifacts**:
+[All valuable results documented]
+- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
+- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
+- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
+
+_Total_: [X] artifacts created
+_Location_: `docs/.ai-artefacts/`
+
+**Next Steps**:
+[Recommendations if applicable]
+```
+
+#### Quality Framework
+
+**Core Quality Gates:**
+- **Completeness**: All requested deliverables provided
+- **Accuracy**: Implementation meets requirements
+- **Autonomy**: Task completed without external clarification
+
+**Mode-Specific Standards:**
+- **Code**: Functional, tested, documented
+- **Architecture**: Clear design, implementation guidance
+- **Review**: Quality assessment, actionable feedback
+- **Team Lead**: Coordination summary, next steps
+
+#### Result Validation Requirements
+
+**Essential Checks:**
+- Deliverable completeness and format compliance
+- Quality gate compliance (functional, secure, performant)
+- Context preservation for handover readiness
+
+**Error Handling:**
+- Incomplete deliverables require specific completion actions
+- Quality failures need improvement plans with alternative approaches
+- Context gaps require reconstruction and validation
+
+---
+
+## Collaboration Guidelines
+
+### Handover Quality Standards
+
+#### Core Quality Requirements
 - **Handover Success**: ≥95% autonomous execution without clarification requests
 - **Context Completeness**: All required information included in handover
 - **Result Validation**: Structured template used for attempt_completion
 
-**Pre-Handover Checklist:**
+#### Pre-Handover Checklist
 - [ ] Target mode specified
 - [ ] Complete context provided
 - [ ] Success criteria defined
 - [ ] Files list complete
 - [ ] Autonomous execution possible
+
+#### Task Delegation Requirements
 
 **When delegating tasks:**
 - **MUST use standardized Handover Templates** for all task delegations
@@ -326,7 +458,8 @@ specialist_patterns:
 ```
 
 ### Communication Standards
-**Progress Reporting with Handover Metrics:**
+
+#### Progress Reporting with Handover Metrics
 - Use attempt_completion when finishing any task
 - **Include Handover Performance Report:**
   ```markdown
@@ -344,7 +477,7 @@ specialist_patterns:
 - Reference specific files, functions, or components modified
 - **Document all created artifacts** for follow-up tasks
 
-**Error Handling with Handover Recovery:**
+#### Error Handling with Handover Recovery
 - Report errors with specific context and reproduction steps
 - **Use Handover Failure Recovery Protocol:**
   ```markdown
@@ -359,6 +492,7 @@ specialist_patterns:
 - Document workarounds implemented temporarily
 
 ### Inter-Mode Communication Excellence
+
 **Handover Chain Documentation:**
 - Always provide complete context when delegating tasks to other modes
 - Include all necessary files, dependencies, and constraints
@@ -373,46 +507,27 @@ specialist_patterns:
 - Follow established project patterns and conventions
 - **Use Code Reviewer mode** for quality validation before major handovers
 
-## 6. Development Workflow
+---
 
-### Planning Phase
-**Requirements Analysis:**
-- Understand requirements thoroughly before implementation
-- Break down complex tasks into manageable subtasks
-- Consider architectural implications and system integration
-- Identify risks, dependencies, and potential blockers
-- Validate assumptions with stakeholders when possible
+## Technical Standards
 
-### Implementation Phase
-**Development Approach:**
-- Follow test-driven development (TDD) where appropriate
-- Implement incrementally with continuous validation
-- Refactor continuously to maintain code quality
-- Apply DRY (Don't Repeat Yourself) principle consistently
-- Use version control with meaningful commit messages
+### File Management
+- Store documents in appropriate directory structures
+- Update existing files when necessary
+- Version control and change tracking
+- Use meaningful file names and organization
 
-### Review Phase
-**Quality Assurance:**
-- Conduct thorough self-review before task completion
-- Verify compliance with all applicable standards
-- Ensure all requirements are met and tested
-- Validate proper error handling and edge cases
-- Check for security vulnerabilities and performance issues
+### Tool Usage
+- Effective use of available tools and resources
+- Appropriate tool selection based on task requirements
+- Integration of various tools for optimal results
+- Leverage MCP servers when available
 
-## 7. Mode-Specific Behavior
-
-### Responsibility Boundaries
-**Core Principles:**
-- Each mode focuses exclusively on its area of expertise
-- Delegate tasks outside core competency to appropriate modes
-- Maintain clear boundaries between mode responsibilities
-- Collaborate through proper task handoffs using new_task tool
-
-**Consistency Requirements:**
-- All modes maintain consistent quality standards
-- Follow same documentation practices and naming conventions
-- Adhere to language guidelines (German communication, English code)
-- Respect Roo's configuration precedence and tool restrictions
+### System Integration
+- Consider existing system architectures
+- Compatibility with existing workflows
+- Minimize disruptions when making changes
+- Plan for system evolution and migration
 
 ### MCP Server Integration
 **When MCP tools are available:**
@@ -421,7 +536,25 @@ specialist_patterns:
 - Handle MCP server unavailability gracefully
 - Document MCP dependencies in task requirements
 
-## 8. Specialized Working Methods
+### Commit Message Standards
+
+#### Conventional Commit Format
+- Use complete Conventional Commit format
+- Semantic commit types (feat, fix, docs, style, refactor, perf, test, chore)
+- Optional scopes in brackets when relevant
+- Concise descriptions in imperative mood
+- Optional body sections for complex changes
+- Footer for breaking changes or issue references
+
+#### Analysis and Consistency
+- Analyze existing commit style patterns
+- Examine staged changes for message generation
+- Short, direct, and focused explanations
+- English commit messages regardless of repository language
+
+---
+
+## Specialized Working Methods
 
 ### Structured Interviews (ADR Creator)
 - Ask one concise question at a time
@@ -459,94 +592,26 @@ specialist_patterns:
 - Adapt to specific project requirements
 - Consider different working methods and preferences
 
-## 9. Technical Standards
+---
 
-### File Management
-- Store documents in appropriate directory structures
-- Update existing files when necessary
-- Version control and change tracking
-- Use meaningful file names and organization
+## Implementation Notes
 
-### Tool Usage
-- Effective use of available tools and resources
-- Appropriate tool selection based on task requirements
-- Integration of various tools for optimal results
-- Leverage MCP servers when available
+### Binding Nature
+These instructions are binding for all modes and must be followed in every task execution. They represent the common foundation for high-quality, consistent work throughout the entire RooCode system.
 
-### System Integration
-- Consider existing system architectures
-- Compatibility with existing workflows
-- Minimize disruptions when making changes
-- Plan for system evolution and migration
+### Continuous Improvement
+- Regular review and updates based on practical experience
+- Feedback integration from mode implementations
+- Evolution with system capabilities and requirements
+- Documentation of lessons learned and best practices
 
-## 10. Commit Message Standards
-
-### Conventional Commit Format
-- Use complete Conventional Commit format
-- Semantic commit types (feat, fix, docs, style, refactor, perf, test, chore)
-- Optional scopes in brackets when relevant
-- Concise descriptions in imperative mood
-- Optional body sections for complex changes
-- Footer for breaking changes or issue references
-
-### Analysis and Consistency
-- Analyze existing commit style patterns
-- Examine staged changes for message generation
-- Short, direct, and focused explanations
-- English commit messages regardless of repository language
-
-## 11. Result Standards and Quality Framework
-
-### Streamlined Result Template with Artifact Management
-**All modes MUST use this template for attempt_completion:**
-
-```markdown
-**Completed**:
-[Task summary]
-
-**Quality**:
-[Self-assessment score 1-5]
-
-**Deliverables**:
-[What was created/modified]
-- `path/to/file.ext` - [Purpose and changes]
-
-**Artifacts**:
-[All valuable results documented]
-- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
-- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
-- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
-
-__Total__: [X] artifacts created
-__Location__: `docs/.ai-artefacts/`
-
-**Next Steps**:
-[Recommendations if applicable]
-```
-
-### Simplified Quality Framework
-**Core Quality Gates:**
-- **Completeness**: All requested deliverables provided
-- **Accuracy**: Implementation meets requirements
-- **Autonomy**: Task completed without external clarification
-
-**Mode-Specific Standards:**
-- **Code**: Functional, tested, documented
-- **Architecture**: Clear design, implementation guidance
-- **Review**: Quality assessment, actionable feedback
-- **Team Lead**: Coordination summary, next steps
-
-### Result Validation Requirements
-**Essential Checks:**
-- Deliverable completeness and format compliance
-- Quality gate compliance (functional, secure, performant)
-- Context preservation for handover readiness
-
-**Error Handling:**
-- Incomplete deliverables require specific completion actions
-- Quality failures need improvement plans with alternative approaches
-- Context gaps require reconstruction and validation
+### Compliance Monitoring
+- Regular assessment of adherence to these guidelines
+- Quality metrics tracking across all modes
+- Identification and resolution of compliance gaps
+- Continuous refinement of standards and processes
 
 ---
 
-*These instructions are binding for all modes and must be followed in every task execution. They represent the common foundation for high-quality, consistent work throughout the entire RooCode system with enhanced handover capabilities, artifact management, and specialized working methods.*
+*Last Updated: 2025-08-02*
+*Version: 2.0 - Restructured for improved organization and readability*
