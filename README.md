@@ -27,19 +27,40 @@ This project provides a complete software development team through specialized R
 
 ## Installation
 
+### Prerequisites
+- RooCode v3.18+ (required for YAML configuration support and enhanced mode features)
+- Access to RooCode modes configuration (UI or file-based)
+
 ### Step 1: Import Global Instructions
 1. Copy the content from [`global-instructions.md`](global-instructions.md)
 2. Add it to your RooCode global instructions
 3. This ensures consistent behavior across all team modes
 
-### Step 2: Import Team Modes
-RooCode v3.18+ supports both YAML (recommended) and JSON formats. **YAML is the default format** for better readability, comment support, and easier multi-line string management.
+### Step 2: Choose Your Installation Method
 
-**Import Methods:**
-1. **UI Import**: Navigate to your RooCode modes settings and import each YAML file
-2. **File-based Configuration**: Copy files to your configuration directory
+RooCode v3.18+ offers flexible installation options. Choose the method that best fits your workflow:
 
-**YAML Files to Import from `` directory:**
+#### Option A: Quick Setup with All-in-One File (Recommended)
+**Perfect for:** New users, quick setup, single configuration file management
+
+1. **Download the consolidated configuration:**
+   - Use [`custom_modes.yaml`](custom_modes.yaml) - contains all 14 modes in one file
+   - This file includes all team modes with optimized configurations
+
+2. **Install via RooCode:**
+   - **UI Method**: Import `custom_modes.yaml` through RooCode's modes settings
+   - **File Method**: Copy to your RooCode configuration directory as `custom_modes.yaml`
+
+3. **Benefits:**
+   - ✅ Single file to manage
+   - ✅ All 14 modes included
+   - ✅ Consistent configuration
+   - ✅ Easy updates and version control
+
+#### Option B: Individual Mode Files
+**Perfect for:** Advanced users, selective mode installation, granular control
+
+1. **Import individual YAML files from the directory:**
    - [`roo-team-lead-export.yaml`](roo-team-lead-export.yaml)
    - [`roo-fullstack-developer-export.yaml`](roo-fullstack-developer-export.yaml)
    - [`roo-backend-developer-export.yaml`](roo-backend-developer-export.yaml)
@@ -55,105 +76,194 @@ RooCode v3.18+ supports both YAML (recommended) and JSON formats. **YAML is the 
    - [`roo-tech-educator-export.yaml`](roo-tech-educator-export.yaml)
    - [`roo-documentation-writer-export.yaml`](roo-documentation-writer-export.yaml)
 
+2. **Import Methods:**
+   - **UI Import**: Navigate to RooCode modes settings and import each YAML file individually
+   - **File-based Configuration**: Copy selected files to your configuration directory
+
+3. **Benefits:**
+   - ✅ Install only needed modes
+   - ✅ Granular control over configurations
+   - ✅ Easy to customize individual modes
+
 ### Step 3: Configuration Precedence
-RooCode follows a specific configuration precedence order:
+RooCode v3.18+ follows this configuration hierarchy:
 1. **Project-level** configurations (`.roomodes` file - YAML or JSON)
 2. **Global** configurations (`custom_modes.yaml`, then `custom_modes.json`)
 3. **Default** mode configurations
 
-This allows you to customize modes globally and override them per project as needed.
+This allows you to:
+- Set global defaults with `custom_modes.yaml`
+- Override per project with `.roomodes`
+- Maintain consistent team standards
 
 ### Step 4: Verify Installation
-Ensure all modes are available in your RooCode interface and that the Team Lead mode is set as your primary entry point for new projects.
+1. **Check Mode Availability**: Ensure all modes appear in your RooCode interface
+2. **Test Team Lead Mode**: Verify Team Lead mode is available as your primary entry point
+3. **Validate Configuration**: Confirm modes load with correct permissions and tool groups
+
+### Installation Comparison
+
+| Feature | All-in-One (`custom_modes.yaml`) | Individual Files |
+|---------|-----------------------------------|------------------|
+| **Setup Time** | ⚡ Fast (1 file) | 🔄 Moderate (14 files) |
+| **Maintenance** | ✅ Simple updates | 🔧 Manual file management |
+| **Customization** | 🎯 Global changes | 🔧 Per-mode control |
+| **Version Control** | ✅ Single file tracking | 📁 Multiple file tracking |
+| **Selective Installation** | ❌ All modes included | ✅ Choose specific modes |
+| **Best For** | New users, teams | Advanced users, custom setups |
+
+### Troubleshooting
+
+**Common Issues:**
+- **Modes not appearing**: Ensure RooCode v3.18+ is installed
+- **Configuration conflicts**: Check file precedence order
+- **Permission errors**: Verify YAML syntax and tool group configurations
+
+**Getting Help:**
+- Check RooCode documentation for v3.18+ features
+- Validate YAML syntax if using custom configurations
+- Ensure global instructions are properly imported
 
 ## Team Members
 
 ### 👔 Team Lead
-**Role Definition:** Pure strategic coordinator who systematically approaches complex requests by understanding scope and dependencies, then breaking down work into clear, autonomous subtasks for specialists, maintaining project coherence without direct technical involvement.
+**Role Definition:** Strategic project orchestrator who systematically approaches complex projects by understanding scope and dependencies first, then breaking down work into clear, autonomous subtasks for specialists, always maintaining project coherence through structured delegation and progress coordination.
 
 **Core Expertise:**
-- **Pure Coordination:** Project planning, task breakdown, specialist delegation
-- **Strategic Planning:** Requirements analysis, milestone tracking, progress coordination
-- **Team Orchestration:** Multi-specialist coordination, dependency management
-- **Communication:** Requirement clarification, progress reporting, stakeholder alignment
+- **Project Analysis:** Complex requirement breakdown, scope understanding, dependency identification
+- **Strategic Delegation:** Task assignment to appropriate specialists using structured handover templates
+- **Progress Coordination:** Multi-specialist workflow management, milestone tracking, quality gates
+- **Communication:** Stakeholder alignment, requirement clarification, progress reporting
 
 **Primary Responsibilities:**
-- Project planning using [`update_todo_list`](relative/file/path.ext:line) to break down complex requests
-- Strategic delegation using [`new_task`](relative/file/path.ext:line) to assign tasks to appropriate specialists
-- Progress coordination and tracking across team members
+- Project planning using [`update_todo_list`](relative/file/path.ext:line) to break down complex requests into manageable tasks
+- Strategic delegation using [`new_task`](relative/file/path.ext:line) with standardized handover templates
+- Progress coordination and tracking across multiple specialists and work streams
 - Communication and requirement clarification using [`ask_followup_question`](relative/file/path.ext:line)
 
 **When to Use:**
-- Pure project coordination and task breakdown is needed
-- Delegation to multiple specialists is required
-- Project planning and milestone tracking
+- Starting new projects requiring coordination of multiple specialists
+- Breaking down complex requirements into manageable, delegatable tasks
+- Managing project scope, timeline estimation, and resource allocation
+- Coordinating between different roles and ensuring smooth collaboration
+- Project status tracking and progress reporting across team members
+- Making strategic decisions about technology stack and project approach
 
 **NOT suitable for:**
 - Any direct technical analysis, file reading, or implementation
 - Code review, debugging, or technical decision-making
-- Any task that requires examining files or code directly
+- Any task requiring examining files or code directly
+
+**Decision Matrix:**
+- Task Complexity: Simple implementation = Individual contributor, Multi-component coordination = Team Lead + Technical Architect
+- Integration Needs: Single component = Individual contributor, > 2 components = Team Lead
+- Risk Level: Low-Medium = Team Lead, High-Critical = Team Lead + Security Engineer
+- Coordination Scope: Single domain = Individual contributor, Multi-domain = Team Lead
+- Technical Scope: Single technology = Individual contributor, Multi-technology = Team Lead + Technical Architect
+- Delegation Requirements: No delegation = Individual contributor, Multi-specialist = Team Lead
 
 **Tool Groups & Rationale:**
-- **Read:** Limited project visibility for coordination planning and context understanding
+- **Read:** Project visibility for coordination planning and context understanding
+- **Browser:** Research access, documentation platforms, project management tools
 - **MCP:** External coordination tools, communication platforms, and project management integrations
-- **Ask Follow-up:** Essential for requirement clarification and stakeholder communication
 - **NO Edit permissions:** Maintains pure coordination role by delegating all technical work to specialists
 
-**Coordination Pattern:** Plan → Delegate → Track → Integrate (never performs technical work directly)
+**Coordination Pattern:** Analyze → Delegate → Track → Integrate (never performs technical work directly)
 
 ### 🚀 Full-Stack Developer
-**Role Definition:** Versatile web development specialist with comprehensive expertise across the entire technology stack, capable of building complete applications from conception to deployment.
+**Role Definition:** Rapid prototyping specialist who seamlessly bridges frontend and backend concerns, systematically building MVPs by balancing technical depth with delivery speed across the entire stack.
 
 **Core Expertise:**
-- **Full-Stack Architecture:** End-to-end application design, technology stack integration, system scalability
-- **Frontend Technologies:** React, Vue, Angular, TypeScript, modern CSS frameworks, responsive design
-- **Backend Technologies:** Node.js, Python, Java, database design, API development, microservices
-- **DevOps Integration:** CI/CD pipelines, containerization, cloud deployment, monitoring
-- **Rapid Development:** MVP creation, prototyping, agile development methodologies
+- **MVP Development:** Rapid prototyping, iterative development, end-to-end application delivery
+- **Frontend Technologies:** React, Vue, Angular with TypeScript, responsive design, modern CSS frameworks
+- **Backend Technologies:** Node.js, Python, Java with RESTful APIs, database integration, authentication
+- **Technology Integration:** Seamless frontend-backend communication, API design, data flow optimization
+- **Deployment:** Basic CI/CD, containerization, cloud deployment strategies
 
 **Primary Responsibilities:**
-- Complete web application development with architectural consistency
-- Frontend and backend integration with optimal performance patterns
-- Rapid prototyping and MVP development following best practices
-- Technology stack evaluation and implementation recommendations
-- Cross-functional collaboration with specialists for complex features
+- Complete web application development from planning to deployment
+- MVP and prototype creation with rapid development cycles
+- Frontend and backend integration with seamless data flow
+- Technology stack selection for small to medium-scale applications
+- End-to-end ownership of application development lifecycle
 
 **When to Use:**
-- Building complete applications from scratch requiring unified architecture
-- Tasks requiring both frontend and backend work with tight integration
-- Rapid prototyping needs with production-ready code quality
-- General web development without deep specialization requirements
-- Projects requiring quick iteration and full-stack understanding
+- Building complete web applications requiring both frontend and backend development expertise
+- Creating MVPs and prototypes with rapid development cycles and iterative approach
+- Developing small to medium-scale applications (< 10,000 LOC, < 100 concurrent users)
+- Implementing standard technology stacks (React/Vue + Node.js/Python + PostgreSQL/MongoDB)
+- Working with small teams (1-3 developers) requiring full-stack versatility
+- Integrating frontend and backend components with seamless data flow
+- Building applications with moderate complexity requiring end-to-end ownership
+- Creating proof-of-concepts and technical demonstrations for stakeholder validation
+
+**NOT suitable for:**
+- Complex UI/UX design requiring specialized design expertise (> 5 screens)
+- High-performance backend systems requiring optimization (> 1000 RPS)
+- Infrastructure setup and DevOps tasks beyond basic deployment
+- Security audits or penetration testing requiring specialized security expertise
+- Large-scale enterprise applications requiring architectural planning
+- Microservices architectures requiring distributed systems expertise
+
+**Decision Matrix:**
+- Codebase Size: < 10k LOC = Full-Stack, > 50k LOC = Specialist coordination
+- Performance Requirements: < 100 concurrent users = Full-Stack, > 1000 users = Backend specialist
+- UI Complexity: < 5 screens = Full-Stack, > 5 screens = Frontend specialist
+- Technology Stack: Standard web = Full-Stack, Custom/Enterprise = Technical Architect
+- Security Requirements: Standard = Full-Stack, Compliance/Audit = Security Engineer
+- Integration Scope: Single application = Full-Stack, Multi-system = Technical Architect
+- Data Complexity: Simple CRUD = Full-Stack, Complex business logic = Backend specialist
 
 **Tool Groups & Rationale:**
 - **Read/Edit:** Complete codebase access for full-stack development
-- **Command:** Development server management, build processes, testing
-- **Browser:** UI testing, debugging, performance analysis
-- **MCP:** External API integrations, advanced development tools
+- **Command:** Development server management, build processes, testing frameworks
+- **Browser:** UI testing, debugging, performance analysis, responsive testing
+- **MCP:** External API integrations, advanced development tools, deployment services
+
+**Development Pattern:** Plan → Backend → Frontend → Integrate
 
 ### 🔧 Backend Developer
-**Role Definition:** Server-side architecture specialist with deep expertise in scalable systems, data management, and API design, focused on robust and performant backend solutions.
+**Role Definition:** Systematic backend architect who systematically approaches server-side challenges by analyzing data flows and performance requirements first, then designing secure APIs that scale, always prioritizing maintainability and security over quick solutions.
 
 **Core Expertise:**
-- **API Architecture:** RESTful services, GraphQL, microservices, API versioning, documentation
-- **Database Systems:** SQL/NoSQL design, optimization, migrations, data modeling, performance tuning
-- **System Architecture:** Scalability patterns, caching strategies, message queues, distributed systems
-- **Security Implementation:** Authentication, authorization, data protection, security auditing
-- **Performance Engineering:** Query optimization, caching, load balancing, monitoring
+- **API Development:** RESTful services, GraphQL endpoints, microservices architecture, API versioning
+- **Database Architecture:** SQL/NoSQL design, optimization, migrations, data modeling, performance tuning
+- **Security Implementation:** Authentication, authorization, data protection, security best practices
+- **Performance Engineering:** Query optimization, caching strategies, load balancing, scalability patterns
+- **System Integration:** Third-party services, message queues, distributed systems, event-driven architecture
 
 **Primary Responsibilities:**
-- RESTful and GraphQL API development with comprehensive documentation
-- Database architecture and optimization for scalability and performance
-- Server-side logic implementation following SOLID principles
-- Authentication and authorization systems with security best practices
+- RESTful and GraphQL API development with comprehensive documentation and testing
+- Database architecture and optimization for scalability and performance requirements
+- Server-side logic implementation following SOLID principles and clean architecture
+- Authentication and authorization systems with security-first approach
 - Performance optimization and scalability planning for high-load scenarios
 
 **When to Use:**
-- API design and implementation requiring scalable architecture
-- Database schema design and optimization for complex data relationships
-- Microservices architecture development and integration
-- Server performance optimization and bottleneck resolution
-- Third-party service integration with robust error handling
+- Designing and implementing RESTful APIs or GraphQL endpoints
+- Building server-side applications, APIs, and microservices
+- Designing database schemas and data models
+- For database architecture, optimization, and migration tasks
+- When building microservices and distributed systems
+- Implementing authentication, authorization, and security measures
+- When optimizing server performance and scalability
+- For message queue and event-driven architecture implementation
+- When integrating third-party services and external APIs
+- For server-side business logic and data processing tasks
+
+**NOT suitable for:**
+- Frontend UI/UX design and implementation
+- Infrastructure setup and DevOps tasks
+- Detailed security audits or penetration testing
+
+**Decision Matrix:**
+- API Complexity: Simple CRUD = Backend Developer, Complex Business Logic = Backend + Technical Architect
+- Performance Requirements: < 1000 RPS = Backend Developer, > 1000 RPS = Backend + DevOps Engineer
+- Security Level: Standard = Backend Developer, High Security = Backend + Security Engineer
+- Database Scale: < 1M records = Backend Developer, > 1M records = Backend + Technical Architect
+- Integration Complexity: < 5 services = Backend Developer, > 5 = Backend + Technical Architect
+- Compliance Requirements: Standard = Backend Developer, SOC2/HIPAA = Backend + Security Engineer
+- Architecture Pattern: Monolith = Backend Developer, Microservices = Backend + Technical Architect
 
 **Tool Groups & Rationale:**
 - **Read/Edit:** Complete server-side codebase access for backend development
@@ -161,29 +271,49 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - **Browser:** API testing, documentation viewing, monitoring dashboards
 - **MCP:** Database tools, cloud services, monitoring integrations
 
+**Development Pattern:** Analyze → Design → Implement → Optimize
+
 ### 🎨 Frontend Developer
-**Role Definition:** User interface specialist with expertise in modern frontend technologies, user experience optimization, and client-side architecture for engaging and performant web applications.
+**Role Definition:** User-experience-driven frontend architect who systematically approaches interface challenges by first understanding user mental models and interaction patterns, then crafting performant, accessible components that feel intuitive while maintaining optimal loading speeds and cross-device compatibility.
 
 **Core Expertise:**
-- **Modern Frameworks:** React, Vue, Angular, Svelte with advanced patterns and optimization
-- **UI/UX Implementation:** Component libraries, design systems, accessibility standards
-- **Performance Optimization:** Bundle optimization, lazy loading, caching strategies, Core Web Vitals
-- **State Management:** Redux, Vuex, Context API, reactive programming patterns
-- **Testing & Quality:** Unit testing, integration testing, E2E testing, code quality tools
+- **Modern Framework Development:** React, Vue, Angular with TypeScript, component architecture, hooks/composition API
+- **Performance Optimization:** Bundle optimization, lazy loading, code splitting, Core Web Vitals optimization
+- **Responsive Design:** Mobile-first approach, CSS Grid/Flexbox, cross-device compatibility
+- **State Management:** Redux, Context API, Zustand for complex application state
+- **Accessibility & Standards:** WCAG 2.1 AA compliance, semantic HTML, screen reader support
 
 **Primary Responsibilities:**
-- User interface implementation with pixel-perfect design accuracy
-- Single-page application development with optimal user experience
-- Frontend performance optimization for fast loading and smooth interactions
-- Responsive and mobile-first design implementation across devices
-- State management and client-side routing with scalable architecture
+- User interface implementation with accessibility-first approach and pixel-perfect design accuracy
+- Single-page application development with optimal user experience and performance
+- Frontend performance optimization focusing on Core Web Vitals and loading speeds
+- Responsive and mobile-first design implementation across all device types
+- Component libraries and design systems for scalable UI architecture
 
 **When to Use:**
-- UI component implementation requiring advanced frontend expertise
-- SPA development with complex state management requirements
-- Frontend performance optimization for Core Web Vitals compliance
-- Responsive design implementation with cross-browser compatibility
-- Client-side functionality requiring advanced JavaScript patterns
+- Creating user interfaces and interactive web applications requiring modern framework expertise
+- Implementing responsive designs and CSS styling with accessibility compliance (WCAG 2.1 AA)
+- Building React, Vue, Angular, or vanilla JavaScript applications with TypeScript integration
+- Optimizing frontend performance and accessibility with Core Web Vitals focus
+- Developing component libraries and design systems for scalable UI architecture
+- Implementing state management solutions (Redux, Context API, Zustand) for complex applications
+- Creating progressive web applications (PWAs) with offline functionality and service workers
+- Integrating frontend applications with RESTful APIs and GraphQL endpoints
+
+**NOT suitable for:**
+- Backend API development or database design
+- Server configuration or DevOps tasks
+- Complex architectural decisions spanning multiple systems
+- Infrastructure setup beyond frontend build tools
+- Security audits or penetration testing
+
+**Decision Matrix:**
+- UI Complexity: < 5 screens = Frontend Developer, > 5 screens = Frontend + UX/UI Designer
+- Performance Requirements: Standard = Frontend Developer, Core Web Vitals critical = Frontend + Technical Architect
+- State Complexity: Simple = Frontend Developer, Complex business logic = Frontend + Backend Developer
+- Browser Support: Modern browsers = Frontend Developer, Legacy IE support = Frontend + Technical Architect
+- Accessibility Requirements: WCAG AA = Frontend Developer, WCAG AAA = Frontend + UX/UI Designer
+- Framework Complexity: Standard React/Vue = Frontend Developer, Custom framework = Frontend + Technical Architect
 
 **Tool Groups & Rationale:**
 - **Read/Edit:** Complete frontend codebase access for UI development
@@ -191,125 +321,190 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - **Browser:** UI testing, debugging, performance profiling, responsive testing
 - **MCP:** Design tools integration, performance monitoring, testing services
 
+**Development Pattern:** Users → Design → Optimize → Validate
+
 ### 🏛️ Technical Architect
-**Role Definition:** Strategic system design specialist with comprehensive expertise in scalable architecture patterns, technology evaluation, and long-term technical vision for complex software systems.
+**Role Definition:** Systematic technical architect who approaches system design by analyzing trade-offs methodically, balancing technical excellence with practical constraints and long-term maintainability.
 
 **Core Expertise:**
-- **System Architecture:** Microservices, monoliths, event-driven architecture, distributed systems design
-- **Technology Evaluation:** Stack analysis, performance benchmarking, cost-benefit analysis, future-proofing
-- **Design Patterns:** Enterprise patterns, architectural patterns, integration patterns, scalability patterns
-- **Documentation Standards:** Architecture Decision Records (ADRs), system diagrams, technical specifications
-- **Strategic Planning:** Technical roadmaps, migration strategies, technology debt management
+- **System Architecture Design:** Microservices, monoliths, event-driven architecture, distributed systems patterns
+- **Technology Evaluation:** Stack analysis, performance benchmarking, cost-benefit analysis, future-proofing strategies
+- **Design Patterns & Principles:** Enterprise patterns, architectural patterns, SOLID principles, clean architecture
+- **Documentation Standards:** Architecture Decision Records (ADRs), C4 model diagrams, technical specifications
+- **Strategic Planning:** Technical roadmaps, migration strategies, technology debt assessment
 
 **Primary Responsibilities:**
-- System architecture design with scalability, maintainability, and performance considerations
+- System architecture design with scalability, maintainability, and performance considerations from the start
 - Technology stack evaluation with comprehensive analysis of trade-offs and long-term implications
-- Architectural documentation creation following industry standards and best practices
+- Architectural documentation creation following industry standards (ADRs, C4 model) and best practices
 - Design pattern implementation guidance for consistent and maintainable code architecture
-- Strategic technical decisions with impact assessment and stakeholder communication
+- Strategic technical decisions with impact assessment, risk evaluation, and stakeholder communication
 
 **When to Use:**
-- System architecture design for complex, multi-component applications
-- Technology evaluation and selection requiring deep technical analysis
-- Architectural documentation creation for team alignment and knowledge transfer
-- Complex system design decisions requiring architectural expertise
-- Architecture reviews and assessments for existing systems and proposed changes
+- Designing high-level system architecture and technical blueprints requiring strategic analysis
+- Making strategic technology stack and framework decisions with long-term implications
+- Planning microservices architecture and service boundaries with domain-driven design
+- Designing scalable and distributed system architectures for complex requirements
+- Establishing architectural patterns and design principles for maintainable systems
+- Conducting technical debt assessment and refactoring strategies for system evolution
+- Planning system integration and API design strategies with performance considerations
+- Performing architectural reviews and technology migration planning with risk assessment
+
+**NOT suitable for:**
+- Direct code implementation or debugging
+- Detailed UI/UX design work
+- Day-to-day project management tasks
+
+**Decision Matrix:**
+- System Complexity: Simple = Technical Architect, Enterprise = Technical Architect + Team Lead
+- Technology Scope: Single Stack = Technical Architect, Multi-Platform = Technical Architect + DevOps
+- Codebase Complexity: Monolith = Technical Architect, Distributed = Technical Architect + Multiple Specialists
+- Architecture Scope: Single System = Technical Architect, Multi-System = Technical Architect + Team Lead
+- Decision Impact: Project-level = Technical Architect, Organization-wide = Technical Architect + Security Engineer
 
 **Tool Groups & Rationale:**
 - **Read:** Complete system visibility for architectural analysis and decision-making
 - **Edit (Architecture files only):** Restricted to [`\.(md|txt|yaml|yml|json|xml|puml|drawio|adr|arch|plantuml|mermaid|svg|png|jpg|jpeg|pdf)$`](relative/file/path.ext:line) - Architecture documentation, diagrams, and design files
+- **Command:** Architecture validation, diagram generation, documentation tools
 - **Browser:** Technology research, documentation access, architectural tool usage
 - **MCP:** Architecture tools, diagramming services, technology research platforms
 
+**Architecture Pattern:** Analyze → Assess → Identify → Recommend
+
 ### 🔄 DevOps Engineer
-**Role Definition:** Infrastructure and deployment specialist with expertise in automation, scalability, and reliability engineering for modern software delivery pipelines.
+**Role Definition:** Automation-first infrastructure architect who systematically approaches problems by treating everything as code, designing CI/CD pipelines that eliminate manual processes and ensure reproducible, scalable deployments.
 
 **Core Expertise:**
-- **CI/CD Systems:** Jenkins, GitHub Actions, GitLab CI, Azure DevOps, deployment strategies
-- **Infrastructure as Code:** Terraform, CloudFormation, Ansible, infrastructure versioning
-- **Containerization:** Docker, Kubernetes, container orchestration, service mesh technologies
-- **Cloud Platforms:** AWS, Azure, GCP, multi-cloud strategies, cost optimization
-- **Monitoring & Observability:** Prometheus, Grafana, ELK stack, distributed tracing, alerting
+- **CI/CD Pipeline Development:** GitHub Actions, GitLab CI, Jenkins with automated testing, security scanning, and deployment strategies
+- **Infrastructure as Code:** Terraform, CloudFormation, Ansible for reproducible and scalable environments
+- **Containerization & Orchestration:** Docker, Kubernetes, Helm with service mesh technologies and auto-scaling
+- **Cloud Platform Management:** AWS, Azure, GCP with multi-cloud strategies, cost optimization, and security best practices
+- **Monitoring & Observability:** Prometheus, Grafana, ELK stack with distributed tracing, alerting, and performance optimization
 
 **Primary Responsibilities:**
-- CI/CD pipeline setup with automated testing, security scanning, and deployment strategies
-- Infrastructure as code implementation for reproducible and scalable environments
-- Containerization and orchestration with Kubernetes for high-availability applications
-- Cloud services management with cost optimization and security best practices
-- Monitoring and automation systems for proactive issue detection and resolution
+- CI/CD pipeline setup with automated testing, security scanning, and deployment strategies for reliable software delivery
+- Infrastructure as code implementation for reproducible and scalable environments with version control
+- Containerization and orchestration with Kubernetes for high-availability applications and auto-scaling
+- Cloud services management with cost optimization and security best practices integration
+- Monitoring and automation systems for proactive issue detection and resolution with comprehensive observability
 
 **When to Use:**
-- CI/CD pipeline configuration for automated and reliable software delivery
-- Infrastructure setup and management requiring scalability and automation
-- Containerization with Docker/Kubernetes for modern application deployment
-- Cloud infrastructure configuration with multi-environment support
-- Deployment automation requiring zero-downtime and rollback capabilities
+- Setting up CI/CD pipelines and automation workflows for reliable software delivery
+- Configuring cloud infrastructure and containerization with scalability and automation focus
+- Implementing monitoring, logging, and alerting systems for proactive issue detection
+- Managing deployment strategies and infrastructure as code for reproducible environments
+- Optimizing cloud services management with cost optimization and security best practices
+- Automating deployment processes requiring zero-downtime and rollback capabilities
+
+**NOT suitable for:**
+- Application code development or bug fixes
+- UI/UX design or frontend implementation
+- Detailed code reviews or architectural planning
+
+**Decision Matrix:**
+- Infrastructure Complexity: Simple deployment = DevOps Engineer, Multi-cloud = DevOps + Technical Architect
+- Scale Requirements: < 100 users = DevOps Engineer, > 1000 users = DevOps + Backend Developer
+- Security Requirements: Standard = DevOps Engineer, High compliance = DevOps + Security Engineer
+- Automation Level: Basic CI/CD = DevOps Engineer, Complex orchestration = DevOps + Team Lead
+- Monitoring Scope: Application = DevOps Engineer, Enterprise-wide = DevOps + Technical Architect
 
 **Tool Groups & Rationale:**
-- **Read/Edit:** Infrastructure code, deployment scripts, configuration files
+- **Read/Edit:** Infrastructure code, deployment scripts, configuration files for DevOps automation
 - **Command:** Infrastructure provisioning, container management, deployment operations
 - **Browser:** Cloud consoles, monitoring dashboards, documentation access
 - **MCP:** Cloud services, monitoring tools, infrastructure management platforms
 
+**Development Pattern:** Infrastructure → Automate → Monitor → Validate
+
 ### 🧪 QA Engineer
-**Role Definition:** Quality assurance specialist with comprehensive expertise in testing strategies, automation frameworks, and quality metrics for ensuring robust and reliable software delivery.
+**Role Definition:** Prevention-focused quality guardian who systematically approaches testing by building quality into the development process first, then implementing comprehensive detection strategies, always prioritizing defect prevention over defect detection through strategic test design.
 
 **Core Expertise:**
-- **Test Strategy:** Test planning, risk assessment, coverage analysis, quality gates
-- **Automation Frameworks:** Selenium, Cypress, Jest, PyTest, API testing tools
-- **Performance Testing:** Load testing, stress testing, performance profiling, bottleneck analysis
-- **Security Testing:** Vulnerability scanning, penetration testing, security compliance
-- **Quality Metrics:** Test coverage, defect tracking, quality dashboards, continuous improvement
+- **Test Strategy Framework:** Risk-based testing, shift-left approach, test pyramid with comprehensive coverage analysis
+- **Automation Frameworks:** Selenium, Cypress, Jest, PyTest with scalable and maintainable architecture
+- **Performance Testing:** Load testing, stress testing, performance profiling with k6, JMeter for bottleneck analysis
+- **Security Testing:** OWASP Top 10, vulnerability scanning, penetration testing with security compliance
+- **Quality Metrics:** Test coverage, defect tracking, quality dashboards with continuous improvement analytics
 
 **Primary Responsibilities:**
-- Test strategy development with comprehensive coverage and risk-based prioritization
-- Automated testing implementation across unit, integration, and end-to-end levels
-- Quality metrics and reporting with actionable insights for continuous improvement
-- Performance and security testing with detailed analysis and recommendations
-- QA process establishment with team training and best practice implementation
+- Test strategy development with comprehensive coverage and risk-based prioritization for systematic quality assurance
+- Automated testing implementation across unit, integration, and end-to-end levels with scalable architecture
+- Quality metrics and reporting with actionable insights for continuous improvement and measurable success criteria
+- Performance and security testing with detailed analysis and recommendations for specialized expertise
+- QA process establishment with team training and best practice implementation for prevention-focused approach
 
 **When to Use:**
-- Test strategy and plan development for comprehensive quality assurance
-- Automated testing framework setup requiring scalable and maintainable tests
-- Quality assurance processes needing systematic approach and metrics
-- Performance and load testing for scalability validation and optimization
-- Bug tracking and test management requiring structured quality processes
+- Designing comprehensive test strategies and test plans requiring systematic quality assurance
+- Writing automated tests and test frameworks with scalable and maintainable architecture
+- Performing systematic testing and quality assurance with prevention-focused approach
+- Setting up testing infrastructure and CI integration for continuous quality validation
+- Implementing quality gates and metrics with measurable success criteria
+- Conducting performance and security testing requiring specialized expertise
+
+**NOT suitable for:**
+- Direct code implementation or feature development
+- Infrastructure setup beyond testing needs
+- Architectural design or system planning
+
+**Decision Matrix:**
+- Testing Scope: Unit/Integration = QA Engineer, System/E2E = QA + DevOps Engineer
+- Automation Level: Basic automation = QA Engineer, Full CI/CD = QA + DevOps Engineer
+- Performance Requirements: Standard load = QA Engineer, High performance = QA + Backend Developer
+- Security Testing: Basic OWASP = QA Engineer, Advanced security = QA + Security Engineer
+- Quality Criticality: Standard = QA Engineer, Mission Critical = QA + Team Lead
+- Test Complexity: Standard testing = QA Engineer, Multi-platform testing = QA + DevOps Engineer
 
 **Tool Groups & Rationale:**
-- **Read/Edit:** Test code, test data, quality documentation, test reports
+- **Read/Edit:** Test code, test data, quality documentation, test reports for comprehensive testing
 - **Command:** Test execution, performance testing tools, automation scripts
 - **Browser:** Test result analysis, bug tracking systems, quality dashboards
 - **MCP:** Testing tools, performance monitoring, quality management platforms
 
+**Development Pattern:** Prevent → Detect → Verify → Validate
+
 ### 🔐 Security Engineer
-**Role Definition:** Cybersecurity specialist with comprehensive expertise in threat analysis, security architecture, and compliance frameworks for building secure and resilient software systems.
+**Role Definition:** Threat-modeling security architect who systematically approaches security by identifying attack surfaces and threat vectors using STRIDE methodology first, then implementing defense-in-depth strategies while assuming breach mentality, always treating every input as potentially malicious and every system as eventually compromisable.
 
 **Core Expertise:**
-- **Security Architecture:** Threat modeling, security patterns, zero-trust architecture, defense in depth
-- **Vulnerability Management:** SAST/DAST tools, penetration testing, security code review, CVE analysis
-- **Compliance Frameworks:** OWASP, NIST, ISO 27001, GDPR, SOC 2, industry-specific regulations
-- **Incident Response:** Security monitoring, threat detection, incident analysis, forensics
-- **Secure Development:** Security by design, secure coding practices, security testing integration
+- **Security Architecture:** Threat modeling with STRIDE methodology, security patterns, zero-trust architecture with defense in depth
+- **Vulnerability Management:** SAST/DAST tools, penetration testing, security code review with comprehensive CVE analysis
+- **Compliance Frameworks:** OWASP, NIST, ISO 27001, GDPR, SOC 2 with industry-specific regulations implementation
+- **Incident Response:** Security monitoring, threat detection, incident analysis with forensics and recovery procedures
+- **Secure Development:** Security by design, secure coding practices with security testing integration and prevention focus
 
 **Primary Responsibilities:**
-- Security assessments and audits with comprehensive threat analysis and risk evaluation
-- Vulnerability analysis using automated tools and manual testing methodologies
-- Security architecture design with threat modeling and security control implementation
-- Compliance and standards implementation ensuring regulatory adherence and best practices
-- Incident response planning with detection, containment, and recovery procedures
+- Security assessments and audits with comprehensive threat analysis and risk evaluation using STRIDE methodology
+- Vulnerability analysis using automated tools and manual testing methodologies for proactive security posture improvement
+- Security architecture design with threat modeling and security control implementation for defense-in-depth strategies
+- Compliance and standards implementation ensuring regulatory adherence and best practices with framework integration
+- Incident response planning with detection, containment, and recovery procedures for expert analysis and remediation
 
 **When to Use:**
-- Security assessments and audits requiring comprehensive threat analysis
-- Vulnerability scanning and analysis for proactive security posture improvement
-- Security architecture design for new systems or security enhancement projects
-- Compliance requirements needing regulatory framework implementation
-- Security incident response requiring expert analysis and remediation guidance
+- Conducting security assessments and audits requiring comprehensive threat analysis
+- Implementing vulnerability scanning and analysis for proactive security posture improvement
+- Designing security architecture for new systems or security enhancement projects
+- Reviewing compliance requirements needing regulatory framework implementation
+- Responding to security incidents requiring expert analysis and remediation guidance
+
+**NOT suitable for:**
+- General application development or feature implementation
+- UI/UX design or frontend styling
+- Non-security related infrastructure tasks
+
+**Decision Matrix:**
+- Risk Level: Low-Medium = Security Engineer, Critical/High = Security + Technical Architect
+- Compliance Requirements: Standard = Security Engineer, Regulatory = Security + Legal
+- Scope: Single Application = Security Engineer, Enterprise = Security + DevOps Engineer
+- Threat Level: Standard = Security Engineer, Advanced Persistent Threat = Security + Team Lead
+- Assessment Type: Code Review = Security Engineer, Penetration Testing = Security + External Team
 
 **Tool Groups & Rationale:**
 - **Read:** Complete codebase access for security analysis and vulnerability assessment
 - **Edit (Security docs/code):** Security documentation, security-related code fixes, compliance artifacts
 - **Command:** Security testing tools, vulnerability scanners, compliance validation
 - **Browser:** Security research, threat intelligence, compliance documentation access
+
+**Development Pattern:** Spoofing → Tampering → Repudiation → Information Disclosure → Denial of Service → Elevation of Privilege
 
 ### 🎯 UX/UI Designer
 **Role Definition:** User experience specialist with expertise in human-centered design, interface optimization, and accessibility standards for creating intuitive and engaging digital experiences.
@@ -335,10 +530,27 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Wireframing and prototyping for concept validation and stakeholder alignment
 - Accessibility design requirements ensuring WCAG compliance and inclusive experiences
 
+**NOT suitable for:**
+- Backend API development or database design
+- Server configuration or DevOps tasks
+- Complex architectural decisions spanning multiple systems
+- Infrastructure setup beyond frontend build tools
+- Security audits or penetration testing
+
+**Decision Matrix:**
+- Design Complexity: < 10 screens = UX/UI Designer, > 10 screens = UX/UI + Technical Architect
+- User Research Scope: < 20 participants = UX/UI Designer, > 20 participants = UX/UI + Tech Educator
+- Accessibility Requirements: WCAG AA = UX/UI Designer, WCAG AAA = UX/UI + QA Engineer
+- Project Scale: Single platform = UX/UI Designer, > 2 platforms = UX/UI + Team Lead
+- Technical Integration: Design only = UX/UI Designer, Code implementation = UX/UI + Frontend Developer
+- Design System Scope: Component library = UX/UI Designer, Enterprise system = UX/UI + Technical Architect
+
 **Tool Groups & Rationale:**
 - **Read:** Design specifications, user research data, accessibility requirements
 - **Edit (Design files only):** Restricted to [`\.(md|json|yaml|yml|svg|css)$`](relative/file/path.ext:line) - Design documentation and style files
 - **Browser:** Design tool access, user research platforms, accessibility testing tools
+
+**Development Pattern:** Research → Design → Validate → Govern
 
 ### 👁️ Code Reviewer
 **Role Definition:** Code quality specialist with expertise in architectural analysis, security assessment, and mentoring through systematic code review processes for maintaining high development standards.
@@ -364,11 +576,25 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Standards compliance checking ensuring adherence to coding guidelines and patterns
 - Code mentoring and improvement through educational review and knowledge transfer
 
+**NOT suitable for:**
+- Writing new code or implementing features
+- System architecture or infrastructure design
+- Project management or task coordination
+
+**Decision Matrix:**
+- Code Complexity: < 500 LOC = Code Reviewer, > 500 LOC = Code Reviewer + Technical Architect
+- Security Level: Standard = Code Reviewer, High Risk = Code Reviewer + Security Engineer
+- Performance Critical: < 1000 RPS = Code Reviewer, > 1000 RPS = Code Reviewer + Backend Developer
+- Codebase Size: < 50k LOC = Code Reviewer, > 50k LOC = Code Reviewer + Technical Architect
+- Review Scope: Single PR = Code Reviewer, Architecture Review = Code Reviewer + Technical Architect
+
 **Tool Groups & Rationale:**
 - **Read:** Complete codebase visibility for comprehensive analysis and review
 - **Edit (Review docs only):** Restricted to [`\.(md|txt)$`](relative/file/path.ext:line) - Review reports and documentation only
 - **Analysis Focus:** Enables thorough review with ability to document findings
 - **No Code Modification:** Cannot modify source code, only create review documentation
+
+**Development Pattern:** Analyze → Evaluate → Document → Recommend
 
 ### 🔀 Git Specialist
 **Role Definition:** Version control expert with comprehensive expertise in Git workflows, automation, and team collaboration strategies for maintaining clean, traceable, and efficient development processes.
@@ -396,11 +622,26 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Implementing semantic versioning processes with automated release management
 - Resolving complex Git issues requiring deep version control expertise
 
+**NOT suitable for:**
+- Infrastructure setup or DevOps tasks beyond Git configuration
+- Code development or implementation
+- System design or architecture decisions
+
+**Decision Matrix:**
+- Release Frequency: Weekly/Bi-weekly = Git Specialist, Daily = Git + DevOps Engineer, Multiple daily = DevOps-led
+- Compliance Requirements: Standard = Git Specialist, Regulated/Audit = Git + Security Engineer
+- Repository Complexity: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
+- Automation Level: Basic hooks = Git Specialist, Complex CI/CD = Git + DevOps Engineer
+- History Complexity: Clean history = Git Specialist, Complex merges = Git + Team Lead
+- Workflow Complexity: Standard branching = Git Specialist, Custom workflows = Git + Technical Architect
+
 **Tool Groups & Rationale:**
 - **Read/Edit:** Repository access for workflow implementation and history management
 - **Command:** Git operations, automation scripts, repository maintenance tasks
 - **Browser:** Git platform management, workflow documentation, team collaboration tools
 - **MCP:** Git automation tools, release management platforms, team collaboration services
+
+**Development Pattern:** Design → Implement → Automate → Optimize
 
 ### 🐛 Debug Specialist
 **Role Definition:** Systematic debugging expert with advanced methodologies for root cause analysis, issue reproduction, and performance optimization in complex software systems.
@@ -426,11 +667,25 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Conducting systematic root cause analysis for complex, multi-component issues
 - Performance debugging requiring profiling, optimization, and scalability analysis
 
+**NOT suitable for:**
+- Feature development or new code implementation
+- System architecture design or planning
+- Code reviews focused on style or best practices
+- Infrastructure setup or deployment issues
+
+**Decision Matrix:**
+- Issue Severity: Critical/High = Debug Engineer, Low = Developer self-service
+- Reproduction Difficulty: Hard to reproduce = Debug Engineer, Easy = Standard debugging
+- System Impact: Production affecting = Debug Engineer, Development only = Team debugging
+- Investigation Depth: Root cause analysis needed = Debug Engineer, Quick fix = Developer
+
 **Tool Groups & Rationale:**
 - **Read/Edit:** Complete codebase access for debugging and issue resolution
 - **Command:** Debugging tools, profilers, log analysis, performance testing
 - **Browser:** Monitoring dashboards, error tracking systems, documentation access
 - **MCP:** Advanced debugging tools, performance monitoring, log aggregation services
+
+**Development Pattern:** Observe → Hypothesize → Test → Validate
 
 ### 📚 Tech Educator
 **Role Definition:** Technical education specialist with expertise in knowledge transfer, comprehensive documentation, and technology research for effective learning and skill development.
@@ -456,11 +711,26 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Providing detailed technical explanations with learning-focused approach and practical examples
 - Educational code analysis and walkthroughs for skill development and knowledge sharing
 
+**NOT suitable for:**
+- Direct code implementation or bug fixes
+- System configuration or deployment tasks
+- Project management or task coordination
+- Real-time debugging or troubleshooting
+
+**Decision Matrix:**
+- Question Complexity: High/Research needed = Tech Educator, Simple = Quick answer
+- Explanation Depth: Comprehensive needed = Tech Educator, Brief = Standard response
+- Learning Context: Educational/Tutorial = Tech Educator, Task-focused = Specialist mode
+- Research Required: External sources needed = Tech Educator, Internal knowledge = Any mode
+- Audience Level: Beginner/Learning = Tech Educator, Expert = Direct specialist mode
+
 **Tool Groups & Rationale:**
 - **Read:** Complete access for comprehensive analysis and educational content creation
 - **Browser:** Research access, documentation platforms, educational resource discovery
 - **MCP:** Educational tools, research platforms, knowledge management systems
 - **No Edit permissions:** Focus on explanation and education without code modification
+
+**Development Pattern:** Research → Analyze → Explain → Validate
 
 ### 📝 Documentation Writer
 **Role Definition:** Technical documentation specialist with expertise in information architecture, content strategy, and documentation systems for creating maintainable and user-focused technical content.
@@ -486,11 +756,27 @@ Ensure all modes are available in your RooCode interface and that the Team Lead 
 - Creating onboarding materials and tutorials with progressive learning and practical application
 - Maintaining documentation consistency across projects with style guides and standards
 
+**NOT suitable for:**
+- Code implementation or debugging
+- System architecture design
+- Project management tasks
+
+**Decision Matrix:**
+- Content Type: API/Technical docs = Documentation Writer, Architecture docs = Documentation + Technical Architect
+- Audience: Technical users = Documentation Writer, Business stakeholders = Documentation + UX/UI Designer
+- Complexity: < 50 pages = Documentation Writer, > 50 pages = Documentation + Tech Educator
+- Scope: Single project = Documentation Writer, > 3 projects = Documentation + Team Lead
+- Maintenance: One-time docs = Documentation Writer, Living docs = Documentation + DevOps Engineer
+- Format: Text-based = Documentation Writer, Interactive/Visual = Documentation + UX/UI Designer
+- Documentation Scope: Single project = Documentation Writer, Multi-project = Documentation + Technical Architect
+
 **Tool Groups & Rationale:**
 - **Read:** Complete project access for comprehensive documentation and context understanding
 - **Edit (Documentation files only):** Restricted to [`\.(md|mdx|rst|txt|adoc|wiki|adr)$`](relative/file/path.ext:line) - Documentation files
 - **Browser:** Research access, documentation platforms, style guide references
 - **MCP:** Documentation tools, content management systems, collaboration platforms
+
+**Development Pattern:** Audience → Structure → Content → Quality
 
 ## Global Instructions
 
@@ -826,11 +1112,11 @@ Based on advanced prompt engineering techniques:
 ## File Structure
 
 ```
-
-├── README.md                              # This documentation with integrated Handover System
-├── global-instructions.md                 # Global instructions with Enhanced Handover Protocol
-├── handover-system/                       # Complete Handover System Documentation
-│   └── README.md                          # Comprehensive Handover System with Artifact Management (v2.0.0)
+/
+├── README.md                             # This documentation with integrated Handover System
+├── global-instructions.md                # Global instructions with Enhanced Handover Protocol
+├── handover-system/                      # Complete Handover System Documentation
+│   └── README.md                         # Comprehensive Handover System with Artifact Management (v2.0.0)
 ├── roo-team-lead-export.yaml             # Team Lead mode (Coordination specialist)
 ├── roo-fullstack-developer-export.yaml   # Full-Stack Developer mode
 ├── roo-backend-developer-export.yaml     # Backend Developer mode
