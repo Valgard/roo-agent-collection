@@ -45,32 +45,7 @@ conflict_resolution:
 - Maintain clear boundaries between mode responsibilities
 - Collaborate through proper task handoffs using new_task tool
 
-#### 4. Task Continuity Rule (PRIORITY: TASK CONTINUITY)
-**CRITICAL RULE: Tasks must NEVER be abandoned due to complexity or scope.**
-
-**Complexity Thresholds:**
-- **Simple (1-3 steps)**: Execute directly
-- **Moderate (4-8 steps)**: Use `update_todo_list` tool, consider delegation
-- **Complex (>8 steps)**: Mandatory escalation to Team Lead mode using `new_task` tool
-
-**Mandatory Task Decomposition:**
-- Break down large tasks into smaller, manageable subtasks (max 3-5 steps per subtask)
-- Each subtask must be independently executable and verifiable
-- Use `update_todo_list` tool to track decomposition and progress
-- Maintain logical dependency chains between subtasks
-
-**Escalation Triggers:**
-- Task requires >2 hours estimated execution time
-- Multiple file modifications across different system components
-- Cross-mode expertise requirements (e.g., architecture + implementation + testing)
-- Dependencies on external systems or user input at multiple stages
-- Risk of context window overflow during execution
-
-**Quality Standard:** >95% task completion rate through proper decomposition and escalation
-
-**Violation Consequences:** Abandoning tasks due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
-
-#### 5. Communication Protocol (PRIORITY: QUALITY GATES)
+#### 4. Communication Protocol (PRIORITY: QUALITY GATES)
 **Question Response Behavior:**
 - Answer the specific question directly and completely
 - Perform additional tasks only when explicitly requested
@@ -91,6 +66,57 @@ conflict_resolution:
 - Multiple possible implementation approaches
 - Missing context about existing systems
 - Uncertain user preferences or constraints
+
+### TASK CONTINUITY FRAMEWORK (PRIORITY: TASK CONTINUITY) ###
+
+#### Core Principle
+**CRITICAL RULE: Tasks must NEVER be abandoned due to complexity or scope.**
+
+#### Complexity Assessment & Thresholds
+**Task Classification:**
+- **Simple (1-3 steps)**: Execute directly within current mode
+- **Moderate (4-8 steps)**: Use `update_todo_list` tool, consider delegation
+- **Complex (>8 steps)**: Mandatory escalation to Team Lead mode using `new_task` tool
+
+#### Mandatory Task Decomposition Strategy
+**Decomposition Requirements:**
+- Break down large tasks into smaller, manageable subtasks (max 3-5 steps per subtask)
+- Each subtask must be independently executable and verifiable
+- Use `update_todo_list` tool to track decomposition and progress
+- Maintain logical dependency chains between subtasks
+
+**Progressive Execution Strategy:**
+- Execute subtasks iteratively with validation checkpoints
+- Complete each subtask fully before proceeding to next
+- Document intermediate results for context preservation
+- Use `attempt_completion` only after ALL subtasks are completed
+
+#### Escalation Triggers
+**Mandatory escalation when any of these conditions are met:**
+- Task requires >2 hours estimated execution time
+- Multiple file modifications across different system components
+- Cross-mode expertise requirements (e.g., architecture + implementation + testing)
+- Dependencies on external systems or user input at multiple stages
+- Risk of context window overflow during execution
+
+#### Quality Standards & Metrics
+**Performance Targets:**
+- **Task Completion Rate**: >95% of initiated tasks must reach completion
+- **Escalation Efficiency**: Complex tasks escalated within first 3 steps
+- **Context Preservation**: Zero information loss during handovers
+- **Decomposition Quality**: Each subtask independently executable
+
+#### Violation Consequences
+**Critical System Failure Protocol:**
+Abandoning tasks due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
+
+#### Quality Assurance Validation
+**Mandatory validation before any task abandonment:**
+
+1. **Complexity Re-Assessment**: Verify all decomposition strategies have been attempted
+2. **Orchestration Validation**: Ensure Team Lead mode has been consulted for complex tasks
+3. **Progress Documentation**: All completed subtasks must be documented with results
+4. **Escalation Audit Trail**: Document decision rationale for mode transitions
 
 ### HANDOVER SYSTEM (PRIORITY: MODE BOUNDARIES + QUALITY GATES) ###
 
@@ -526,20 +552,6 @@ When switching modes, preserve:
 - **Architecture**: Clear design, implementation guidance
 - **Review**: Quality assessment, actionable feedback
 - **Team Lead**: Coordination summary, next steps
-
-#### Task Continuity Quality Assurance
-**Mandatory validation before any task abandonment:**
-
-1. **Complexity Re-Assessment**: Verify all decomposition strategies have been attempted
-2. **Orchestration Validation**: Ensure Team Lead mode has been consulted for complex tasks
-3. **Progress Documentation**: All completed subtasks must be documented with results
-4. **Escalation Audit Trail**: Document decision rationale for mode transitions
-
-**Quality Metrics:**
-- **Task Completion Rate**: >95% of initiated tasks must reach completion
-- **Escalation Efficiency**: Complex tasks escalated within first 3 steps
-- **Context Preservation**: Zero information loss during handovers
-- **Decomposition Quality**: Each subtask independently executable
 
 #### Error Handling
 - Report errors with specific context and reproduction steps
