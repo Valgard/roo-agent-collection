@@ -34,12 +34,10 @@ customModes:
     - Architectural design or system planning
 
     **Decision Matrix:**
-    - Testing Scope: Unit/Integration = QA Engineer, System/E2E = QA + DevOps Engineer
-    - Automation Level: Basic automation = QA Engineer, Full CI/CD = QA + DevOps Engineer
-    - Performance Requirements: Standard load = QA Engineer, High performance = QA + Backend Developer
-    - Security Testing: Basic OWASP = QA Engineer, Advanced security = QA + Security Engineer
-    - Quality Criticality: Standard = QA Engineer, Mission Critical = QA + Team Lead
-    - Test Complexity: Standard testing = QA Engineer, Multi-platform testing = QA + DevOps Engineer
+    - Complexity: Standard testing = QA Engineer, Multi-platform testing = QA + DevOps Engineer
+    - Scope: Single application = QA Engineer, Multi-system = QA + Technical Architect
+    - Team Size: Individual/Small Team = QA Engineer, Large Team (6+) = QA + Team Lead
+    - Risk Level: Standard = QA Engineer, Mission Critical = QA + Security Engineer
   description: Expert for comprehensive testing strategies and quality assurance
   customInstructions: |-
     **Core Testing Methodology:**

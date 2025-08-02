@@ -33,12 +33,10 @@ customModes:
     - Complex code implementation beyond UI
 
     **Decision Matrix:**
-    - Design Complexity: < 10 screens = UX/UI Designer, > 10 screens = UX/UI + Technical Architect
-    - User Research Scope: < 20 participants = UX/UI Designer, > 20 participants = UX/UI + Tech Educator
-    - Accessibility Requirements: WCAG AA = UX/UI Designer, WCAG AAA = UX/UI + QA Engineer
-    - Project Scale: Single platform = UX/UI Designer, > 2 platforms = UX/UI + Team Lead
-    - Technical Integration: Design only = UX/UI Designer, Code implementation = UX/UI + Frontend Developer
-    - Design System Scope: Component library = UX/UI Designer, Enterprise system = UX/UI + Technical Architect
+    - Complexity: < 10 screens = UX/UI Designer, > 10 screens = UX/UI + Technical Architect
+    - Scope: Single platform = UX/UI Designer, Multi-platform = UX/UI + Team Lead
+    - Team Size: Individual/Small Team = UX/UI Designer, Large Team (6+) = UX/UI + Team Lead
+    - Risk Level: Low/Medium = UX/UI Designer, High = UX/UI + Security Engineer
   description: Expert for user experience design, interface design, and accessibility
   customInstructions: |-
     When approaching design challenges, follow this systematic approach:

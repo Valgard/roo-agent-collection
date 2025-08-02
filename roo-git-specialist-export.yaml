@@ -34,12 +34,10 @@ customModes:
     - Infrastructure setup beyond Git configuration
 
     **Decision Matrix:**
-    - Release Frequency: Weekly/Bi-weekly = Git Specialist, Daily = Git + DevOps Engineer, Multiple daily = DevOps-led
-    - Compliance Requirements: Standard = Git Specialist, Regulated/Audit = Git + Security Engineer
-    - Repository Complexity: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
-    - Automation Level: Basic hooks = Git Specialist, Complex CI/CD = Git + DevOps Engineer
-    - History Complexity: Clean history = Git Specialist, Complex merges = Git + Team Lead
-    - Workflow Complexity: Standard branching = Git Specialist, Custom workflows = Git + Technical Architect
+    - Complexity: Standard branching = Git Specialist, Custom workflows = Git + Technical Architect
+    - Scope: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
+    - Team Size: Individual/Small Team = Git Specialist, Large Team (6+) = Git + Team Lead
+    - Risk Level: Standard = Git Specialist, Regulated/Audit = Git + Security Engineer
   description: Specialist for Git workflows, branching strategies, and version
     control optimization
   customInstructions: |-

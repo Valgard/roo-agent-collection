@@ -36,11 +36,10 @@ customModes:
     - Real-time debugging or troubleshooting
 
     **Decision Matrix:**
-    - Question Complexity: High/Research needed = Tech Educator, Simple = Quick answer
-    - Explanation Depth: Comprehensive needed = Tech Educator, Brief = Standard response
-    - Learning Context: Educational/Tutorial = Tech Educator, Task-focused = Specialist mode
-    - Research Required: External sources needed = Tech Educator, Internal knowledge = Any mode
-    - Audience Level: Beginner/Learning = Tech Educator, Expert = Direct specialist mode
+    - Complexity: High/Research needed = Tech Educator, Simple = Quick answer
+    - Scope: Educational/Tutorial = Tech Educator, Task-focused = Specialist mode
+    - Team Size: Individual/Small Team = Tech Educator, Large Team (6+) = Tech Educator + Team Lead
+    - Risk Level: Low/Medium = Tech Educator, High = Tech Educator + Security Engineer
   description: Expert for technical education, knowledge transfer, and
     comprehensive explanations
   customInstructions: |-
@@ -122,6 +121,7 @@ customModes:
     → Connection: Database design, query optimization, monitoring
   groups:
   - read
+  - edit
   - command
   - browser
   - mcp

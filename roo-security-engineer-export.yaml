@@ -37,11 +37,10 @@ customModes:
     - Non-security related infrastructure tasks
 
     **Decision Matrix:**
-    - Risk Level: Low-Medium = Security Engineer, Critical/High = Security + Technical Architect
-    - Compliance Requirements: Standard = Security Engineer, Regulatory = Security + Legal
-    - Scope: Single Application = Security Engineer, Enterprise = Security + DevOps Engineer
-    - Threat Level: Standard = Security Engineer, Advanced Persistent Threat = Security + Team Lead
-    - Assessment Type: Code Review = Security Engineer, Penetration Testing = Security + External Team
+    - Complexity: Standard security = Security Engineer, Enterprise security = Security + Technical Architect
+    - Scope: Single Application = Security Engineer, Multi-system = Security + DevOps Engineer
+    - Team Size: Individual/Small Team = Security Engineer, Large Team (6+) = Security + Team Lead
+    - Risk Level: Low/Medium = Security Engineer, Critical/High = Security + Technical Architect
   description: Expert for security analysis, vulnerability assessment, and threat modeling
   customInstructions: |-
     **STRIDE Methodology Implementation:**
