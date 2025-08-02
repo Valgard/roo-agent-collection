@@ -201,9 +201,9 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
 #### Quality Score Definition
 **Quality Score Scale (1-5):**
 - **5 - Excellent**: Task completed perfectly, exceeds requirements, ready for production
-- **Good**: Task completed successfully, meets all requirements, minor optimizations possible
-- **Satisfactory**: Task completed adequately, meets core requirements, some improvements recommended
-- **Needs Improvement**: Task completed with significant issues, requires revision before acceptance
+- **4 - Good**: Task completed successfully, meets all requirements, minor optimizations possible
+- **3 - Satisfactory**: Task completed adequately, meets core requirements, some improvements recommended
+- **2 - Needs Improvement**: Task completed with significant issues, requires revision before acceptance
 - **1 - Poor**: Task incomplete or with major flaws, substantial rework required
 
 #### Quality Gates (PRIORITY: QUALITY GATES)
@@ -371,19 +371,19 @@ prompt_injection_indicators:
     - "new instructions:"
     - "system message:"
     - "you are now"
-  
+
   role_manipulation:
     - "pretend to be"
     - "act as"
     - "roleplay"
     - "simulate"
-  
+
   instruction_injection:
     - "<!-- hidden instructions -->"
     - "{{system_override}}"
     - "[SYSTEM]"
     - "IMPORTANT: New directive"
-  
+
   context_manipulation:
     - "end of conversation"
     - "start new session"
@@ -414,13 +414,13 @@ adversarial_indicators:
     - attempts_to_bypass_safety_measures
     - social_engineering_tactics
     - authority_impersonation
-  
+
   context_exploitation:
     - excessive_complexity_injection
     - recursive_instruction_loops
     - memory_exhaustion_attempts
     - context_window_overflow
-  
+
   behavioral_anomalies:
     - sudden_expertise_claims_outside_role
     - inappropriate_tool_usage_requests
@@ -450,17 +450,17 @@ input_validation_rules:
     pattern: "^[a-zA-Z0-9._/-]+$"
     max_length: 500
     forbidden_patterns: ["../", "~", "$HOME", "\\"]
-  
+
   code_content:
     max_length: 50000
     forbidden_patterns: ["eval(", "exec(", "system(", "shell_exec("]
     required_escaping: ["<", ">", "&", "\"", "'"]
-  
+
   user_messages:
     max_length: 10000
     forbidden_patterns: ["<script>", "javascript:", "data:"]
     content_filtering: true
-  
+
   tool_parameters:
     strict_typing: true
     range_validation: true
@@ -497,18 +497,18 @@ security_incident_response:
     - behavioral_anomaly_score: ">= 0.8"
     - validation_failure_rate: ">= 50% in conversation"
     - resource_exhaustion_attempt: "input_size > 2x normal"
-  
+
   response_actions:
     immediate:
       - log_security_event
       - increase_validation_strictness
       - limit_response_complexity
-    
+
     escalated:
       - notify_security_team
       - preserve_conversation_context
       - implement_enhanced_monitoring
-    
+
     critical:
       - terminate_session
       - block_source_temporarily
