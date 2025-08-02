@@ -34,10 +34,10 @@ customModes:
     - Infrastructure setup beyond Git configuration
 
     **Decision Matrix:**
-    - Complexity: Standard branching = Git Specialist, Custom workflows = Git + Technical Architect
-    - Scope: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
-    - Team Size: Individual/Small Team = Git Specialist, Large Team (6+) = Git + Team Lead
-    - Risk Level: Standard = Git Specialist, Regulated/Audit = Git + Security Engineer
+    - Workflow Complexity: Standard branching = Git Specialist, Custom workflows = Git + Technical Architect
+    - Repository Scope: Single repo = Git Specialist, Multi-repo = Git + Technical Architect
+    - Risk Level: Standard workflows = Git Specialist, Regulated/Audit = Git + Security Engineer
+    - Integration Requirements: Basic Git = Git Specialist, CI/CD integration = Git + DevOps Engineer
   description: Specialist for Git workflows, branching strategies, and version
     control optimization
   customInstructions: |-

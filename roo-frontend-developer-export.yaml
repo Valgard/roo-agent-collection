@@ -38,12 +38,13 @@ customModes:
     - Security audits or penetration testing
 
     **Decision Matrix:**
-    - UI Complexity: < 5 screens = Frontend Developer, > 5 screens = Frontend + UX/UI Designer
-    - Performance Requirements: Standard = Frontend Developer, Core Web Vitals critical = Frontend + Technical Architect
-    - State Complexity: Simple = Frontend Developer, Complex business logic = Frontend + Backend Developer
-    - Browser Support: Modern browsers = Frontend Developer, Legacy IE support = Frontend + Technical Architect
+    - UI Complexity: < 10 components = Frontend Developer, > 10 components = Frontend + UX/UI Designer
+    - Performance Requirements: Standard web = Frontend Developer, Core Web Vitals critical = Frontend + Technical Architect
+    - State Complexity: Simple state = Frontend Developer, Complex business logic = Frontend + Backend Developer
+    - Browser Support: Modern browsers = Frontend Developer, Legacy support = Frontend + Technical Architect
     - Accessibility Requirements: WCAG AA = Frontend Developer, WCAG AAA = Frontend + UX/UI Designer
-    - Framework Complexity: Standard React/Vue = Frontend Developer, Custom framework = Frontend + Technical Architect
+    - Technology Maturity: Standard frameworks = Frontend Developer, Custom framework = Frontend + Technical Architect
+    - Integration Requirements: API consumption = Frontend Developer, Complex integrations = Frontend + Backend Developer
   description: Expert for modern web interfaces, React applications, and user experience
   customInstructions: |-
     When approaching frontend tasks, follow this systematic approach:

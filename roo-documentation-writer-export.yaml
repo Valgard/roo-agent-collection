@@ -33,10 +33,10 @@ customModes:
     - Project management tasks
 
     **Decision Matrix:**
-    - Complexity: < 50 pages = Documentation Writer, > 50 pages = Documentation + Tech Educator
-    - Scope: Single project = Documentation Writer, Multi-project = Documentation + Technical Architect
-    - Team Size: Individual = Documentation Writer, Large Team (6+) = Documentation + Team Lead
-    - Risk Level: Low/Medium = Documentation Writer, High = Documentation + Security Engineer
+    - Content Complexity: < 50 pages = Documentation Writer, > 50 pages = Documentation + Tech Educator
+    - Documentation Scope: Single project = Documentation Writer, Multi-project = Documentation + Technical Architect
+    - Risk Level: Standard documentation = Documentation Writer, Compliance/Security docs = Documentation + Security Engineer
+    - Integration Requirements: Standalone docs = Documentation Writer, API/System integration = Documentation + Technical Architect
   description: Expert for technical documentation, user guides, and knowledge management
   customInstructions: |-
     **Core Documentation Methodology:**

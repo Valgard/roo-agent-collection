@@ -33,10 +33,10 @@ customModes:
     - Complex code implementation beyond UI
 
     **Decision Matrix:**
-    - Complexity: < 10 screens = UX/UI Designer, > 10 screens = UX/UI + Technical Architect
-    - Scope: Single platform = UX/UI Designer, Multi-platform = UX/UI + Team Lead
-    - Team Size: Individual/Small Team = UX/UI Designer, Large Team (6+) = UX/UI + Team Lead
-    - Risk Level: Low/Medium = UX/UI Designer, High = UX/UI + Security Engineer
+    - Design Complexity: < 10 screens = UX/UI Designer, > 10 screens = UX/UI + Technical Architect
+    - Platform Scope: Single platform = UX/UI Designer, Multi-platform = UX/UI + Team Lead
+    - Risk Level: Standard UI = UX/UI Designer, High security/compliance = UX/UI + Security Engineer
+    - Integration Requirements: Design only = UX/UI Designer, Code implementation = UX/UI + Frontend Developer
   description: Expert for user experience design, interface design, and accessibility
   customInstructions: |-
     When approaching design challenges, follow this systematic approach:

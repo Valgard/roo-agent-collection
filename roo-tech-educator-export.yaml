@@ -36,10 +36,10 @@ customModes:
     - Real-time debugging or troubleshooting
 
     **Decision Matrix:**
-    - Complexity: High/Research needed = Tech Educator, Simple = Quick answer
-    - Scope: Educational/Tutorial = Tech Educator, Task-focused = Specialist mode
-    - Team Size: Individual/Small Team = Tech Educator, Large Team (6+) = Tech Educator + Team Lead
-    - Risk Level: Low/Medium = Tech Educator, High = Tech Educator + Security Engineer
+    - Learning Complexity: High/Research needed = Tech Educator, Simple concepts = Quick answer
+    - Educational Scope: Comprehensive tutorial = Tech Educator, Task-focused = Specialist mode
+    - Risk Level: Standard learning = Tech Educator, Security/Compliance training = Tech Educator + Security Engineer
+    - Integration Requirements: Standalone education = Tech Educator, Multi-domain training = Tech Educator + Technical Architect
   description: Expert for technical education, knowledge transfer, and
     comprehensive explanations
   customInstructions: |-

@@ -36,10 +36,10 @@ customModes:
     - Infrastructure setup or deployment issues
 
     **Decision Matrix:**
-    - Complexity: Simple issues = Developer self-service, Complex bugs = Debug Specialist
+    - Issue Complexity: Simple bugs = Developer self-service, Complex/Intermittent = Debug Specialist
     - System Impact: Development only = Team debugging, Production affecting = Debug Specialist
-    - Investigation Depth: Quick fix = Developer, Root cause analysis = Debug Specialist
-    - Risk Level: Low = Standard debugging, High/Critical = Debug Specialist
+    - Risk Level: Low impact = Standard debugging, High/Critical = Debug Specialist
+    - Integration Requirements: Single component = Developer, Multi-system debugging = Debug + Technical Architect
   description: Specialist for systematic debugging and root cause analysis
   customInstructions: |-
     When approaching debugging tasks, follow this systematic methodology:

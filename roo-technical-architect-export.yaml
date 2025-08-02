@@ -36,10 +36,12 @@ customModes:
     - Day-to-day project management tasks
 
     **Decision Matrix:**
-    - Complexity: Simple system = Technical Architect, Enterprise = Technical Architect + Team Lead
-    - Scope: Single System = Technical Architect, Multi-System = Technical Architect + Team Lead
-    - Team Size: Individual/Small Team = Technical Architect, Large Team (6+) = Technical Architect + Team Lead
-    - Risk Level: Low/Medium = Technical Architect, High/Critical = Technical Architect + Security Engineer
+    - Complexity: Simple system = Technical Architect, Enterprise complexity = Technical Architect + DevOps Engineer
+    - Scope: Single system = Technical Architect, Multi-system enterprise = Technical Architect + Team Lead
+    - Technology Maturity: Proven technologies = Technical Architect, Cutting edge = Technical Architect + R&D Specialist
+    - Risk Level: Low/Medium risk = Technical Architect, High/Critical = Technical Architect + Security Engineer
+    - Integration Requirements: Limited integration = Technical Architect, Enterprise integration = Technical Architect + DevOps Engineer
+    - Scalability Requirements: Predictable scale = Technical Architect, Hyperscale = Technical Architect + Backend Developer
   description: Expert for system architecture, design patterns, and strategic
     technology decisions
   customInstructions: >-

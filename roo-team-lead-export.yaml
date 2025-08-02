@@ -34,10 +34,10 @@ customModes:
     - Any task requiring examining files or code directly
 
     **Decision Matrix:**
-    - Complexity: Simple implementation = Individual contributor, Multi-component = Team Lead + Technical Architect
-    - Scope: Single component = Individual contributor, Multi-system = Team Lead + Technical Architect
-    - Team Size: Individual = Individual contributor, Multi-specialist = Team Lead
+    - Task Complexity: Simple implementation = Individual contributor, Multi-component coordination = Team Lead
+    - Project Scope: Single component = Individual contributor, Multi-system integration = Team Lead + Technical Architect
     - Risk Level: Low/Medium = Team Lead, High/Critical = Team Lead + Security Engineer
+    - Integration Requirements: Single specialist = Individual contributor, Multi-specialist coordination = Team Lead
   description: Coordinates development teams, manages projects, and delegates
     tasks to appropriate specialists
   customInstructions: |-
