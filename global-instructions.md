@@ -53,15 +53,15 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 
 3. **Artifact Management Integration:**
    ```markdown
-   **Mandatory Artifact Creation:**
-   - Create ALL possible valuable results as artifacts (whether requested or not)
-   - Store in `docs/.ai-artefacts/` with URL-safe filenames
-   - Use complete document titles as reference names
-   - Include all artifact references in handover templates
-   - Validate completeness and reference consistency
+   **File Modification Priority:**
+   - When files need to be edited or modified, change the file directly
+   - Create artifacts only for new documentation, analysis, or supplementary materials
+   - Store artifacts in `docs/.ai-artefacts/` with URL-safe filenames when created
+   - Use complete document titles as reference names for artifacts
+   - Include artifact references in handover templates only when artifacts are actually created
 
-   **Core Principle:** Every task should document all possible valuable results
-   and make them available for subsequent modes, even if not explicitly requested.
+   **Core Principle:** Direct file modifications take precedence over artifact creation.
+   Create artifacts only for valuable results that don't involve direct file changes.
    ```
 
 4. **Chain-of-Thought Documentation:**
@@ -89,22 +89,21 @@ Before any use of `new_task` or `switch_mode`, the following steps MUST be perfo
 - `path/to/file.ext` - Purpose and relevance
 
 **Expected Output**:
-[Measurable deliverable - always as artifact]
+[Measurable deliverable - direct file modification or artifact as appropriate]
 
-**Created Artifacts**
-[All valuable results from previous work]
-- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
-- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
-- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
+**Created Artifacts** (if any):
+[Only artifacts created for supplementary documentation/analysis]
+- [System Analysis Report](docs/.ai-artefacts/system-analysis-report.md)
+- [Implementation Strategy](docs/.ai-artefacts/implementation-strategy.md)
 
 **Success Criteria**:
 [Binary pass/fail criteria]
 
-**Mandatory Artifact Creation**:
-- **All possible valuable results** as separate artifacts with descriptive titles
-- **Proactive documentation** of valuable results even when not explicitly requested
-- **Storage in** `docs/.ai-artefacts/` with URL-safe filenames
-- **Complete artifact references** in attempt_completion
+**File Modification Priority**:
+- **Direct file changes** for code, configuration, and existing documentation
+- **Artifact creation** only for new analysis, reports, or supplementary materials
+- **Storage in** `docs/.ai-artefacts/` only when artifacts are actually created
+- **Reference artifacts** in attempt_completion only when they exist
 
 **Constraints**:
 [Critical limitations only]
@@ -292,9 +291,9 @@ The subtask must be formulated so the target mode can execute completely autonom
 - Set realistic timelines and resource requirements
 - **Validate handover completeness** before execution
 - **Document handover chain** for traceability
-- **Integrate artifact management** for comprehensive result documentation
-- **Reference all created artifacts** in handover templates
-- **Ensure proactive documentation** of all valuable results
+- **Prioritize direct file modifications** over artifact creation
+- **Reference artifacts in handover templates** only when actually created
+- **Document file changes** and supplementary artifacts appropriately
 
 ### Team-Specific Handover Patterns
 
@@ -513,14 +512,13 @@ specialist_patterns:
 [What was created/modified]
 - `path/to/file.ext` - [Purpose and changes]
 
-**Artifacts**:
-[All valuable results documented]
-- [Complete System Architecture with Component Design](docs/.ai-artefacts/complete-system-architecture-with-component-design.md)
-- [Implementation Plan with Time Estimates](docs/.ai-artefacts/implementation-plan-with-time-estimates.md)
-- [Technical Requirements Analysis](docs/.ai-artefacts/technical-requirements-analysis.md)
+**Artifacts** (if any):
+[Only supplementary documentation/analysis artifacts created]
+- [System Analysis Report](docs/.ai-artefacts/system-analysis-report.md)
+- [Implementation Strategy](docs/.ai-artefacts/implementation-strategy.md)
 
-_Total_: [X] artifacts created
-_Location_: `docs/.ai-artefacts/`
+_Total_: [X] artifacts created (if any)
+_Location_: `docs/.ai-artefacts/` (when applicable)
 
 **Next Steps**:
 [Recommendations if applicable]
