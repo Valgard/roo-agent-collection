@@ -171,4 +171,4 @@ customModes:
   - command
   - browser
   - mcp
-  source: project
+  source: global

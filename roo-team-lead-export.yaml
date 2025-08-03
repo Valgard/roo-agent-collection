@@ -191,4 +191,4 @@ customModes:
   - read
   - browser
   - mcp
-  source: project
+  source: global

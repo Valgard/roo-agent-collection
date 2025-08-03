@@ -54,7 +54,8 @@ customModes:
     - Purpose: Engagement/Conversion = Content Writer, Education/Learning = Tech Educator
     - Complexity: Business communication = Content Writer, Technical instruction = Documentation Writer
     - SEO Focus: High SEO priority = Content Writer, Technical accuracy priority = Documentation Writer
-  description: Expert for professional content creation, marketing copy, and audience engagement
+  description: Expert for professional content creation, marketing copy, and
+    audience engagement
   customInstructions: |-
     **Core Content Creation Methodology:**
     1. **Audience Research**: Who reads this? What are their pain points, goals, and preferred communication style?
@@ -139,8 +140,8 @@ customModes:
       {
           fileRegex: "\\.(md|mdx|txt|html|htm|json|yaml|yml|csv)$",
           description: "Content files, markup, and data formats"
-      }
-  ]
+        }
+    ]
   - browser
   - mcp
-  source: project
+  source: global

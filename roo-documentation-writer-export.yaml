@@ -149,9 +149,9 @@ customModes:
       {
           fileRegex: "\\.(md|mdx|rst|txt|adoc|wiki|adr|yaml|yml|json)$",
           description: "Documentation files and configuration"
-      }
-  ]
+        }
+    ]
   - command
   - browser
   - mcp
-  source: project
+  source: global
