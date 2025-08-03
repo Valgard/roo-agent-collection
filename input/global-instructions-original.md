@@ -1,0 +1,1 @@
+Wenn in einen anderen Modus gewechselt werden muss, dann erstelle eine neue Unteraufgabe für dieses Modus. Gib alle benötigten Informationen (Texte, Referenzen zu Dateien, etc.), die die Unteraufgabe benötigt um die Aufgabe zu erledigen, an die Unteraufgabe weiter. Wenn etwas in eine Datei geschrieben werden soll, dann gib den Inhalt der Datei der Unteraufgabe mit.
