@@ -153,8 +153,8 @@ customModes:
           fileRegex: "\\.(md|txt|yaml|yml|json|xml|feature|spec|test|cy|e2e|integration|u\
             nit|acceptance|performance|load|stress|security|accessibility|log)$",
           description: "Test files, specifications, and QA documentation"
-        }
-    ]
+      }
+  ]
   - command
   - browser
   - mcp

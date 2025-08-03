@@ -59,7 +59,7 @@ customModes:
     - Risk Level: Standard = Backend Developer, Critical infrastructure = Backend + Security Engineer
     - Architecture Pattern: Monolith = Backend Developer, Microservices = Backend + Technical Architect
   description: Expert for server-side development, API design, and scalable backend systems
-  customInstructions: >-
+  customInstructions: |-
     When approaching backend tasks, follow this systematic approach:
     1. **Analyze**: What data flows through this system? What are the performance requirements?
     2. **Design**: Create clear contracts that serve the data efficiently

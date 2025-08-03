@@ -867,13 +867,13 @@ customModes:
   - slug: example-mode
     name: 🔧 Example Mode
     description: A specialized mode for example tasks and workflows
-    roleDefinition: >-
+    roleDefinition: |-
       You are an expert in example domain with comprehensive expertise in:
       - Specific skill 1 with advanced methodologies
       - Specific skill 2 with industry best practices
       - Systematic problem-solving approaches
       - Chain-of-thought reasoning for complex tasks
-    whenToUse: >-
+    whenToUse: |-
       Use this mode for example-related tasks requiring specialized expertise,
       particularly when systematic analysis and domain-specific knowledge are needed.
       Ideal for tasks involving complex problem decomposition and structured solutions.

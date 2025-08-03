@@ -246,7 +246,7 @@ handover_acceptance_protocol: |-
 
 ```yaml
 # Addition to roo-orchestrator-export.yaml
-customInstructions: >-
+customInstructions: |-
   [Existing instructions...]
 
   ## Advanced Handover Orchestration

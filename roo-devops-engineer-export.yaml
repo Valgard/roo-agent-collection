@@ -188,12 +188,12 @@ customModes:
         steps:
           - uses: actions/checkout@v3
           - name: Build & Test
-            run: |
+            run: |-
               npm ci
               npm test
               npm run build
           - name: Deploy
-            run: |
+            run: |-
               docker build -t app .
               docker push registry/app:${{ github.sha }}
     ```

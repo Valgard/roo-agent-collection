@@ -243,8 +243,8 @@ customModes:
             |crt|policy|rules|log)$",
           description: "Security documentation, configuration files, audit reports,
             certificates, and security policies"
-        }
-    ]
+      }
+  ]
   - command
   - browser
   - mcp
