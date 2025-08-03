@@ -67,23 +67,109 @@ A comprehensive collection of 14 specialized modes for RooCode that form a compl
 
 This project provides a complete software development team through specialized RooCode modes, each designed to handle specific aspects of the development lifecycle. The team follows agile methodologies and emphasizes collaboration, quality, and continuous improvement.
 
+## 🎯 Core Principles
+
+RooCode operates on several foundational principles that ensure effective collaboration and high-quality outcomes:
+
+### 🔄 Autonomous Collaboration
+Each team member operates independently within their expertise area while maintaining seamless communication through structured handovers and clear documentation.
+
+### 📋 Task-Oriented Focus
+Every interaction is designed to accomplish specific, measurable outcomes with clear success criteria and deliverable artifacts.
+
+### 🏗️ Incremental Development
+Complex projects are broken down into manageable phases with continuous validation and iterative improvement.
+
+### 🔒 Quality Assurance
+Built-in quality gates ensure that all deliverables meet professional standards before handoff or completion.
+
+### 🎨 Adaptive Workflows
+The system adapts to project requirements, automatically selecting appropriate team members and workflows based on task complexity and scope.
+
+## 🏛️ System Architecture
+
+### Rule Hierarchy & Conflict Resolution
+
+RooCode follows a strict priority hierarchy to resolve conflicts between competing requirements:
+
+1. **SYSTEM INTEGRITY** - Core system functionality and safety
+2. **TASK CONTINUITY** - Ensure task completion through proper escalation paths
+3. **MODE BOUNDARIES** - Respect expertise areas and tool restrictions
+4. **QUALITY GATES** - Maintain standards and validation requirements
+5. **EFFICIENCY** - Optimize performance and resource usage
+
+### Task Continuity Framework
+
+**Critical Rule**: Ensure task completion through proper decomposition and escalation.
+
+- **Simple Tasks**: Execute directly within current mode
+- **Moderate Tasks**: Use todo lists and consider delegation
+- **Complex Tasks**: Mandatory escalation to Team Lead mode (`orchestrator`)
+
+### Quality Standards
+
+#### Core Quality Gates
+- **Completeness**: All requested deliverables provided
+- **Accuracy**: Implementation meets requirements
+- **Autonomy**: Task completed with minimal external clarification
+
+#### Mode-Specific Standards
+- **Code**: Functional, tested, documented
+- **Architecture**: Clear design, implementation guidance
+- **Review**: Quality assessment, actionable feedback
+- **Team Lead**: Coordination summary, next steps
+
+### Handover System
+
+All mode transitions use standardized templates to ensure complete context transfer:
+
+#### Handover Template Structure
+```markdown
+# Task
+[Specific, actionable description]
+
+**Mode**: [Target mode slug]
+
+## Context
+[Essential background]
+
+## Files
+[Required files with purpose]
+
+## Expected Outcomes
+[Measurable deliverables]
+
+## Success Criteria
+[Binary pass/fail criteria]
+
+## Constraints
+[Critical limitations]
+```
+
+#### Quality Score Scale
+- **5 - Excellent**: Exceeds requirements, production-ready
+- **4 - Good**: Meets all requirements, minor optimizations possible
+- **3 - Satisfactory**: Meets core requirements, improvements recommended
+- **2 - Needs Improvement**: Significant issues, requires revision
+- **1 - Poor**: Major flaws, substantial rework required
+
 ### Team Structure
 
 | Emoji | Name                 | Slug                   | Primary Function                                   |
 | ----- | -------------------- | ---------------------- | -------------------------------------------------- |
-| 👔     | Team Lead            | `team-lead`            | Project coordination and task delegation           |
-| 🚀     | Full-Stack Developer | `fullstack-developer`  | Complete web application development               |
+| 👔     | Team Lead            | `orchestrator`         | Project coordination and task delegation           |
+| 🚀     | Full-Stack Developer | `code`                 | Complete web application development               |
 | 🔧     | Backend Developer    | `backend-developer`    | Server-side development and APIs                   |
 | 🎨     | Frontend Developer   | `frontend-developer`   | Client-side development and UI                     |
-| 🏛️     | Technical Architect  | `technical-architect`  | System design and architecture                     |
+| 🏛️     | Technical Architect  | `architect`            | System design and architecture                     |
 | 🔄     | DevOps Engineer      | `devops-engineer`      | Deployment and infrastructure                      |
 | 🧪     | QA Engineer          | `qa-engineer`          | Quality assurance and testing                      |
 | 🔐     | Security Engineer    | `security-engineer`    | Security analysis and protection                   |
 | 🎯     | UX/UI Designer       | `ux-ui-designer`       | User experience and interface design               |
 | 👁️     | Code Reviewer        | `code-reviewer`        | Code quality analysis                              |
 | 🔀     | Git Specialist       | `git-specialist`       | Git workflows and version control                  |
-| 🐛     | Debug Specialist     | `debug-specialist`     | Systematic debugging and root cause analysis       |
-| 📚     | Tech Educator        | `tech-educator`        | Technical education and comprehensive explanations |
+| 🐛     | Debug Specialist     | `debug`                | Systematic debugging and root cause analysis       |
+| 📚     | Tech Educator        | `ask`                  | Technical education and comprehensive explanations |
 | 📝     | Documentation Writer | `documentation-writer` | Technical documentation and knowledge management   |
 
 ## Installation
@@ -122,19 +208,19 @@ RooCode v3.18+ offers flexible installation options. Choose the method that best
 **Perfect for:** Advanced users, selective mode installation, granular control
 
 1. **Import individual YAML files from the directory:**
-   - [`roo-team-lead-export.yaml`](roo-team-lead-export.yaml)
-   - [`roo-fullstack-developer-export.yaml`](roo-fullstack-developer-export.yaml)
+   - [`roo-team-lead-export.yaml`](roo-team-lead-export.yaml) (slug: `orchestrator`)
+   - [`roo-fullstack-developer-export.yaml`](roo-fullstack-developer-export.yaml) (slug: `code`)
    - [`roo-backend-developer-export.yaml`](roo-backend-developer-export.yaml)
    - [`roo-frontend-developer-export.yaml`](roo-frontend-developer-export.yaml)
-   - [`roo-technical-architect-export.yaml`](roo-technical-architect-export.yaml)
+   - [`roo-technical-architect-export.yaml`](roo-technical-architect-export.yaml) (slug: `architect`)
    - [`roo-devops-engineer-export.yaml`](roo-devops-engineer-export.yaml)
    - [`roo-qa-engineer-export.yaml`](roo-qa-engineer-export.yaml)
    - [`roo-security-engineer-export.yaml`](roo-security-engineer-export.yaml)
    - [`roo-ux-ui-designer-export.yaml`](roo-ux-ui-designer-export.yaml)
    - [`roo-code-reviewer-export.yaml`](roo-code-reviewer-export.yaml)
    - [`roo-git-specialist-export.yaml`](roo-git-specialist-export.yaml)
-   - [`roo-debug-specialist-export.yaml`](roo-debug-specialist-export.yaml)
-   - [`roo-tech-educator-export.yaml`](roo-tech-educator-export.yaml)
+   - [`roo-debug-specialist-export.yaml`](roo-debug-specialist-export.yaml) (slug: `debug`)
+   - [`roo-tech-educator-export.yaml`](roo-tech-educator-export.yaml) (slug: `ask`)
    - [`roo-documentation-writer-export.yaml`](roo-documentation-writer-export.yaml)
 
 2. **Import Methods:**
@@ -197,10 +283,10 @@ This allows you to:
 - **Communication:** Stakeholder alignment, requirement clarification, progress reporting
 
 **Primary Responsibilities:**
-- Project planning using [`update_todo_list`](relative/file/path.ext:line) to break down complex requests into manageable tasks
-- Strategic delegation using [`new_task`](relative/file/path.ext:line) with standardized handover templates
+- Project planning using [`update_todo_list`](update_todo_list) to break down complex requests into manageable tasks
+- Strategic delegation using [`new_task`](new_task) with standardized handover templates
 - Progress coordination and tracking across multiple specialists and work streams
-- Communication and requirement clarification using [`ask_followup_question`](relative/file/path.ext:line)
+- Communication and requirement clarification using [`ask_followup_question`](ask_followup_question)
 
 **When to Use:**
 - Starting new projects requiring coordination of multiple specialists
@@ -1056,61 +1142,127 @@ When switching modes, create fully specified subtasks using standardized templat
 
 **New Web Application (Coordinated Sequential Pattern):**
 ```
-Team Lead → Technical Architect → Team Lead → UX/UI Designer → Team Lead →
-Full-Stack Developer → Team Lead → QA Engineer → Team Lead → DevOps Engineer →
-Team Lead → Code Reviewer
+orchestrator → architect → orchestrator → ux-ui-designer → orchestrator →
+code → orchestrator → qa-engineer → orchestrator → devops-engineer →
+orchestrator → code-reviewer
 ```
-1. **Team Lead** → analyzes requirements, creates comprehensive project plan
-2. **Technical Architect** → designs system architecture with detailed specifications
-3. **Team Lead** → reviews architecture, coordinates with stakeholders, plans implementation
-4. **UX/UI Designer** → creates interface designs based on architecture
-5. **Team Lead** → validates design alignment, coordinates development approach
-6. **Full-Stack Developer** → implements core functionality following architecture
-7. **Team Lead** → reviews implementation progress, coordinates quality assurance
-8. **QA Engineer** → develops and executes comprehensive testing strategy
-9. **Team Lead** → validates quality standards, coordinates deployment preparation
-10. **DevOps Engineer** → sets up deployment pipeline and infrastructure
-11. **Team Lead** → coordinates final review and deployment approval
-12. **Code Reviewer** → conducts final quality assessment and approval
+1. **Team Lead** (`orchestrator`) → analyzes requirements, creates comprehensive project plan
+2. **Technical Architect** (`architect`) → designs system architecture with detailed specifications
+3. **Team Lead** (`orchestrator`) → reviews architecture, coordinates with stakeholders, plans implementation
+4. **UX/UI Designer** (`ux-ui-designer`) → creates interface designs based on architecture
+5. **Team Lead** (`orchestrator`) → validates design alignment, coordinates development approach
+6. **Full-Stack Developer** (`code`) → implements core functionality following architecture
+7. **Team Lead** (`orchestrator`) → reviews implementation progress, coordinates quality assurance
+8. **QA Engineer** (`qa-engineer`) → develops and executes comprehensive testing strategy
+9. **Team Lead** (`orchestrator`) → validates quality standards, coordinates deployment preparation
+10. **DevOps Engineer** (`devops-engineer`) → sets up deployment pipeline and infrastructure
+11. **Team Lead** (`orchestrator`) → coordinates final review and deployment approval
+12. **Code Reviewer** (`code-reviewer`) → conducts final quality assessment and approval
+
+### Example Workflow: Building a Web Application
+
+1. **Planning Phase** - Use `architect` mode to design the system architecture
+2. **Implementation Phase** - Switch to `code` mode for development
+3. **Quality Assurance** - Use `code-reviewer` mode for code review
+4. **Testing** - Switch to `qa-engineer` mode for comprehensive testing
+5. **Deployment** - Use `devops-engineer` mode for deployment setup
+
+### Mode Switching Examples
+
+```bash
+# Start with architecture planning
+roo architect "Design a scalable e-commerce platform architecture"
+
+# Switch to implementation
+roo code "Implement the user authentication system based on the architecture"
+
+# Review the implementation
+roo code-reviewer "Review the authentication implementation for security and best practices"
+
+# Set up deployment
+roo devops-engineer "Create CI/CD pipeline for the e-commerce platform"
+```
+
+### Complex Task Orchestration
+
+For complex projects requiring multiple specialists, use the Team Lead mode (`orchestrator`) for coordination:
+
+```bash
+# Coordinate complex multi-phase project
+roo orchestrator "Build a complete e-commerce platform with microservices architecture, including frontend, backend, database design, security implementation, and deployment pipeline"
+```
+
+The Team Lead will:
+- Break down the task into manageable subtasks
+- Delegate to appropriate specialist modes using `new_task` tool
+- Track progress using `update_todo_list` tool
+- Synthesize results into comprehensive overview
+- Ensure quality gates and handover requirements are met
 
 **API Development (Sequential Pattern):**
 ```
-Team Lead → Technical Architect → Backend Developer → Security Engineer →
-QA Engineer → Code Reviewer
+orchestrator → architect → backend-developer → security-engineer →
+qa-engineer → code-reviewer
 ```
-1. **Team Lead** → breaks down API requirements with complete context
-2. **Technical Architect** → designs API architecture and contracts
-3. **Backend Developer** → implements API endpoints with full specifications
-4. **Security Engineer** → conducts comprehensive security review
-5. **QA Engineer** → creates and executes API tests
-6. **Code Reviewer** → performs final code quality review
+1. **Team Lead** (`orchestrator`) → breaks down API requirements with complete context
+2. **Technical Architect** (`architect`) → designs API architecture and contracts
+3. **Backend Developer** (`backend-developer`) → implements API endpoints with full specifications
+4. **Security Engineer** (`security-engineer`) → conducts comprehensive security review
+5. **QA Engineer** (`qa-engineer`) → creates and executes API tests
+6. **Code Reviewer** (`code-reviewer`) → performs final code quality review
 
 **Frontend Feature (Parallel Pattern):**
 ```
-Team Lead → UX/UI Designer (parallel with) Technical Architect
+orchestrator → ux-ui-designer (parallel with) architect
           ↓
-Team Lead → Frontend Developer → QA Engineer → Code Reviewer
+orchestrator → frontend-developer → qa-engineer → code-reviewer
 ```
-1. **Team Lead** → analyzes feature requirements, delegates parallel tasks
-2. **UX/UI Designer** + **Technical Architect** → work concurrently on design and architecture
-3. **Team Lead** → coordinates integration of design and architecture outputs
-4. **Frontend Developer** → implements components with complete context
-5. **QA Engineer** → creates and executes UI tests
-6. **Code Reviewer** → reviews implementation quality
+1. **Team Lead** (`orchestrator`) → analyzes feature requirements, delegates parallel tasks
+2. **UX/UI Designer** (`ux-ui-designer`) + **Technical Architect** (`architect`) → work concurrently on design and architecture
+3. **Team Lead** (`orchestrator`) → coordinates integration of design and architecture outputs
+4. **Frontend Developer** (`frontend-developer`) → implements components with complete context
+5. **QA Engineer** (`qa-engineer`) → creates and executes UI tests
+6. **Code Reviewer** (`code-reviewer`) → reviews implementation quality
 
 **Complex Project (Multi-Pattern Coordination):**
 ```
-Team Lead → Technical Architect → Team Lead → [Parallel Execution]
-                                            → Backend Developer
-                                            → Frontend Developer
-                                            → DevOps Engineer
+orchestrator → architect → orchestrator → [Parallel Execution]
+                                        → backend-developer
+                                        → frontend-developer
+                                        → devops-engineer
           ↓ [Synchronization Point]
-Team Lead → Security Engineer → Team Lead → QA Engineer → Team Lead → Code Reviewer
+orchestrator → security-engineer → orchestrator → qa-engineer → orchestrator → code-reviewer
 ```
 - **Phase 1**: Architecture design with Team Lead coordination
 - **Phase 2**: Parallel implementation across specialists
 - **Phase 3**: Security review and quality assurance
 - **Phase 4**: Final integration and deployment approval
+
+### Debugging and Problem Resolution Workflows
+
+**Critical Bug Investigation:**
+```bash
+# Start with systematic debugging
+roo debug "Investigate intermittent database connection failures in production"
+
+# If architectural issues are discovered
+roo architect "Analyze database connection pooling architecture for scalability issues"
+
+# Implement fixes
+roo backend-developer "Implement connection pool optimization based on architectural analysis"
+```
+
+**Performance Optimization:**
+```bash
+# Coordinate performance investigation
+roo orchestrator "Investigate and resolve application performance bottlenecks affecting user experience"
+```
+
+The Team Lead will coordinate:
+- Performance profiling with Debug Specialist (`debug`)
+- Architecture review with Technical Architect (`architect`)
+- Implementation with Backend Developer (`backend-developer`)
+- Testing validation with QA Engineer (`qa-engineer`)
 
 ## Best Practices
 
