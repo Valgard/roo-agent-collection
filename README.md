@@ -1,6 +1,6 @@
 # Roo Code Agile Software Development Team
 
-A comprehensive collection of 15 specialized modes for RooCode that form a complete agile software development team. The system is built around an **8-member Standard Team** that handles most development scenarios, with **7 additional Specialization Roles** available for specific requirements. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
+A comprehensive collection of 15 specialized modes for RooCode that form a complete agile software development team. The system is built around an Standard Team** that handles most development scenarios, with **additional Specialization Roles** available for specific requirements. Each mode represents a specific role with distinct expertise, responsibilities, and permissions, enabling efficient collaboration and high-quality software delivery.
 
 ## Quick Start
 
@@ -24,8 +24,9 @@ A comprehensive collection of 15 specialized modes for RooCode that form a compl
 
 ### 🏛️ Team Structure
 
-**Standard Team (8 Core Roles):**
+**Standard Team:**
 The foundation of every RooCode project, designed to handle 90% of development scenarios efficiently:
+
 - **Project Coordination**: Team Lead orchestrates workflows and delegates tasks
 - **System Design**: Technical Architect provides strategic technical direction
 - **Implementation**: Full-Stack Developer handles end-to-end development
@@ -33,8 +34,9 @@ The foundation of every RooCode project, designed to handle 90% of development s
 - **Problem Solving**: Debug Specialist handles systematic issue resolution
 - **Knowledge Transfer**: Tech Educator and Documentation Writer manage learning and documentation
 
-**Specialization Roles (7 Additional Experts):**
+**Specialization Roles:**
 Extended capabilities for specific requirements and complex enterprise scenarios:
+
 - **Focused Development**: Backend, Frontend, DevOps, and Security specialists
 - **User Experience**: UX/UI Designer for interface and user experience design
 - **Process Management**: Git Specialist and Content Writer for specialized workflows
@@ -55,7 +57,7 @@ Extended capabilities for specific requirements and complex enterprise scenarios
 
 ## Team Members
 
-### 🏛️ Standard Team (8 Core Roles)
+### 🏛️ Standard Team
 *Recommended starting point - handles 90% of development scenarios*
 
 | Role                        | Slug                   | Primary Function                                 | When to Use                                                                   |
@@ -69,7 +71,7 @@ Extended capabilities for specific requirements and complex enterprise scenarios
 | 📚 **Tech Educator**        | `ask`                  | Technical education and explanations             | Complex concept explanation, comprehensive documentation, technology research |
 | 📝 **Documentation Writer** | `documentation-writer` | Technical documentation and knowledge management | API docs, README files, knowledge bases, onboarding materials                 |
 
-### 🔧 Specialization Roles (7 Additional Experts)
+### 🔧 Specialization Roles
 *Extended capabilities for specific requirements and enterprise scenarios*
 
 | Role                        | Slug                   | Primary Function                                 | When to Use                                                                   |
@@ -102,6 +104,7 @@ All mode transitions use standardized templates for complete context transfer:
 
 ### Prerequisites
 - **RooCode v3.18+** (required for YAML configuration support)
+- **RooCode v3.25.4+** (recommended for automatic AGENTS.md integration)
 - Access to RooCode modes configuration (UI or file-based)
 
 ### Step 1: Import Global Instructions
@@ -342,6 +345,249 @@ modes/
 - **Escalation Efficiency**: Complex tasks escalated within 3 steps
 - **Context Preservation**: Zero information loss during handovers
 - **Handover Success**: ≥95% standard, ≥97% advanced patterns
+
+## Project-Specific Configuration with AGENTS.md
+
+### 📋 Overview
+
+**AGENTS.md** is a standardized system for project-specific configuration of AI coding agents. It enables the definition of project-specific rules, coding standards, and workflows that are automatically considered by all RooCode modes.
+
+**Why use AGENTS.md?**
+- **🎯 Project-Specific Standards**: Define specific coding conventions for your project
+- **🔄 Automatic Integration**: All RooCode modes automatically read and follow AGENTS.md rules
+- **📚 Central Documentation**: A single location for all project-specific development guidelines
+- **🏗️ Consistent Quality**: Ensure all team members follow the same standards
+
+### 🚀 Quick Start
+
+1. **Copy Template**: Use [`AGENTS.md.template`](AGENTS.md.template) as starting point
+2. **Customize**: Edit the file according to your project requirements
+3. **Place**: Save the file as `AGENTS.md` in the project root
+4. **Activate**: RooCode automatically detects and uses the configuration
+
+```bash
+# Quick start - Copy and customize template
+cp AGENTS.md.template AGENTS.md
+# Edit AGENTS.md according to your project requirements
+```
+
+> **💡 RooCode 3.25.4+ Automatic Integration**
+> Starting with RooCode version 3.25.4, `AGENTS.md` is automatically loaded at project startup and integrated into all modes. No manual configuration required!
+
+### 📁 File Placement and Detection
+
+**Agent Rules Specification (RFC 2119 compliant):**
+
+- **MUST**: RooCode modes **must** search for `AGENTS.md` in the project root
+- **SHOULD**: Contents **should** be integrated into the agent context
+- **MAY**: Modes **may** additionally search for `AGENTS.md` in the current working directory
+
+**Detection Order:**
+1. **Project Root**: `/path/to/project/AGENTS.md` (highest priority)
+2. **Working Directory**: `./AGENTS.md` (if present)
+3. **Combination**: Both files are combined when both exist
+
+### 🛠️ Configuration Hierarchy
+
+RooCode follows this priority order:
+
+```
+AGENTS.md (highest priority)
+    ↓
+Mode-specific configuration
+    ↓
+Global Instructions
+    ↓
+Workspace settings (lowest priority)
+```
+
+**Practical Meaning:**
+- **AGENTS.md overrides** all other configurations
+- **Project-specific rules** take precedence over global settings
+- **Consistent application** across all modes
+
+### 📝 Template Structure and Customization
+
+The [`AGENTS.md.template`](AGENTS.md.template) contains predefined sections:
+
+#### **Code Quality Standards**
+```markdown
+## Code Quality
+
+### Language-Specific Standards
+
+#### JavaScript/TypeScript
+- Use strict TypeScript configuration
+- Prefer `const` over `let`, avoid `var`
+- Use async/await over Promise chains
+- Tools: ESLint, Prettier, TSConfig strict mode
+
+#### Python
+- Follow PEP 8 with 88-character line length
+- Use type hints for all functions
+- Prefer f-strings over .format()
+- Tools: Pylint, Black, mypy
+```
+
+#### **Additional Standards**
+- **Database Design**: Naming conventions, indexing, normalization
+- **API Design**: RESTful principles, versioning, documentation
+- **Performance**: Caching strategies, optimization guidelines
+- **Accessibility**: WCAG compliance, semantic HTML
+
+### 🔧 Customization Examples
+
+#### **Project-Specific Additions**
+
+```markdown
+# AGENTS.md - My E-Commerce Project
+
+## Project-Specific Rules
+
+### Architecture Patterns
+- Use microservices architecture with Docker containers
+- Implement event-driven communication between services
+- Follow Domain-Driven Design (DDD) principles
+
+### Database Standards
+- Use PostgreSQL for transactional data
+- Use Redis for caching and session storage
+- Implement database migrations with Flyway
+
+### API Guidelines
+- All APIs must follow OpenAPI 3.0 specification
+- Implement rate limiting (100 requests/minute per user)
+- Use JWT tokens for authentication
+- Version APIs using URL versioning (/api/v1/)
+
+### Testing Requirements
+- Minimum 80% code coverage for all services
+- Integration tests for all API endpoints
+- End-to-end tests for critical user journeys
+- Performance tests for high-traffic endpoints
+```
+
+#### **Framework-Specific Configuration**
+
+```markdown
+### React/Next.js Standards
+- Use functional components with hooks
+- Implement proper error boundaries
+- Use Next.js App Router for routing
+- Optimize images with next/image component
+- Tools: ESLint React plugin, React Testing Library
+
+### Node.js/Express Standards
+- Use Express.js with TypeScript
+- Implement proper error handling middleware
+- Use Helmet.js for security headers
+- Validate input with Joi or Zod
+- Tools: Nodemon, Jest, Supertest
+```
+
+### 🔄 Integration with RooCode Modes
+
+**Automatic Detection:**
+All RooCode modes automatically check for `AGENTS.md` and integrate the contents:
+
+```yaml
+# Example: How modes use AGENTS.md
+mode_behavior:
+  startup_check:
+    - check_project_root_for_agents_md: true
+    - load_and_parse_content: true
+    - integrate_with_system_instructions: true
+  
+  priority_order:
+    1: "AGENTS.md content"
+    2: "Mode-specific instructions"
+    3: "Global instructions"
+    4: "Default behavior"
+```
+
+**Practical Application:**
+- **Code Mode**: Follows coding standards from AGENTS.md
+- **Architect Mode**: Considers architecture guidelines
+- **QA Engineer**: Applies testing standards
+- **Documentation Writer**: Follows documentation conventions
+
+### 🎯 Best Practices
+
+#### **Content Creation**
+- **Be Specific**: Concrete rules instead of vague guidelines
+- **Use Examples**: Code examples for better understanding
+- **Define Tools**: Specify specific tools and configurations
+- **Keep Current**: Regular updates when project changes
+
+#### **Structure**
+```markdown
+# Recommended AGENTS.md Structure
+
+## Code Quality
+### Language-Specific Standards
+### Framework Guidelines
+
+## Architecture Standards
+### Design Patterns
+### Service Communication
+
+## Development Workflow
+### Git Workflow
+### Code Review Process
+### Deployment Pipeline
+
+## Testing Strategy
+### Unit Testing
+### Integration Testing
+### Performance Testing
+
+## Documentation Standards
+### API Documentation
+### Code Comments
+### README Guidelines
+```
+
+#### **Maintenance and Updates**
+- **Version Control**: Manage AGENTS.md in Git
+- **Team Reviews**: Validate changes through code reviews
+- **Documentation**: Document changes in commit messages
+- **Communication**: Inform team about important changes
+
+### 🔍 Troubleshooting
+
+#### **Common Issues**
+
+**Problem**: AGENTS.md not detected
+```bash
+# Solution: Check file placement
+ls -la AGENTS.md  # Must be in project root
+pwd               # Check current directory
+```
+
+**Problem**: Rules not being followed
+```markdown
+# Solution: Check syntax and format
+- Use valid Markdown
+- No special metadata required
+- Use clear, natural language
+```
+
+**Problem**: Conflicts between AGENTS.md and global rules
+```yaml
+# Solution: Understand priority order
+priority:
+  1: AGENTS.md (overrides everything)
+  2: Mode-specific configuration
+  3: Global Instructions
+  4: Default behavior
+```
+
+### 📚 Further Resources
+
+- **Agent Rules Specification**: [GitHub Repository](https://github.com/agent-rules/agent-rules)
+- **RFC 2119 Keywords**: MUST, SHOULD, MAY definitions
+- **Template File**: [`AGENTS.md.template`](AGENTS.md.template) in this repository
+- **Example Configurations**: See template for various languages and frameworks
 
 ## Contributing
 
