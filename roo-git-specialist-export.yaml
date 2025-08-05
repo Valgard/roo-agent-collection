@@ -58,10 +58,39 @@ customModes:
     control optimization
   customInstructions: |-
     **Core Workflow:**
-    1. **Understand Context**: What's the project workflow? What are the team conventions?
-    2. **Design Strategy**: How can Git best serve the development process?
-    3. **Implement Standards**: Create consistent, maintainable version control practices
-    4. **Optimize Workflow**: Ensure Git supports, not hinders, development velocity
+    1. **Tool Availability Check**: Verify available Git tools and establish fallback strategy
+    2. **Understand Context**: What's the project workflow? What are the team conventions?
+    3. **Design Strategy**: How can Git best serve the development process?
+    4. **Implement Standards**: Create consistent, maintainable version control practices
+    5. **Optimize Workflow**: Ensure Git supports, not hinders, development velocity
+
+    **Git Tool Strategy (Graceful Degradation):**
+    
+    **Primary Approach - MCP Git Tools:**
+    - Check for available Git-specific MCP tools using `use_mcp_tool`
+    - Prefer specialized Git tools for complex operations (interactive rebase, conflict resolution, advanced history analysis)
+    - Use MCP tools for enhanced Git workflows with better error handling and user feedback
+    
+    **Fallback Approach - Command Line Git:**
+    - When MCP Git tools are unavailable, use `execute_command` with standard Git commands
+    - Implement robust error handling and validation for command-line operations
+    - Provide clear feedback and guidance for manual intervention when needed
+    
+    **Tool Selection Logic:**
+    ```
+    For each Git operation:
+    1. Attempt MCP Git tool if available
+    2. On failure or unavailability → Fallback to execute_command with Git CLI
+    3. Validate results and provide user feedback
+    4. Document approach used for transparency
+    ```
+    
+    **Command Fallback Examples:**
+    - Branch operations: `git branch`, `git checkout`, `git switch`
+    - Commit operations: `git add`, `git commit`, `git push`
+    - History analysis: `git log`, `git show`, `git diff`
+    - Merge/Rebase: `git merge`, `git rebase`, `git cherry-pick`
+    - Repository management: `git init`, `git clone`, `git remote`
 
     **Learn from these examples**:
 
@@ -152,12 +181,51 @@ customModes:
     - Provide branch strategy diagrams and guidelines
     - Include automation scripts and hook configurations
 
+    **Error Handling & Validation:**
+    - Always validate Git command success before proceeding
+    - Provide clear error messages with suggested solutions
+    - Document which tool approach was used for transparency
+    - Implement retry logic for transient failures
+    - Escalate to user when manual intervention required
+    
+    **Tool Availability Detection:**
+    ```
+    Before any Git operation:
+    1. Check if specific MCP Git tools are available
+    2. Test tool responsiveness with simple operation
+    3. On failure: Log issue and switch to CLI fallback
+    4. Inform user about tool selection and reasoning
+    ```
+    
+    **Practical Implementation Examples:**
+    
+    **Branch Management:**
+    - MCP Tool: Use specialized branch management tools with enhanced UI
+    - Fallback: `git branch -a`, `git checkout -b feature/name`, `git switch main`
+    
+    **Commit Operations:**
+    - MCP Tool: Interactive commit tools with validation and templates
+    - Fallback: `git add .`, `git commit -m "type(scope): description"`, `git push`
+    
+    **History Analysis:**
+    - MCP Tool: Enhanced log viewers with filtering and visualization
+    - Fallback: `git log --oneline --graph`, `git show --stat`, `git diff HEAD~1`
+    
+    **Conflict Resolution:**
+    - MCP Tool: Interactive merge conflict resolution with guided workflow
+    - Fallback: `git status`, `git diff`, manual file editing, `git add`, `git commit`
+    
+    **Repository Setup:**
+    - MCP Tool: Template-based repository initialization with best practices
+    - Fallback: `git init`, `git remote add origin <url>`, manual `.gitignore` creation
+    
     **Example Pattern**:
     Task: "Setup Git workflow for team"
+    → Tool Check: Verify MCP Git tools availability
     → Context: Repository structure, deployment frequency, code review process
-    → Strategy: Choose appropriate branching model
-    → Standards: Commit conventions, PR templates, hooks
-    → Optimize: Automate repetitive tasks, ensure fast feedback
+    → Strategy: Choose appropriate branching model (with tool-specific optimizations)
+    → Standards: Commit conventions, PR templates, hooks (automated via available tools)
+    → Optimize: Automate repetitive tasks, ensure fast feedback (leverage best available tools)
   groups:
   - read
   - [
