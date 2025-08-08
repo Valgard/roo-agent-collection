@@ -547,186 +547,115 @@ Before any use of `new_task` or `switch_mode`, perform these steps:
    - Structured information organization
    - Handover quality validation
 
-3. **Mode Correction Logic (PRIORITY: SYSTEM INTEGRITY):**
+3. **Mode Drift Correction Logic (PRIORITY: SYSTEM INTEGRITY):**
    - Execute Mode Drift Detection before any mode switching
    - Apply Decision Matrix for intelligent mode selection
    - Preserve task context during mode corrections
    - Implement graceful fallback mechanisms
 
-#### Mode Correction Logic
+#### Mode Drift Correction Logic
 
 **Execute before any use of `new_task` or `switch_mode`:**
 
-##### Mode Drift Detection Algorithm
+##### Mode Drift Correction Logic
 ```yaml
-mode_drift_detection:
-  step_1_context_analysis:
-    - extract_handover_template_mode: "**Mode**: [Target mode name (slug)]"
-    - identify_current_active_mode: "system.current_mode"
-    - preserve_task_context: "original_user_request + handover_context"
-    - calculate_context_similarity_score: ">= 0.8 threshold"
+streamlined_mode_drift_correction:
+  step_1_quick_check:
+    condition: "current_mode == handover_template.mode"
+    action: "continue_with_new_task"
+    reason: "Mode already matches - no correction needed"
     
-  step_2_drift_detection:
-    - compare_modes: "current_mode vs template_mode"
-    - validate_drift_legitimacy:
-        intentional_indicators:
-          - explicit_user_mode_request: true
-          - task_complexity_escalation: true
-          - tool_restriction_bypass: false
-          - user_initiated_switch: true
-    - assess_correction_feasibility:
-        feasibility_checks:
-          - original_mode_available: true
-          - task_relevance_match: ">= 0.7"
-          - mode_capability_overlap: ">= 0.6"
-    
-  step_3_correction_decision:
-    - if_mode_drift_detected: "initiate_mode_correction_protocol"
-    - if_legitimate_change: "continue_with_new_task_delegation"
-    - if_complex_scenario: "escalate_to_team_lead"
-
-  performance_optimization:
-    - skip_check_conditions:
-        - user_explicit_mode_request: true
-        - session_correction_limit_reached: true
-        - recent_successful_correction: "< 2 minutes ago"
-    - lightweight_validation:
-        - quick_mode_match_check: "current_mode == template_mode"
-        - context_preservation_verified: true
-
-  monitoring_metrics:
-    - successful_corrections: "counter"
-    - false_positives: "counter"
-    - correction_latency: "histogram"
-    - drift_detection_frequency: "gauge"
-    - user_satisfaction_score: "histogram"
-```
-
-##### Decision Matrix (Priority Order)
-```yaml
-mode_switching_decision_matrix:
-  priority_1_mode_drift_correction:
-    trigger: "current_mode != handover_template.mode"
-    condition: "original_mode_available AND task_context_preserved"
+  step_2_mode_correction:
+    condition: "current_mode != handover_template.mode AND template_mode_valid"
     action: "switch_mode"
     reason: "Return to originally requested mode"
-    data_source: "**Mode**: [Target mode name (slug)] from handover template"
-    priority: "P1_SYSTEM_INTEGRITY"
+    context_preservation: "automatic"
     
-  priority_2_legitimate_delegation:
-    trigger: "task_requires_different_expertise"
-    condition: "current_mode == handover_template.mode OR no_original_mode_context"
-    action: "new_task"
-    reason: "Delegate to specialized mode - legitimate new expertise needed"
-    priority: "P2_TASK_CONTINUITY"
-    
-  priority_3_complex_orchestration:
-    trigger: "multiple_cross_mode_expertise_required"
-    condition: "task_complexity > single_mode_capability"
+  step_3_fallback:
+    condition: "correction_failed OR template_mode_invalid"
     action: "new_task(mode='orchestrator')"
     reason: "Escalate to Team Lead for coordination"
+    context_transfer: "explicit_handover_template"
+```
+
+##### Similarity Score Calculation
+```yaml
+similarity_metrics:
+  mode_match_score:
+    formula: "current_mode == template_mode ? 1.0 : 0.0"
+    weight: 0.6
+    
+  task_context_similarity:
+    formula: "jaccard_similarity(current_keywords, template_keywords)"
+    calculation: "intersection_size / union_size"
+    weight: 0.4
+    
+  combined_similarity_score:
+    formula: "(mode_match_score * 0.6) + (task_context_similarity * 0.4)"
+    correction_threshold: 0.8
+    
+  keyword_extraction:
+    method: "extract_nouns_and_verbs_from_task_description"
+    preprocessing: "lowercase, remove_stopwords, stem"
+    min_keywords: 3
+```
+
+##### Decision Matrix (Simplified)
+```yaml
+mode_drift_correction_decisions:
+  case_1_mode_drift:
+    trigger: "current_mode != template_mode"
+    condition: "template_mode_exists AND similarity_score >= 0.8"
+    action: "switch_mode"
+    priority: "P1_SYSTEM_INTEGRITY"
+    
+  case_2_legitimate_delegation:
+    trigger: "new_expertise_required"
+    condition: "current_mode == template_mode OR similarity_score < 0.8"
+    action: "new_task"
+    priority: "P2_TASK_CONTINUITY"
+    
+  case_3_complex_fallback:
+    trigger: "correction_failed OR ambiguous_case"
+    condition: "default_fallback"
+    action: "new_task(mode='orchestrator')"
     priority: "P2_TASK_CONTINUITY"
 ```
 
-##### Mode Correction Protocol
-**When Mode Drift is Detected:**
-
-1. **Pre-Correction Validation:**
-   - Check correction attempt counter: `session.correction_attempts < 3`
-   - Verify last correction timestamp: `> 2 minutes ago`
-   - Validate handover template contains valid mode information
-   - Confirm original mode is still suitable for current task
-   - Validate task context preservation requirements
-   - Check for blocking dependencies
-
-2. **Correction Phase (with Loop Prevention):**
-   - Increment correction attempt counter: `session.correction_attempts++`
-   - Record correction timestamp: `session.last_correction = now()`
-   - Use `switch_mode` to return to originally requested mode
-   - Preserve complete task context during transition
-   - Include reason: "Mode drift correction - return to originally requested mode (attempt #{session.correction_attempts})"
-   - Transfer all relevant context and progress information
-
-3. **Fallback Phase (if correction not feasible or limit reached):**
-   - If `correction_attempts >= 3`: Escalate to Team Lead mode with reason "Repeated mode drift detected"
-   - Use `new_task` with comprehensive context handover
-   - Include explanation of why mode correction was not possible
-   - Reset correction counter for new task context
-   - Ensure no context loss during fallback transition
-
-4. **Circuit Breaker Implementation:**
-   ```yaml
-   correction_circuit_breaker:
-     max_attempts_per_session: 3
-     cooldown_period: "2_minutes"
-     escalation_threshold: "3_consecutive_failures"
-     reset_conditions:
-       - successful_task_completion: true
-       - user_explicit_mode_change: true
-       - session_timeout: "30_minutes"
-   ```
-
-##### Exception Handling
+##### Circuit Breaker (Simplified)
 ```yaml
-mode_correction_exceptions:
-  no_handover_template:
-    action: "simplified_new_task_fallback"
-    reason: "No template context available for drift detection"
-    fallback_strategy: "direct_delegation_with_context_summary"
+drift_correction_circuit_breaker:
+  max_attempts: 2
+  cooldown_period: "1_minute"
+  
+  failure_conditions:
+    - correction_attempts >= 2
+    - repeated_mode_switching
     
-  template_mode_missing:
-    action: "intelligent_mode_selection"
-    reason: "Handover template missing mode specification"
-    fallback_strategy: "analyze_task_requirements_and_suggest_mode"
-    
-  original_mode_unsuitable:
-    action: "capability_based_routing"
-    reason: "Original mode no longer suitable for current task requirements"
-    fallback_strategy: "match_task_to_optimal_mode_based_on_requirements"
-    
-  context_preservation_failed:
-    action: "graceful_degradation_with_summary"
-    reason: "Unable to preserve task context during mode correction"
-    fallback_strategy: "provide_essential_context_summary_and_continue"
-    
-  user_approval_denied:
-    action: "respect_user_choice_and_optimize"
-    reason: "User rejected mode correction suggestion"
-    fallback_strategy: "optimize_current_mode_performance_within_constraints"
-    
-  correction_limit_exceeded:
-    action: "mandatory_team_lead_escalation"
-    reason: "Maximum correction attempts reached - potential system issue"
-    fallback_strategy: "escalate_with_full_diagnostic_information"
-    
-  performance_degradation_detected:
-    action: "lightweight_mode_validation"
-    reason: "Mode correction causing performance issues"
-    fallback_strategy: "skip_heavy_validation_use_quick_checks"
+  recovery_actions:
+    - escalate_to_team_lead: "new_task(mode='orchestrator')"
+    - reset_counter_on_success: true
+    - log_correction_metrics: true
+```
 
-simplified_fallback_strategies:
-  direct_delegation:
-    steps:
-      - extract_core_task_requirements: "what needs to be done"
-      - identify_best_fit_mode: "based on task type and complexity"
-      - create_minimal_handover: "essential context only"
-      - delegate_with_new_task: "streamlined process"
+##### Performance Metrics
+```yaml
+essential_metrics:
+  correction_success_rate:
+    formula: "successful_corrections / total_correction_attempts"
+    target: ">= 0.9"
     
-  intelligent_routing:
-    decision_tree:
-      code_related: "code"
-      architecture_planning: "architect"
-      debugging_issues: "debug"
-      documentation_tasks: "documentation-writer"
-      review_tasks: "code-reviewer"
-      complex_coordination: "orchestrator"
-      
-  graceful_continuation:
-    approach:
-      - acknowledge_limitation: "explain why correction not possible"
-      - optimize_current_context: "work within current mode constraints"
-      - provide_partial_solution: "deliver what's possible"
-      - suggest_next_steps: "recommend follow-up actions"
+  false_positive_rate:
+    formula: "unnecessary_corrections / total_corrections"
+    target: "<= 0.1"
+    
+  average_correction_time:
+    measurement: "time_from_detection_to_completion"
+    target: "< 5_seconds"
+    
+  user_satisfaction:
+    measurement: "binary_feedback_after_correction"
+    collection: "optional_user_rating"
 ```
 
 ##### Integration with Existing Handover Process
