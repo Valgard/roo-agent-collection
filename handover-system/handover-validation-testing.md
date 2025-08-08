@@ -305,26 +305,6 @@ e2e_handover_tests:
       - final_deliverable_quality: ">= 4.8/5.0"
       - stakeholder_satisfaction: ">= 95%"
       - workflow_completion_time: "<= 45 minutes"
-
-  test_parallel_handover_coordination:
-    description: "Test concurrent handovers with coordination"
-    scenario:
-      coordinator: "team-lead"
-      parallel_tasks:
-        - task_a: {target: "backend-developer", scope: "api"}
-        - task_b: {target: "frontend-developer", scope: "ui"}
-        - task_c: {target: "devops-engineer", scope: "infrastructure"}
-
-      synchronization_points:
-        - milestone_1: "component_completion"
-        - milestone_2: "integration_testing"
-        - milestone_3: "deployment_ready"
-
-    validation_criteria:
-      - all_handovers_successful: true
-      - coordination_overhead: "<= 10%"
-      - parallel_efficiency: ">= 80%"
-      - integration_success: true
 ```
 
 **Coordinated Sequential Pattern Tests:**
@@ -639,7 +619,7 @@ scalability_tests:
   test_coordinated_pattern_scalability:
     description: "Test coordinated sequential pattern under load"
     test_parameters:
-      concurrent_coordinated_workflows: [5, 10, 20, 50]
+      sequential_coordinated_workflows: [5, 10, 20, 50]
       coordination_complexity: ["simple", "moderate", "complex"]
       average_workflow_length: [5, 8, 12, 15]
 
@@ -652,7 +632,7 @@ scalability_tests:
   test_high_volume_handovers:
     description: "Test system behavior under high handover volume"
     test_parameters:
-      concurrent_handovers: [10, 50, 100, 200]
+      sequential_handovers: [10, 50, 100, 200]
       handover_complexity: ["simple", "moderate", "complex"]
       duration: "30 minutes"
 
@@ -678,11 +658,11 @@ scalability_tests:
 **Load Testing:**
 ```yaml
 load_testing:
-  test_concurrent_mode_utilization:
-    description: "Test multiple modes handling handovers simultaneously"
+  test_sequential_mode_utilization:
+    description: "Test multiple modes handling handovers in sequence"
     scenario:
       active_modes: ["team-lead", "code", "architect", "code-review"]
-      handover_patterns: ["sequential", "parallel", "coordinated_sequential"]
+      handover_patterns: ["sequential", "coordinated_sequential", "conditional"]
       load_duration: "60 minutes"
       ramp_up_time: "10 minutes"
 

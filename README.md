@@ -96,7 +96,6 @@ All mode transitions use standardized templates for complete context transfer:
 
 **Handover Patterns:**
 - **Sequential**: Linear workflow (Architect → Code → Review)
-- **Parallel**: Concurrent tasks coordinated by Team Lead
 - **Coordinated Sequential**: Team Lead oversight with continuous quality control
 - **Conditional**: Decision-based routing based on intermediate results
 

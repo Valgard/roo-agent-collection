@@ -46,18 +46,7 @@ Mode A → Mode B → Mode C
 - **Advantage**: Simple context transfer
 - **Disadvantage**: Sequential dependencies
 
-#### 2. Parallel Handover
-```
-Mode A → Mode B
-       → Mode C
-       → Mode D
-```
-- **Usage**: Independent components
-- **Coordinator**: Team Lead or Orchestrator
-- **Advantage**: Parallelization possible
-- **Disadvantage**: Synchronization required
-
-#### 3. Coordinated Sequential Handover ⭐
+#### 2. Coordinated Sequential Handover ⭐
 ```
 Team Lead → Architect → Team Lead → Code → Team Lead → Review
 ```
@@ -66,7 +55,7 @@ Team Lead → Architect → Team Lead → Code → Team Lead → Review
 - **Advantage**: Continuous project oversight and quality assurance
 - **Special Feature**: Context accumulation through Team Lead
 
-#### 4. Conditional Handover
+#### 3. Conditional Handover
 ```
 Mode A → [Condition] → Mode B (if true)
                     → Mode C (if false)
@@ -75,7 +64,7 @@ Mode A → [Condition] → Mode B (if true)
 - **Example**: Security Review required?
 - **Advantage**: Flexible workflow adaptation
 
-#### 5. Coordinated Conditional Handover ⭐⭐
+#### 4. Coordinated Conditional Handover ⭐⭐
 ```
 Team Lead → [Decision Analysis] → Team Lead → Specialist A (if condition X)
                                            → Specialist B (if condition Y)
@@ -87,7 +76,7 @@ Team Lead → [Decision Analysis] → Team Lead → Specialist A (if condition X
 - **Advantage**: Intelligent resource allocation with continuous oversight
 - **Special Feature**: Team Lead maintains project context through all decision points
 
-#### 6. Hybrid Coordinated Sequential-Conditional ⭐⭐⭐
+#### 5. Hybrid Coordinated Sequential-Conditional ⭐⭐⭐
 ```
 Team Lead → Architect → Team Lead → [Complexity Assessment] →
                                   → Senior Developer (if complex) → Team Lead → Expert Review
@@ -340,7 +329,6 @@ handover_config:
   pattern_preferences:
     simple_tasks: "sequential"
     complex_projects: "coordinated_sequential"
-    parallel_work: "parallel_coordination"
     decision_driven_workflows: "coordinated_conditional"
     adaptive_requirements: "hybrid_coordinated_sequential_conditional"
 

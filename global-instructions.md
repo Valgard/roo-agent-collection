@@ -778,9 +778,6 @@ performance_optimization:
 **Sequential (Linear)**: Mode A → Mode B → Mode C
 - Usage: Development workflows (Architect → Code → Review)
 
-**Parallel (Concurrent)**: Team Lead → Multiple Specialists
-- Usage: Independent components, coordinated by Team Lead
-
 **Coordinated Sequential**: Team Lead → Specialist → Team Lead → Next Specialist
 - Usage: Complex projects with continuous quality control
 

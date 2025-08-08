@@ -103,8 +103,7 @@ team_lead_standards:
     - timeline_coordination: defined
     - progress_tracking: implemented
 
-  handover_pattern: "parallel_coordination"
-  max_concurrent_handovers: 5
+  handover_pattern: "coordinated_sequential"
   progress_reporting_frequency: "after_each_subtask_completion"
 
   quality_gates:

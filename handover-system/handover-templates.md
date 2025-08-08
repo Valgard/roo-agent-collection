@@ -454,7 +454,7 @@ handover_rules:
 
 mode_specific_rules:
   team-lead:
-    - Must use parallel handover template for complex projects
+    - Must use coordinated sequential handover template for complex projects
     - Always include project timeline in handover context
 
   code:

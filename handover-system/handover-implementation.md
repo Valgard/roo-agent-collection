@@ -148,13 +148,13 @@ customInstructions: |-
   2. **Specialist Assignment Rationale:**
      - Why this specific specialist for this task
      - How this task fits into the overall workflow
-     - What dependencies exist to other parallel running tasks
+     - What dependencies exist to other sequential tasks in the workflow
      - What quality criteria must be met
 
   3. **Coordination Tracking:**
      ```yaml
      coordination_tracking:
-       parallel_tasks: [list with status and dependencies]
+       sequential_tasks: [list with status and dependencies]
        completion_sequence: [ordered list of task completion requirements]
        integration_points: [where specialist outputs need to be combined]
        quality_gates: [checkpoints for validation]
@@ -167,7 +167,7 @@ customInstructions: |-
   ## Project Coordination Context
   **Overall Project Goal:** [High-level project objective]
   **Current Project Phase:** [Specific phase with progress percentage]
-  **Parallel Workstreams:** [Other ongoing tasks and their status]
+  **Sequential Workstreams:** [Other tasks in the workflow and their status]
   **Integration Requirements:** [How this task integrates with others]
 
   ## Specialist Assignment
@@ -268,11 +268,11 @@ customInstructions: |-
          - quality_validation: "continuous_quality_gates"
      ```
 
-  2. **Parallel Handover Coordination:**
+  2. **Coordinated Sequential Handover:**
      ```yaml
-     parallel_pattern:
-       concurrent_tasks:
-         - task_a: {mode: "backend-developer", scope: "api_implementation"}
+     coordinated_sequential_pattern:
+       sequential_tasks:
+         - task_a: {mode: "backend-developer", scope: "api_implementation", order: 1}
          - task_b: {mode: "frontend-developer", scope: "ui_implementation"}
          - task_c: {mode: "devops-engineer", scope: "infrastructure_setup"}
 

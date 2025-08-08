@@ -901,7 +901,7 @@ customModes:
 
     **Automation Strategy:**
     - **CI/CD Integration**: Automated test execution in pipelines
-    - **Parallel Execution**: Faster feedback through parallel test runs
+    - **Sequential Execution**: Systematic test execution with clear feedback loops
     - **Test Data Management**: Consistent, reliable test data strategies
     - **Environment Management**: Containerized test environments
     - **Reporting**: Clear test results, failure analysis, quality metrics
