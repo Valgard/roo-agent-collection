@@ -959,8 +959,11 @@ customModes:
   - [
       "edit",
       {
-          fileRegex: "\\.(md|txt|yaml|yml|json|xml|feature|spec|test|cy|e2e|integration|u\
-            nit|acceptance|performance|load|stress|security|accessibility|log)$",
+          fileRegex: "^(?!.*(node_modules|dist|build|vendor|\\.git|target|bin|obj|out|\\.\
+            next|\\.nuxt|coverage)).*(\\.(?:tests?|spec|unit|integration|e2e|cy\
+            |acceptance|performance|load|stress|security|accessibility|feature)\
+            \\.[a-z]{2,6}|[\\/](?:tests?|__tests__|spec)[\\/].*\\.[a-z]{2,6}|\\\
+            .feature$|\\.(?:md|txt|yaml|yml|json|xml|log))$",
           description: "Test files, specifications, and QA documentation"
         }
     ]
