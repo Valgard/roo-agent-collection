@@ -32,6 +32,14 @@ hängen: "Ich habe meine Modi in RooCode zu einem Entwickler-Team ausgebaut."
 Diese Idee ließ mich nicht mehr los. Ende Juli entdeckte ich dann Thomas
 Oppelts "Agent Consultant" Modus in unserer GitHub-Firmen-Organisation. Das war
 der Initialfunke, den ich brauchte.
+Natürlich entstand diese Vision nicht im luftleeren Raum. Die AI-Community hatte
+bereits verschiedene Ansätze für Multi-Agent-Systeme erforscht: "Boomerang
+Tasks" für strukturierte Task-Delegation zwischen Agenten, SPARC (Structured
+Problem-solving And Reasoning Chain) für systematische Problemlösung, und
+experimentelle Systeme wie "claude-flow" für Workflow-Orchestrierung zwischen
+AI-Instanzen. Diese Vorarbeiten lieferten wertvolle Erkenntnisse über die
+Herausforderungen und Möglichkeiten verteilter AI-Systeme. Mein Ziel war es,
+diese Konzepte in einem praktischen, produktionsreifen System zu vereinen.
 
 ## Die Vision eines kompletten agilen Software Development Teams
 
@@ -51,6 +59,13 @@ aus meinem bestehenden Commit-Message-Modus, Debug Specialist und Tech Educator
 als Anpassungen der RooCode-Standard-Modi "debug" und "ask", Documentation
 Writer für professionelle Dokumentation und Content Writer für Marketing und
 Content-Erstellung.
+Diese Rollenverteilung orientierte sich bewusst an bewährten Konzepten aus der
+Multi-Agent-Forschung. Die strukturierte Task-Delegation zwischen Rollen
+erinnert an "Boomerang Tasks", während die systematische Problemlösung Elemente
+von SPARC (Structured Problem-solving And Reasoning Chain) aufgreift. Unser
+Ansatz war es, diese theoretischen Frameworks in ein praktisches,
+produktionsreifes System zu überführen, das echte Entwicklungsarbeit leisten
+kann.
 Was folgte, war eine intensive Entwicklungsphase, die sich in beeindruckenden
 Zahlen widerspiegelt: 118 Commits in nur 3 aktiven Tagen, mit 36,4%
 Refactoring-Commits für Codequalität, 28,0% Dokumentations-Commits für
@@ -100,6 +115,15 @@ bedeutet: Immer mit dem Team Lead beginnen. Er analysiert, plant und delegiert
 optimal an die Spezialisten.
 
 ## Die Praxis: Wie das Team im Alltag funktioniert
+
+Diese Erkenntnisse bestätigen und erweitern frühere Forschungsarbeiten zu
+Multi-Agent-Systemen. Während "Boomerang Tasks" die Grundlagen für
+Task-Delegation legten und SPARC systematische Problemlösung strukturierte,
+zeigt unser RooCode-System, wie diese Konzepte in einem produktiven
+Entwicklungsumfeld skalieren können. Die Kombination aus klaren
+Rollendefinitionen, strukturierten Handover-Prozessen und kontinuierlicher
+Qualitätskontrolle schafft ein robustes Framework für AI-gestützte
+Softwareentwicklung.
 
 Typische Workflows zeigen die Flexibilität des Systems. Für eine neue
 Web-Anwendung läuft der Prozess: Team Lead → Technical Architect → Full-Stack
