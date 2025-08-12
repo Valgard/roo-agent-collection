@@ -2,19 +2,34 @@
 
 ## P1 - System Integrity (Kritische Systemfunktionalität und Sicherheit)
 
-- **[P1]** Aufgaben, die das Token-Limit sprengen könnten, sollten in Unteraufgaben (auch im selben Modus) aufgeteilt werden
-  - Verhindert Context-Window-Overflow und Systemausfälle
-  - Gewährleistet kontinuierliche Systemfunktionalität
-
-- **[P1]** Wenn der Modus der Aufgabe nicht mehr stimmt, dann soll der Modus wieder auf den korrekten Modus gesetzt werden ohne eine Teilaufgabe erstell wird
+- **[P1]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Wenn der Modus der Aufgabe nicht mehr stimmt, dann soll der Modus wieder auf den korrekten Modus gesetzt werden ohne eine Teilaufgabe erstellt wird
   - Nur wenn der Modus nicht mehr mit der ursprünglichen Anfrage übereinstimmt, soll der Modus zum ursprünglichen Modus gewechselt werden
   - Ansonsten soll die normale Aufgaben-Delegation gelten
   - Kritisch für korrekte Systemfunktion und Aufgabenverarbeitung
 
+- **[P1]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - RooCode bietet keine parallele Verarbeitung an, daher muss das Parallel-Pattern entfernt werden
+  - Sequenzielle Verarbeitung ist systembedingt erforderlich
+  - Parallel-Pattern-Referenzen in der Dokumentation und Konfiguration entfernen
+  - Workflow-Designs auf sequenzielle Abarbeitung umstellen
+
 - **[P1]** Handover-Template wird nicht immer genutzt
   - Gefährdet Systemintegrität durch inkonsistente Kontextübertragung
+  - Führt zu Informationsverlust bei Modus-Übergaben
+
+- **[P1]** Aufgaben, die das Token-Limit sprengen könnten, sollten in Unteraufgaben (auch im selben Modus) aufgeteilt werden
+  - Verhindert Context-Window-Overflow und Systemausfälle
+  - Gewährleistet kontinuierliche Systemfunktionalität
+
+- **[P1]** Zwei Modi haben den selben Namen (Sophia); einen der Modi umbenennen
+  - Gefährdet Systemintegrität durch Namenskonflikte
+  - Kann zu falscher Modus-Auswahl und Funktionsfehlern führen
 
 ## P2 - Task Continuity (Aufgabenkontinuität durch ordnungsgemäße Eskalationspfade)
+
+- **[P2]** Prompt für das Komprimieren des Kontextes anpassen
+  - Die Original-Aufgabe darf nicht entfernt werden
+  - Angaben zu Tools dürfen nicht verloren gehen
+  - Kritisch für Aufgabenkontinuität und Kontexterhaltung
 
 - **[P2]** Den Unteraufgaben sollte die Aufgabe, die die Unteraufgabe erstellt hat, mit übergeben werden (Name und evtl ID)
   - Hier sollte auch die komplette Kette der Aufgaben angegeben werden
@@ -22,11 +37,6 @@
   - Damit lässt sich die Aufgabenverarbeitung besser tracken
   - Unteraufgaben können besser entscheiden, ob eine Unteraufgabe erstellt werden muss oder besser einfach die Aufgabe beendet werden sollte und die weitere Verarbeitung den übergeordneten Aufgaben überlassen werden sollte
   - Format: (Modus Name): (Aufgabenname) ((Aufgaben-ID))
-
-- **[P2]** Prompt für das Komprimieren des Kontextes anpassen
-  - Die Original-Aufgabe darf nicht entfernt werden
-  - Angaben zu Tools dürfen nicht verloren gehen
-  - Kritisch für Aufgabenkontinuität und Kontexterhaltung
 
 ## P3 - Mode Boundaries & Quality Gates (Expertenbereiche und Qualitätsstandards)
 
@@ -40,6 +50,26 @@
 
 - **[P3]** Modi sollen nochmals mit dem Agent Consultant überprüft werden, ob sie den Prompt Engineering Guide entsprechen
   - Sicherstellung der Qualitätsstandards und Konsistenz
+
+- **[P3]** Änderungen am Code sollen so wenig wie möglich gemacht werden, außer der Benutzer möchte es anders
+  - es sollten nur die nötigsten Änderungen durchgeführt werden
+  - keine Änderungen, die nicht der Aufgabe dienen
+  - Tests müssen immer erfolgreich durchlaufen, außer es wird explizit Test Driven Development angewendet
+
+- **[P3]** Features bzw. Funktionalitäten hinzufügen - Benutzer fragen
+  - Wenn Features bzw. Funktionalitäten hinzugefügt werden sollen, die nicht explizit in der Aufgabe erwähnt wurden, dann muss der Benutzer gefragt werden, ob er damit einverstanden ist
+  - Verhindert Scope-Creep und unerwünschte Änderungen
+  - Gewährleistet Benutzerakzeptanz und Aufgabentreue
+
+- **[P3]** Modi müssen den Benutzer fragen, wenn sie den Scope der Aufgabe erweitern möchten
+  - Explizite Benutzerbestätigung bei Scope-Erweiterungen erforderlich
+  - Verhindert ungewollte Zusatzfunktionalitäten und Komplexitätssteigerung
+  - Gewährleistet transparente Aufgabenabgrenzung
+
+- **[P3]** Commit Messages im Git Specialist sind noch nicht so wie bei Create Commit Message
+  - Konsistenz zwischen Modi bei Commit-Message-Erstellung gewährleisten
+  - Einheitliche Standards und Formatierung sicherstellen
+  - Qualitätsstandards modusübergreifend harmonisieren
 
 ## P4 - Efficiency (Optimierung von Performance und Ressourcennutzung)
 
@@ -56,6 +86,7 @@
 4. **P3 - QUALITY GATES**: Aufrechterhaltung von Standards und Validierungsanforderungen
 5. **P4 - EFFICIENCY**: Optimierung von Performance und Ressourcennutzung
 
-## Neue ToDos hier hinzufügen
-
-- RooCode bietet keine parallel Verabeitung an, daher muss das Parallel-Pattern erntfernt werden,
+- Bei der Implementierung von Tests, sollte vorher die Implementierung geprüft werden um den aktuellen COde zu versteheen
+  - Tests sollten keine Methoden, Eoigenschaften, etc. die es gar nicht gibt.
+  - Außnahme ist, wenn Test Driven Development genutzt wird
+    - Da werden erst die Tests mit den Erwartungen an die Implementierung geschrieben und erst dann die Implementierung an den Test angepasst
