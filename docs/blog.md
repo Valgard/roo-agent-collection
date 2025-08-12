@@ -32,14 +32,15 @@ hängen: "Ich habe meine Modi in RooCode zu einem Entwickler-Team ausgebaut."
 Diese Idee ließ mich nicht mehr los. Ende Juli entdeckte ich dann Thomas
 Oppelts "Agent Consultant" Modus in unserer GitHub-Firmen-Organisation. Das war
 der Initialfunke, den ich brauchte.
-Natürlich entstand diese Vision nicht im luftleeren Raum. Die AI-Community hatte
-bereits verschiedene Ansätze für Multi-Agent-Systeme erforscht: "Boomerang
-Tasks" für strukturierte Task-Delegation zwischen Agenten, SPARC (Structured
-Problem-solving And Reasoning Chain) für systematische Problemlösung, und
-experimentelle Systeme wie "claude-flow" für Workflow-Orchestrierung zwischen
-AI-Instanzen. Diese Vorarbeiten lieferten wertvolle Erkenntnisse über die
-Herausforderungen und Möglichkeiten verteilter AI-Systeme. Mein Ziel war es,
-diese Konzepte in einem praktischen, produktionsreifen System zu vereinen.
+Diese Vision entstand nicht im luftleeren Raum. Schon während meiner Recherche
+zu Multi-Agent-Systemen war ich auf interessante Vorarbeiten gestoßen:
+"Boomerang Tasks" für strukturierte Task-Delegation zwischen Agenten, SPARC
+(Structured Problem-solving And Reasoning Chain) für systematische
+Problemlösung, und experimentelle Systeme wie "claude-flow" für
+Workflow-Orchestrierung zwischen AI-Instanzen. Diese Ansätze zeigten mir sowohl
+Möglichkeiten als auch Grenzen verteilter AI-Systeme. Mein Ziel war es, diese
+theoretischen Konzepte in einem praktischen, produktionsreifen System zu
+vereinen.
 
 ## Die Vision eines kompletten agilen Software Development Teams
 
@@ -73,7 +74,7 @@ systematisches Wissen und nur 0,8% Bugfix-Rate bei hoher initialer Qualität.
 100% Conventional Commit Compliance zeugten von professionellen Standards. Der
 erste Tag brachte 55 Commits mit massiver Systemarchitektur-Entwicklung, der
 zweite weitere 42 Commits für Handover-System und erweiterte Modi, der dritte
-schließlich 20 Commits für Finalisierung und Optimierung.
+schließlich 21 Commits für Finalisierung und Optimierung.
 
 ## Das Ergebnis: Ein funktionierendes agiles Team
 
@@ -116,14 +117,13 @@ optimal an die Spezialisten.
 
 ## Die Praxis: Wie das Team im Alltag funktioniert
 
-Diese Erkenntnisse bestätigen und erweitern frühere Forschungsarbeiten zu
-Multi-Agent-Systemen. Während "Boomerang Tasks" die Grundlagen für
-Task-Delegation legten und SPARC systematische Problemlösung strukturierte,
-zeigt unser RooCode-System, wie diese Konzepte in einem produktiven
-Entwicklungsumfeld skalieren können. Die Kombination aus klaren
-Rollendefinitionen, strukturierten Handover-Prozessen und kontinuierlicher
-Qualitätskontrolle schafft ein robustes Framework für AI-gestützte
-Softwareentwicklung.
+In der Praxis bestätigen sich diese Erkenntnisse täglich. Die theoretischen
+Grundlagen aus "Boomerang Tasks" und SPARC haben sich als solide Basis
+erwiesen, aber erst die konkrete Umsetzung in RooCode zeigt, wie diese Konzepte
+in einem produktiven Entwicklungsumfeld wirklich funktionieren. Die Kombination
+aus klaren Rollendefinitionen, strukturierten Handover-Prozessen und
+kontinuierlicher Qualitätskontrolle schafft ein robustes Framework für
+AI-gestützte Softwareentwicklung.
 
 Typische Workflows zeigen die Flexibilität des Systems. Für eine neue
 Web-Anwendung läuft der Prozess: Team Lead → Technical Architect → Full-Stack
@@ -144,7 +144,7 @@ Erschaffung eines der strukturiertesten AI-Entwicklungssysteme, die ich je
 verwendet habe. Die Zahlen sprechen für sich: 15 spezialisierte Modi für
 verschiedene Entwicklungsaufgaben, >95% Task Completion Rate durch strukturierte
 Eskalation, Zero Information Loss bei Handovers durch Template-System und 118
-Commits in 4 Tagen für intensive, aber strukturierte Entwicklung.
+Commits in 3 aktiven Tagen für intensive, aber strukturierte Entwicklung.
 Der Paradigmenwechsel ist bemerkenswert: Statt einzelner AI-Tools, die ich
 manuell koordinieren muss, habe ich jetzt ein selbst-organisierendes Team, das
 automatisch die richtige Expertise für jede Aufgabe identifiziert, strukturiert
@@ -158,6 +158,13 @@ zu JetBrains zurückkehren. Aber RooCode existiert (noch) nicht für JetBrains
 IDEs – also bleibt VSCode vorerst mein Arbeitsplatz. Manchmal führen uns die
 besten Innovationen über Umwege, die wir nie freiwillig gegangen wären.*
 ---
+
+## Diskussion und Austausch
+
+Habt ihr ähnliche Erfahrungen mit AI-gestützter Entwicklung gemacht? Welche
+Ansätze verfolgt ihr für strukturierte AI-Workflows? Ich bin gespannt auf eure
+Gedanken und Erfahrungen – teilt sie gerne in den Kommentaren oder kontaktiert
+mich direkt für einen fachlichen Austausch.
 
 **Tags**: #RooCode #AI #Softwareentwicklung #AgileTeams #VSCode
 #Entwicklungstools #Mayflower #TechBlog
