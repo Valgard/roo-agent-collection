@@ -65,13 +65,15 @@ als Anpassungen der RooCode-Standard-Modi "debug" und "ask", Documentation
 Writer für professionelle Dokumentation und Content Writer für Marketing und
 Content-Erstellung.
 
-Diese Rollenverteilung orientierte sich bewusst an bewährten Konzepten aus der
-Multi-Agent-Forschung. Die strukturierte Task-Delegation zwischen Rollen
-erinnert an "Boomerang Tasks", während die systematische Problemlösung Elemente
-von SPARC (Structured Problem-solving And Reasoning Chain) aufgreift. Unser
-Ansatz war es, diese theoretischen Frameworks in ein praktisches,
-produktionsreifes System zu überführen, das echte Entwicklungsarbeit leisten
-kann.
+Diese Rollenverteilung kombinierte bewährte Multi-Agent-Forschung mit agilen
+Entwicklungsprinzipien: Während die wissenschaftlichen Grundlagen für
+koordinierte Zusammenarbeit und systematische Aufgabenverteilung sorgten,
+gewährleisteten klare Verantwortlichkeiten ohne Überschneidungen und
+spezialisierte Expertise optimale praktische Ergebnisse. Jeder Modus erhielt
+präzise definierte Werkzeuge und Einschränkungen, um Fokussierung zu
+gewährleisten und "Scope Creep" zu vermeiden. Unser Ansatz war es, diese
+theoretischen Frameworks in ein praktisches, produktionsreifes System zu
+überführen, das echte Entwicklungsarbeit leisten kann.
 
 Was folgte, war eine intensive Entwicklungsphase, die sich in beeindruckenden
 Zahlen widerspiegelt: 118 Commits in nur 3 aktiven Tagen, mit 36,4%
