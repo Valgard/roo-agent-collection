@@ -1,7 +1,7 @@
 # Von chaotischen AI-Tools zum strukturierten Entwicklungsteam: Wie ich mein eigenes "Agile Software Development Team" in Roo Code erschuf
 
 *Eine persönliche Reise von traditionellen AI-Assistenten zu einem vollständigen
-agilen Entwicklungsteam in RooCode*
+agilen Entwicklungsteam in Roo Code*
 
 Seit Jahren bin ich ein überzeugter Nutzer von AI-Tools in der
 Softwareentwicklung. Meine Reise begann mit der ChatGPT Desktop App, führte über
@@ -10,28 +10,28 @@ Continue.dev mit Anthropic-API-Keys in meinen geliebten JetBrains IDEs ein. Als
 langjähriger JetBrains-Enthusiast war ich in meiner Komfortzone angekommen – bis
 April 2025 alles veränderte.
 
-„Die Kollegen setzen schon VSCode und RooCode ein", hieß es im neuen Projekt.
+„Die Kollegen setzen schon VSCode und Roo Code ein", hieß es im neuen Projekt.
 Für mich bedeutete das: Abschied von JetBrains, Hallo VSCode. Ein Wechsel, den
 ich nicht freiwillig gemacht hätte, aber der sich als Wendepunkt meiner
-AI-gestützten Entwicklung herausstellen sollte. RooCode war für mich Neuland.
+AI-gestützten Entwicklung herausstellen sollte. Roo Code war für mich Neuland.
 Während ich bei Continue.dev meine eigenen Custom Prompts pflegte und bei
 Claude.AI meine persönlichen Präferenzen hatte, musste ich nun ein völlig neues
 System verstehen lernen.
 
 Was als notwendiges Übel begann, entwickelte sich schnell zu einer
-faszinierenden Entdeckungsreise. Ich begann, RooCode systematisch zu erweitern
+faszinierenden Entdeckungsreise. Ich begann, Roo Code systematisch zu erweitern
 und baute eine umfangreiche Modi-Sammlung auf. Meine erste Amtshandlung war es,
-meine bewährten Entwicklungspräferenzen aus Claude.AI in den RooCode Code-Modus
+meine bewährten Entwicklungspräferenzen aus Claude.AI in den Roo Code Code-Modus
 zu übertragen. Die Gewohnheiten von Jahren sollten nicht verloren gehen. Der
 ADR-Creator-Modus entstand durch die Zusammenarbeit mit meinen Kollegen im neuen
 Projekt – wir brauchten eine strukturierte Art, Architekturentscheidungen zu
 dokumentieren. Mein Custom Prompt für Commit Messages aus Continue.dev fand
-seinen Weg in einen eigenen RooCode-Modus, ebenso wie mein bewährter
+seinen Weg in einen eigenen Roo Code-Modus, ebenso wie mein bewährter
 Code-Review-Prompt. Warum sollte ich auf bewährte Workflows verzichten?
 
 Während ich meine Modus-Sammlung stetig erweiterte und die globalen Anweisungen
 immer wieder verfeinerte, blieb ein Gespräch mit meinem Kollegen Thomas Blank
-hängen: "Ich habe meine Modi in RooCode zu einem Entwickler-Team ausgebaut."
+hängen: "Ich habe meine Modi in Roo Code zu einem Entwickler-Team ausgebaut."
 Diese Idee ließ mich nicht mehr los. Ende Juli entdeckte ich dann Thomas
 Oppelts "Agent Consultant" Modus in unserer GitHub-Firmen-Organisation. Das war
 der Initialfunke, den ich brauchte.
@@ -69,11 +69,11 @@ erste Rollenliste:
 
 Mit der Rollenliste bewaffnet, wies ich Thomas Oppelts Agent Consultant Modus
 an, mir dieses Team zu erstellen. Die Spezialisierung auf
-RooCode-Modi-Optimierung machte ihn zum perfekten Werkzeug für diese Aufgabe.
+Roo Code-Modi-Optimierung machte ihn zum perfekten Werkzeug für diese Aufgabe.
 
 **Erweiterte Rollen während der Entwicklung:**
 - **Git Specialist** entstanden aus meinem bestehenden Commit-Message-Modus
-- **Debug Specialist und Tech Educator** als Anpassungen der RooCode-Standard-Modi "debug" und "ask"
+- **Debug Specialist und Tech Educator** als Anpassungen der Roo Code-Standard-Modi "debug" und "ask"
 - **Documentation Writer** für professionelle Dokumentation
 - **Content Writer** für Marketing und Content-Erstellung
 
@@ -166,7 +166,7 @@ Er analysiert, plant und delegiert optimal an die Spezialisten.
 
 In der Praxis bestätigen sich diese Erkenntnisse täglich. Die theoretischen
 Grundlagen aus "Boomerang Tasks" und SPARC haben sich als solide Basis erwiesen.
-Erst die konkrete Umsetzung in RooCode zeigt jedoch, wie diese Konzepte in einem
+Erst die konkrete Umsetzung in Roo Code zeigt jedoch, wie diese Konzepte in einem
 produktiven Entwicklungsumfeld wirklich funktionieren.
 
 Die Kombination aus klaren Rollendefinitionen, strukturierten Handover-Prozessen und
@@ -186,14 +186,14 @@ flowchart LR
     FSD --> CR[Code Reviewer]
     CR --> QA[QA Engineer]
     QA --> DW[Documentation Writer]
-    
+
     TL:::lead
     TA:::architect
     FSD:::developer
     CR:::reviewer
     QA:::quality
     DW:::docs
-    
+
     classDef lead fill:#4fc3f7,stroke:#0288d1,stroke-width:2px,color:#000,font-size:14px
     classDef architect fill:#ba68c8,stroke:#8e24aa,stroke-width:2px,color:#fff,font-size:14px
     classDef developer fill:#81c784,stroke:#388e3c,stroke-width:2px,color:#000,font-size:14px
@@ -214,7 +214,7 @@ flowchart TD
     SE --> DE[DevOps Engineer]
     DE --> CR[Code Reviewer]
     CR --> QA[QA Engineer]
-    
+
     TL:::lead
     TA:::architect
     BD:::backend
@@ -223,7 +223,7 @@ flowchart TD
     DE:::devops
     CR:::reviewer
     QA:::quality
-    
+
     classDef lead fill:#4fc3f7,stroke:#0288d1,stroke-width:2px,color:#000,font-size:14px
     classDef architect fill:#ba68c8,stroke:#8e24aa,stroke-width:2px,color:#fff,font-size:14px
     classDef backend fill:#81c784,stroke:#388e3c,stroke-width:2px,color:#000,font-size:14px
@@ -243,13 +243,13 @@ flowchart TD
     Decision -->|Nein| FSD[Full-Stack Developer]
     TA --> FSD
     FSD --> CR[Code Reviewer]
-    
+
     DS:::debug
     TA:::architect
     FSD:::developer
     CR:::reviewer
     Decision:::decision
-    
+
     classDef debug fill:#ffcc02,stroke:#ff8f00,stroke-width:2px,color:#000,font-size:14px
     classDef architect fill:#ba68c8,stroke:#8e24aa,stroke-width:2px,color:#fff,font-size:14px
     classDef developer fill:#81c784,stroke:#388e3c,stroke-width:2px,color:#000,font-size:14px
@@ -294,7 +294,7 @@ selbst-organisierendes Team:
 > **💭 Persönliche Reflexion:**
 >
 > Ich bin immer noch kein Fan von VSCode geworden und würde jederzeit zu JetBrains
-> zurückkehren. Aber RooCode existiert (noch) nicht für JetBrains IDEs – also
+> zurückkehren. Aber Roo Code existiert (noch) nicht für JetBrains IDEs – also
 > bleibt VSCode vorerst mein Arbeitsplatz.
 >
 > *Manchmal führen uns die besten Innovationen über Umwege, die wir nie freiwillig gegangen wären.*
@@ -310,5 +310,5 @@ mich direkt für einen fachlichen Austausch.
 
 ---
 
-**Tags**: #RooCode #AI #Softwareentwicklung #AgileTeams #VSCode
+**Tags**: #Roo Code #AI #Softwareentwicklung #AgileTeams #VSCode
 #Entwicklungstools #Mayflower #TechBlog
