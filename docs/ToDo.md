@@ -20,7 +20,7 @@
   - Verhindert Context-Window-Overflow und Systemausfälle
   - Gewährleistet kontinuierliche Systemfunktionalität
 
-- **[P1]** Zwei Modi haben den selben Namen (Sophia); einen der Modi umbenennen
+- **[P1]** Zwei Modi haben denselben Namen (Sophia); einen der Modi umbenennen
   - Gefährdet Systemintegrität durch Namenskonflikte
   - Kann zu falscher Modus-Auswahl und Funktionsfehlern führen
 
@@ -86,7 +86,12 @@
 4. **P3 - QUALITY GATES**: Aufrechterhaltung von Standards und Validierungsanforderungen
 5. **P4 - EFFICIENCY**: Optimierung von Performance und Ressourcennutzung
 
+# Neue Todos hier einfügen:
 - Bei der Implementierung von Tests, sollte vorher die Implementierung geprüft werden um den aktuellen COde zu versteheen
   - Tests sollten keine Methoden, Eoigenschaften, etc. die es gar nicht gibt.
   - Außnahme ist, wenn Test Driven Development genutzt wird
     - Da werden erst die Tests mit den Erwartungen an die Implementierung geschrieben und erst dann die Implementierung an den Test angepasst
+
+# Fragen die zu klären sind:
+- Wie würden parallele Modes miteinander kommunizieren, wenn sie Informationen austauschen müssen?
+  - Zum Beispiel mus der Frontend-Dev vom Backend-Dev wissen wie die Schnittstelle für die Backend-API aufgebaut ist
