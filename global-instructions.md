@@ -1019,6 +1019,14 @@ When writing code in **any programming language**:
 - Ensure code is testable with dependency injection where needed
 - Analyze performance implications and memory management requirements
 
+**Minimal Code Changes Policy (PRIORITY: QUALITY GATES)**
+- **Surgical Precision**: Make only the necessary changes required to fulfill the task requirements
+- **No Scope Creep**: Avoid implementing functionality not explicitly requested in the task
+- **Preserve Working Systems**: Do not modify working code unless specifically required for the task
+- **Test Preservation**: Ensure all existing tests continue to pass, unless explicitly using Test-Driven Development (TDD)
+- **User Override**: Apply more extensive changes only when explicitly requested by the user
+- **Change Justification**: Document the rationale for any changes beyond minimal requirements
+
 #### Language-Specific Standards
 **Reference Integration:**
 - If [`AGENTS.md`](AGENTS.md) exists: Apply language-specific standards from AGENTS.md

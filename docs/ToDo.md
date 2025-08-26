@@ -55,10 +55,11 @@
 - **[P3]** Modi sollen nochmals mit dem Agent Consultant überprüft werden, ob sie den Prompt Engineering Guide entsprechen
   - Sicherstellung der Qualitätsstandards und Konsistenz
 
-- **[P3]** Änderungen am Code sollen so wenig wie möglich gemacht werden, außer der Benutzer möchte es anders
+- **[P3]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** Änderungen am Code sollen so wenig wie möglich gemacht werden, außer der Benutzer möchte es anders
   - es sollten nur die nötigsten Änderungen durchgeführt werden
   - keine Änderungen, die nicht der Aufgabe dienen
   - Tests müssen immer erfolgreich durchlaufen, außer es wird explizit Test Driven Development angewendet
+  - **Implementiert als**: "Minimal Code Changes Policy (PRIORITY: QUALITY GATES)" in [`global-instructions.md`](global-instructions.md) unter Implementation Requirements
 
 - **[P3]** Features bzw. Funktionalitäten hinzufügen - Benutzer fragen
   - Wenn Features bzw. Funktionalitäten hinzugefügt werden sollen, die nicht explizit in der Aufgabe erwähnt wurden, dann muss der Benutzer gefragt werden, ob er damit einverstanden ist
