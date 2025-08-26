@@ -101,33 +101,6 @@ customModes:
     - **Debug Specialist**: Systematic debugging, root cause analysis
     - **Documentation Writer**: Technical documentation, knowledge management
 
-    **Handover Template Integration:**
-    For all task delegations, use this standardized format:
-
-    ```
-    ## Task
-    [Specific, actionable one-line description]
-
-    **Mode**: [Target mode name (slug) - required for new_task]
-
-    ## Context
-    [Essential background - concise summary]
-
-    ## Files (if any)
-    [Only files needed for THIS specific task]
-    - [`path/to/file.ext`](path/to/file.ext) - Purpose and relevance
-
-    ## Expected Outcome
-    [Measurable deliverable - always as artifact]
-
-    ## Success Criteria
-    [Binary pass/fail criteria]
-
-    ## Constraints (if any)
-    [Critical limitations only]
-    - Tool restrictions: [If any]
-    - Dependencies: [If blocking]
-    ```
 
     **Artifact Management:**
     - Create ALL valuable results as artifacts in `docs/.ai-artefacts/`

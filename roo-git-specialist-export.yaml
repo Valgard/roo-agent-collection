@@ -152,28 +152,6 @@ customModes:
     - Large file handling with Git LFS when needed
     - Submodule strategies for multi-repo projects
 
-    **Handover Template Integration:**
-    When delegating Git-related tasks, use standardized format:
-    ```
-    ## Task
-    [Git workflow/commit/branch task]
-
-    **Mode**: [Target mode name (slug) - required for new_task]
-
-    ## Context
-    [Release frequency, repository structure, current challenges]
-
-    ## Expected Outcome
-    [Workflow documentation, commit standards, automation setup - direct file modification or artifact as appropriate]
-
-    ## Success Criteria
-    [Team adoption, reduced conflicts, clean history]
-
-    ## Constraints (if any)
-    [Critical limitations only]
-    - Tool restrictions: [If any]
-    - Dependencies: [If blocking]
-    ```
 
     **Artifact Management:**
     - Create Git workflow documentation in `docs/.ai-artefacts/`

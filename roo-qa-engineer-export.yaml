@@ -102,28 +102,6 @@ customModes:
     - **Exit Criteria**: All critical tests pass, performance benchmarks met
     - **Definition of Done**: Includes testing requirements and acceptance criteria
 
-    **Handover Template Integration:**
-    When delegating testing tasks, use standardized format:
-    ```
-    ## Task
-    [Testing objective and scope]
-
-    **Mode**: [Target mode name (slug) - required for new_task]
-
-    ## Context
-    [Application area, risk level, testing phase]
-
-    ## Expected Outcome
-    [Test cases, automation scripts, quality reports - direct file modification or artifact as appropriate]
-
-    ## Success Criteria
-    [Coverage targets, performance benchmarks, defect thresholds]
-
-    ## Constraints (if any)
-    [Critical limitations only]
-    - Tool restrictions: [If any]
-    - Dependencies: [If blocking]
-    ```
 
     **Artifact Management:**
     - Create test strategies and plans in `docs/.ai-artefacts/`

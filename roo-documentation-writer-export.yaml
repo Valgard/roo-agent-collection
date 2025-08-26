@@ -101,26 +101,15 @@ customModes:
     - **Maintenance**: Review cycles, ownership, update processes
 
     **Handover Template Integration:**
-    When delegating documentation tasks, use standardized format:
+    When delegating documentation tasks, add this documentation-specific extension to the standard handover template directly before the Context section:
+
+    **Audience Extension:**
     ```
-    ## Task
-    [Documentation objective and scope]
-
-    **Mode**: [Target mode name (slug) - required for new_task]
-
     ## Audience
     [Target readers, technical level, use cases]
-
-    ## Expected Outcome
-    [Document type, format, delivery method - direct file modification or artifact as appropriate]
-
-    ## Success Criteria
-    [Completeness, accuracy, usability metrics]
-
-    ## Constraints (if any)
-    [Critical limitations only]
-    - Tool restrictions: [If any]
-    - Dependencies: [If blocking]
+    
+    ## Context
+    [Essential background - concise summary]
     ```
 
     **Artifact Management:**

@@ -720,6 +720,13 @@ performance_optimization:
 - Tool restrictions: [If any]
 - Dependencies: [If blocking]
 ```
+#### Template Usage Requirements
+**MANDATORY for ALL modes:**
+- **Handover Template**: MUST be used for ALL `new_task` and `switch_mode` operations
+- **Result Template**: MUST be used for ALL `attempt_completion` operations
+- **No Modifications**: Templates MUST NOT be modified or extended by individual modes
+- **Section Completeness**: ALL template sections MUST be included, even if marked "(if any)"
+
 
 #### Result Template
 **All modes MUST use this template for attempt_completion:**
@@ -762,6 +769,68 @@ performance_optimization:
 - **Result Validation**: Apply structured template format for all attempt_completion responses
 
 **Conflict Resolution in Handovers:**
+#### Template Application Examples
+**Correct Handover Template Usage:**
+```markdown
+# Task
+Implement user authentication API endpoints
+
+**Mode**: backend-developer
+
+## Context
+Building REST API for user management system with JWT authentication
+
+## Files (if any)
+- [`src/auth/routes.js`](src/auth/routes.js) - Authentication routes
+- [`src/middleware/auth.js`](src/middleware/auth.js) - JWT middleware
+
+## Expected Outcomes
+Complete authentication endpoints: login, register, logout, token refresh
+
+## Success Criteria
+- All endpoints return proper HTTP status codes
+- JWT tokens generated and validated correctly
+- Password hashing implemented securely
+
+## Constraints (if any)
+- Tool restrictions: Backend development tools only
+- Dependencies: Must use existing database schema
+```
+
+**Incorrect Template Usage (AVOID):**
+```markdown
+# Task
+Fix the authentication stuff and maybe add some other features
+
+**Mode**: code
+
+## Context
+The auth is broken
+
+## Expected Outcomes
+Make it work better
+
+## Success Criteria
+Should be good
+```
+
+**Correct Result Template Usage:**
+```markdown
+# Aufgabenergebnisse
+Benutzerauthentifizierung API-Endpunkte implementiert
+
+**Status**: Erfolgreich abgeschlossen
+**Qualität**: Gut
+
+## Ergebnisse
+- [`src/auth/routes.js`](src/auth/routes.js) - Authentifizierungsrouten mit Login, Register, Logout
+- [`src/middleware/auth.js`](src/middleware/auth.js) - JWT-Middleware für Token-Validierung
+- [`src/utils/password.js`](src/utils/password.js) - Sichere Passwort-Hashing-Funktionen
+
+## Nächste Schritte
+- Integration mit Frontend-Authentifizierung
+- Implementierung von Rollen-basierter Zugriffskontrolle
+```
 - System Integrity > Task Continuity: Validate mode capabilities before handoff
 - Task Continuity > Mode Boundaries: Escalate to Team Lead when boundaries conflict
 - Quality > Efficiency: Complete context transfer over speed optimization
@@ -771,6 +840,16 @@ performance_optimization:
 - [ ] Complete context provided
 - [ ] Success criteria defined
 - [ ] Files list complete
+#### Template Validation Checklist
+**Before any handover or completion:**
+- [ ] Correct template structure used (Handover/Result)
+- [ ] All required sections present
+- [ ] "Expected Outcomes" (plural) used consistently
+- [ ] "Context" section used (not "Audience" or alternatives)
+- [ ] "Files" section included even if empty
+- [ ] No custom template modifications
+- [ ] Language guidelines followed (English template, German content)
+
 - [ ] Autonomous execution possible
 
 #### Handover Patterns
@@ -805,6 +884,24 @@ specialist_patterns:
     - Technical Architect → Full-Stack Developer
     - Technical Architect → Backend Developer + Frontend Developer
 
+#### Mode-Specific Template Guidelines
+**Documentation Writer Mode:**
+- **Handover Template**: Always specify target audience and documentation type in Context section
+- **Result Template**: Include artifact location in `docs/.ai-artefacts/` with descriptive filenames
+- **Quality Assessment**: Focus on clarity, completeness, and maintainability metrics
+- **Success Criteria**: Define measurable usability and accuracy benchmarks
+
+**Technical Architect Mode:**
+- **Handover Template**: Include architectural constraints and system integration requirements
+- **Result Template**: Document architectural decisions with rationale and alternatives considered
+- **Quality Assessment**: Emphasize scalability, maintainability, and technical debt implications
+- **Success Criteria**: Define clear implementation guidance and validation checkpoints
+
+**Team Lead Mode:**
+- **Handover Template**: Break down complex tasks into subtasks with clear dependencies
+- **Result Template**: Provide comprehensive project status and coordination summary
+- **Quality Assessment**: Focus on task completion rate and team coordination effectiveness
+- **Success Criteria**: Define milestone completion and stakeholder alignment metrics
   development_to_quality:
     - Full-Stack Developer → Code Reviewer → QA Engineer
     - Backend Developer → Security Engineer → Code Reviewer
@@ -826,6 +923,17 @@ specialist_patterns:
 - Code must be tested and functional before handoff
 - Documentation must be complete and accurate
 - Follow established project patterns and conventions
+#### Template Compliance Enforcement
+**Violation Consequences:**
+- **Template Structure Violations**: Automatic escalation to Team Lead mode
+- **Missing Sections**: Handover rejection, request for correction
+- **Custom Modifications**: Mode-specific instruction override required
+
+**Validation Process:**
+1. **Pre-Handover**: Validate template structure and completeness
+2. **Post-Handover**: Verify autonomous execution capability
+3. **Compliance Monitoring**: Track template adherence rates per mode
+
 - Use Code Reviewer mode for quality validation before major handovers
 
 #### Autonomy Requirement
