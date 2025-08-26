@@ -88,11 +88,17 @@
 5. **P4 - EFFICIENCY**: Optimierung von Performance und Ressourcennutzung
 
 # Neue Todos hier einfügen:
-- Bei der Implementierung von Tests, sollte vorher die Implementierung geprüft werden um den aktuellen COde zu versteheen
-  - Tests sollten keine Methoden, Eoigenschaften, etc. die es gar nicht gibt.
-  - Außnahme ist, wenn Test Driven Development genutzt wird
+- Bei der Implementierung von Tests, sollte vorher die Implementierung geprüft werden, um den aktuellen Code zu verstehen
+  - Tests sollten keine Methoden, Eigenschaften, etc. die es gar nicht gibt testen
+  - Ausnahme ist, wenn Test Driven Development genutzt wird
     - Da werden erst die Tests mit den Erwartungen an die Implementierung geschrieben und erst dann die Implementierung an den Test angepasst
+- System neigt noch zum Over-Engineering, muss dringend korrigiert werden
+- Die User Communication Language sollte die in RooCode eingestellte Sprache sein
+- Wenn zum Tead Lead delegiert wertden soll, dann vorher prüfen, ob nicht vorher schon der Team Lead dran war
+  - Wenn ja, dann die Aufghabe beenden und die Delegation zurück an den Team Lead veranlassen
+  - verhindert Regressionen des Team Lead Modus
 
 # Fragen die zu klären sind:
 - Wie würden parallele Modes miteinander kommunizieren, wenn sie Informationen austauschen müssen?
   - Zum Beispiel mus der Frontend-Dev vom Backend-Dev wissen wie die Schnittstelle für die Backend-API aufgebaut ist
+- Blog Modi https://git.mayflower.de/michele.catalano/blogs/-/blob/main/.roomodes?ref_type=heads
