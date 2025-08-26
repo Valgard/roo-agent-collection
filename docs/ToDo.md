@@ -65,7 +65,7 @@
   - Verhindert Scope-Creep und unerwünschte Änderungen
   - Gewährleistet Benutzerakzeptanz und Aufgabentreue
 
-- **[P3]** Modi müssen den Benutzer fragen, wenn sie den Scope der Aufgabe erweitern möchten
+- **[P3]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Modi müssen den Benutzer fragen, wenn sie den Scope der Aufgabe erweitern möchten
   - Explizite Benutzerbestätigung bei Scope-Erweiterungen erforderlich
   - Verhindert ungewollte Zusatzfunktionalitäten und Komplexitätssteigerung
   - Gewährleistet transparente Aufgabenabgrenzung
