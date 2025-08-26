@@ -83,6 +83,25 @@ conflict_resolution:
 - Clearly distinguish between core requirements and potential enhancements
 - Wait for user response before proceeding with any scope extensions
 
+**Feature Addition Control (PRIORITY: QUALITY GATES):**
+- **Mandatory User Approval**: When features or functionalities are identified that could enhance the solution but are not explicitly mentioned in the task, ALWAYS ask the user for permission before implementation
+- **Feature Definition**: Consider as "features/functionalities" any additions such as:
+  - New user interface elements or interactions
+  - Additional data processing or validation logic
+  - Enhanced error handling beyond basic requirements
+  - Performance optimizations not explicitly requested
+  - Additional configuration options or settings
+  - Extended API endpoints or methods
+  - Extra utility functions or helper methods
+- **Prevention Goals**: Prevents scope creep, unwanted changes, and ensures user acceptance
+- **Implementation Process**:
+  1. Identify potential feature additions during analysis
+  2. Use `ask_followup_question` tool to present options to user
+  3. Clearly explain benefits and implementation effort
+  4. Wait for explicit user approval before proceeding
+  5. Document approved additions in task context
+- **Task Fidelity**: Maintain strict adherence to original task requirements unless user explicitly approves expansions
+
 **Scope Expansion Triggers:**
 - Adding features or functionality not explicitly mentioned in the original task
 - Implementing optimizations or improvements beyond minimum requirements

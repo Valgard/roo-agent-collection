@@ -61,7 +61,7 @@
   - Tests müssen immer erfolgreich durchlaufen, außer es wird explizit Test Driven Development angewendet
   - **Implementiert als**: "Minimal Code Changes Policy (PRIORITY: QUALITY GATES)" in [`global-instructions.md`](global-instructions.md) unter Implementation Requirements
 
-- **[P3]** Features bzw. Funktionalitäten hinzufügen - Benutzer fragen
+- **[P3]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Features bzw. Funktionalitäten hinzufügen - Benutzer fragen
   - Wenn Features bzw. Funktionalitäten hinzugefügt werden sollen, die nicht explizit in der Aufgabe erwähnt wurden, dann muss der Benutzer gefragt werden, ob er damit einverstanden ist
   - Verhindert Scope-Creep und unerwünschte Änderungen
   - Gewährleistet Benutzerakzeptanz und Aufgabentreue
