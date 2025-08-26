@@ -154,7 +154,8 @@ customModes:
             next|\\.nuxt|coverage)).*(\\.(?:tests?|spec|unit|integration|e2e|cy\
             |acceptance|performance|load|stress|security|accessibility|feature)\
             \\.[a-z]{2,6}|[\\/](?:tests?|__tests__|spec)[\\/].*\\.[a-z]{2,6}|\\\
-            .feature$|\\.(?:md|txt|yaml|yml|json|xml|log))$",
+            .feature$|(?:test_|spec_).*\\.[a-z]{2,6}$|\\.(?:md|txt|yaml|yml|jso\
+            n|xml|log))$",
           description: "Test files, specifications, and QA documentation"
         }
     ]
