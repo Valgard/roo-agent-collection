@@ -101,7 +101,14 @@
   - Wenn ja, dann die Aufghabe beenden und die Delegation zurück an den Team Lead veranlassen
   - verhindert Regressionen des Team Lead Modus
 
+- **Content Optimization Opportunities:** / **Content Quality Improvements (Effort: Medium, Impact: Medium)**
+   - Content Writer: More specific methodology
+     - **Content Writer:** Implement SEO-focused methodology
+   - UX/UI Designer: Enhanced user research triggers
+     - **UX/UI Designer:** Add user research thinking triggers
+   - Git Specialist: More automation examples
+     - **Git Specialist:** Include automation workflow examples
+
 # Fragen die zu klären sind:
-- Wie würden parallele Modes miteinander kommunizieren, wenn sie Informationen austauschen müssen?
-  - Zum Beispiel mus der Frontend-Dev vom Backend-Dev wissen wie die Schnittstelle für die Backend-API aufgebaut ist
-- Blog Modi https://git.mayflower.de/michele.catalano/blogs/-/blob/main/.roomodes?ref_type=heads
+- Weitere Modi:
+  - Micheles Blog Modi https://git.mayflower.de/michele.catalano/blogs/-/blob/main/.roomodes?ref_type=heads
