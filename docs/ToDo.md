@@ -35,7 +35,7 @@
   - Angaben zu Tools dürfen nicht verloren gehen
   - Kritisch für Aufgabenkontinuität und Kontexterhaltung
 
-- **[P2]** Den Unteraufgaben sollte die Aufgabe, die die Unteraufgabe erstellt hat, mit übergeben werden (Name und evtl ID)
+- **[P2]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Den Unteraufgaben sollte die Aufgabe, die die Unteraufgabe erstellt hat, mit übergeben werden (Name und evtl ID)
   - Hier sollte auch die komplette Kette der Aufgaben angegeben werden
   - Der Modus der entsprechenden Aufgabe muss auch mit angegeben werden
   - Damit lässt sich die Aufgabenverarbeitung besser tracken

@@ -702,6 +702,19 @@ performance_optimization:
 
 **Mode**: [Target mode name (slug) - required for new_task]
 
+## Task Chain (PRIORITY: P2 TASK CONTINUITY)
+
+| Step | Mode | Task | Status |
+|------|------|------|--------|
+| 1 | User | [Original User Request] | Completed |
+| 2 | [Mode 1] | [Task 1] | Completed |
+| 3 | [Mode 2] | [Task 2] | Completed |
+| 4 | [Mode 3] | [Task 3] | Completed |
+| N | → **Current** | [Target Mode] | [Current Task] | **In Progress** |
+
+**Chain Context**: [1-2 sentences explaining why this task fits into the overall workflow]
+**Decision Rationale**: [Explanation why delegation is necessary instead of task completion]
+
 ## Context
 [Essential background - concise summary]
 
