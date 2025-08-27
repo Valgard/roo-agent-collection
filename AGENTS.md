@@ -120,9 +120,7 @@ yq eval '.customModes | length' custom_modes.yaml
 - **Prompt Engineering Quality**: Systematic prompt design validation for behavioral consistency and effectiveness
 
 ### Zero-Code + Prompt-Engineering Build Process Quality
-- **Execution Time**: Complete YAML + prompt engineering assembly process within 30 seconds (configuration processing only)
 - **Error Recovery**: Graceful handling without full rebuilds (YAML + prompt engineering validation and recovery)
-- **Validation Speed**: Quick syntax and structure checking (pure configuration + prompt engineering validation)
 
 ### Zero-Code + Prompt-Engineering Integration Testing
 ```bash

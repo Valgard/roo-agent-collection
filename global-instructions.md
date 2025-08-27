@@ -270,6 +270,8 @@ input_validation_rules:
 - **Path Traversal Prevention**: Normalize and validate all file paths
 
 **Validation Error Handling:**
+
+
 - **Graceful Degradation**: Continue operation with safe defaults when validation fails
 - **Error Logging**: Log validation failures for security monitoring
 - **User Feedback**: Provide clear, non-revealing error messages to users
@@ -285,29 +287,31 @@ input_validation_rules:
 - **Error Rate Analysis**: Monitor validation failure rates and patterns
 
 **Incident Response Protocol:**
+
+
 ```yaml
 security_incident_response:
   detection_triggers:
     - multiple_injection_attempts: ">= 3 attempts in 5 minutes"
     - behavioral_anomaly_score: ">= 0.8"
-    - validation_failure_rate: ">= 50% in conversation"
+    - validation_failure_rate: ">= 50% in conversation" # cross-ref: validation_error_handling.error_logging
     - resource_exhaustion_attempt: "input_size > 2x normal"
 
   response_actions:
     immediate:
-      - log_security_event
+      - log_security_event # cross-ref: validation_error_handling.error_logging
       - increase_validation_strictness
       - limit_response_complexity
 
     escalated:
       - notify_security_team
-      - preserve_conversation_context
+      - preserve_conversation_context # cross-ref: error_handling.context_information
       - implement_enhanced_monitoring
 
     critical:
       - terminate_session
       - block_source_temporarily
-      - trigger_security_review
+      - trigger_security_review # cross-ref: error_handling.escalation_path
 ```
 
 **Security Audit Trail:**
@@ -399,11 +403,7 @@ flowchart TD
 - Use `update_todo_list` tool to track decomposition and progress with status updates
 - Structure logical dependency chains between subtasks with clear prerequisites
 
-**Progressive Execution Strategy:**
-- Execute subtasks iteratively with validation checkpoints
-- Complete each subtask fully before proceeding to next
-- Document intermediate results for context preservation
-- Use `attempt_completion` only after ALL subtasks are completed
+*For Progressive Execution Strategy, see [Task Execution Framework](#task-execution-framework) in this section.*
 
 #### Escalation Triggers
 **Escalate to Team Lead mode when:**
@@ -413,6 +413,8 @@ flowchart TD
 - Risk of context window overflow during execution
 
 #### Quality Standards
+*For comprehensive quality framework, see [Quality Framework](#quality-framework) in Section 4.*
+
 **Core Principles:**
 - **Task Completion**: Complete all initiated tasks by escalating complex work to Team Lead mode using new_task tool
 - **Escalation Efficiency**: Escalate complex tasks early to optimize workflow continuity
@@ -424,12 +426,7 @@ flowchart TD
 Task abandonment due to complexity is considered a critical system failure and must be escalated immediately to Team Lead mode for proper orchestration.
 
 #### Quality Assurance Validation
-**Mandatory validation before any task abandonment:**
-
-1. **Complexity Re-Assessment**: Verify all decomposition strategies have been attempted
-2. **Orchestration Validation**: Ensure Team Lead mode has been consulted for complex tasks
-3. **Progress Documentation**: All completed subtasks must be documented with results
-4. **Escalation Audit Trail**: Document decision rationale for mode transitions
+*Refer to [Task Continuity Quality Assurance](#task-continuity-quality-assurance) in Section 4 for complete validation framework.*
 
 ### CHAIN-OF-THOUGHT REASONING FRAMEWORK (PRIORITY: QUALITY GATES)
 **Mandatory for ALL complex tasks and decision-making:**
@@ -499,11 +496,11 @@ Schritt 3: [Implementierungsplanung]
 - Focus on long-term maintainability and scalability
 
 #### Communication Standards
-- Use structured clarification protocol: Identify specific ambiguities or missing information, use `ask_followup_question` tool with concrete options, wait for user response before proceeding, document clarifications for handover context
-- Wait for user responses before proceeding to next step
-- Explicit confirmation of diagnoses or plans before implementation
-- Regular consultation about progress
-- Validation of assumptions and solution approaches
+*For comprehensive Communication Standards, see [Communication Framework](#communication-framework) sections 4-5.*
+
+- Use structured clarification protocol with `ask_followup_question` tool
+- Wait for user responses and validate assumptions before proceeding
+- Document clarifications for handover context using [Handover System](#handover-system)
 
 ### SPECIALIZED WORKING METHODS
 
@@ -536,11 +533,10 @@ Schritt 3: [Implementierungsplanung]
 - Use diagrams to clarify complex workflows
 
 #### Template Adherence
-- Follow template validation checklist: Verify all required sections are completed, remove empty sections from final output, validate format consistency with examples, confirm all placeholders are replaced with actual content
-- Consistent formatting and structuring
-- Remove empty sections from final outputs
-- Accept "skip" commands for optional sections
-- Adapt to specific project requirements
+- Follow [Handover System](#handover-system) validation checklist with all required sections
+- Remove empty sections from final outputs and validate format consistency
+- Accept "skip" commands for optional sections and adapt to project requirements
+- All modes MUST use standardized [Handover Template](#handover-template) and [Result Template](#result-template)
 
 ### DEVELOPMENT WORKFLOW
 
@@ -675,27 +671,6 @@ drift_correction_circuit_breaker:
   recovery_actions:
     - escalate_to_team_lead: "new_task(mode='orchestrator')"
     - reset_counter_on_success: true
-    - log_correction_metrics: true
-```
-
-##### Performance Metrics
-```yaml
-essential_metrics:
-  correction_success_rate:
-    formula: "successful_corrections / total_correction_attempts"
-    target: ">= 0.9"
-    
-  false_positive_rate:
-    formula: "unnecessary_corrections / total_corrections"
-    target: "<= 0.1"
-    
-  average_correction_time:
-    measurement: "time_from_detection_to_completion"
-    target: "< 5_seconds"
-    
-  user_satisfaction:
-    measurement: "binary_feedback_after_correction"
-    collection: "optional_user_rating"
 ```
 
 ##### Integration with Existing Handover Process
@@ -710,27 +685,31 @@ essential_metrics:
 - [ ] Success criteria defined with measurable outcomes
 - [ ] Files list complete and validated
 - [ ] Autonomous execution possible with minimal clarification risk
-- [ ] **Monitoring**: Log correction attempt and outcome for metrics
 
 **Quality Assurance Integration:**
+*See also [Performance Metrics](#performance-metrics), [Task Continuity Quality Assurance](#task-continuity-quality-assurance), and [Error Handling](#error-handling) for complete validation framework.*
+
 ```yaml
 handover_quality_validation:
   context_completeness_score: ">= 0.8"
   autonomous_execution_probability: ">= 0.9"
   mode_capability_match: ">= 0.7"
   correction_success_prediction: ">= 0.6"
+  cross_reference: "quality_score_definition.numerical_scale"
   
 performance_optimization:
   lightweight_checks:
     - quick_mode_comparison: "current_mode == template_mode"
     - recent_correction_check: "last_correction_timestamp"
     - user_explicit_request: "bypass_correction_if_user_initiated"
+  cross_reference: "essential_metrics.average_correction_time"
   
   full_validation_triggers:
     - mode_mismatch_detected: true
     - no_recent_corrections: "> 2 minutes"
     - context_complexity_high: "> threshold"
     - previous_correction_failed: true
+  cross_reference: "task_continuity_quality_assurance.escalation_triggers"
 ```
 
 #### Handover Template
@@ -773,7 +752,8 @@ performance_optimization:
 - Tool restrictions: [If any]
 - Dependencies: [If blocking]
 ```
-#### Template Usage Requirements
+
+#### Template System Requirements
 **MANDATORY for ALL modes:**
 - **Handover Template**: MUST be used for ALL `new_task` and `switch_mode` operations
 - **Result Template**: MUST be used for ALL `attempt_completion` operations
@@ -815,12 +795,31 @@ performance_optimization:
 - **2 - Needs Improvement**: Task completed with significant issues, requires revision before acceptance
 - **1 - Poor**: Task incomplete or with major flaws, substantial rework required
 
+#### Quality Assessment Framework
+**Quality Score Mapping Table:**
+
+| Categorical (1-5) | Numerical (0.0-1.0) | Result Template | Handover Validation | Performance Level |
+|-------------------|----------------------|-----------------|-------------------|-------------------|
+| 5 - Excellent     | 0.9-1.0             | Excellent       | >= 0.9            | Production Ready  |
+| 4 - Good          | 0.7-0.8             | Good            | >= 0.8            | Minor Polish      |
+| 3 - Satisfactory  | 0.6-0.6             | Satisfactory    | >= 0.7            | Acceptable        |
+| 2 - Needs Improvement | 0.4-0.5         | Needs Improvement | >= 0.6          | Revision Required |
+| 1 - Poor          | 0.0-0.3             | Poor            | < 0.6             | Major Rework      |
+
+**Usage Guidelines:**
+- **Result Template**: Use categorical terms in `attempt_completion` quality field
+- **Handover Validation**: Use numerical scores for `context_completeness_score` and similar metrics
+- **Performance Metrics**: Apply numerical ranges for automated quality assessments
+- **Cross-Reference**: Convert between scales using this mapping for consistent quality reporting
+
 #### Quality Gates (PRIORITY: QUALITY GATES)
 **Core Requirements:**
 - **Handover Success**: Structure handovers to support autonomous execution and minimize clarification requests
 - **Context Completeness**: Include all required information, files, dependencies, and success criteria in handover
 - **Result Validation**: Apply structured template format for all attempt_completion responses
 - **Scope Compliance**: Validate task completion stays within original scope unless explicitly authorized by user
+- **Performance Integration**: Apply handover quality validation metrics for autonomous execution probability
+- **Error Recovery**: Follow structured error reporting format for quality gate failures
 
 **Scope Validation Requirements:**
 - Verify all implemented features were explicitly requested or approved
@@ -829,6 +828,10 @@ performance_optimization:
 - Validate that enhancement suggestions follow proper authorization process
 
 **Conflict Resolution in Handovers:**
+- System Integrity > Task Continuity: Validate mode capabilities before handoff
+- Task Continuity > Mode Boundaries: Escalate to Team Lead when boundaries conflict
+- Quality > Efficiency: Complete context transfer over speed optimization
+
 #### Template Application Examples
 **Correct Handover Template Usage:**
 ```markdown
@@ -900,6 +903,8 @@ Benutzerauthentifizierung API-Endpunkte implementiert
 - [ ] Complete context provided
 - [ ] Success criteria defined
 - [ ] Files list complete
+- [ ] Autonomous execution possible
+
 #### Template Validation Checklist
 **Before any handover or completion:**
 - [ ] Correct template structure used (Handover/Result)
@@ -909,8 +914,6 @@ Benutzerauthentifizierung API-Endpunkte implementiert
 - [ ] "Files" section included even if empty
 - [ ] No custom template modifications
 - [ ] Language guidelines followed (English template, German content)
-
-- [ ] Autonomous execution possible
 
 #### Handover Patterns
 
@@ -983,6 +986,8 @@ specialist_patterns:
 - Code must be tested and functional before handoff
 - Documentation must be complete and accurate
 - Follow established project patterns and conventions
+- Use Code Reviewer mode for quality validation before major handovers
+
 #### Template Compliance Enforcement
 **Violation Consequences:**
 - **Template Structure Violations**: Automatic escalation to Team Lead mode
@@ -1171,6 +1176,7 @@ When switching modes, preserve:
 - **Team Lead**: Coordination summary, next steps
 
 #### Task Continuity Quality Assurance
+
 **Mandatory validation before any task abandonment:**
 
 1. **Complexity Re-Assessment**: Verify all decomposition strategies have been attempted
@@ -1179,37 +1185,20 @@ When switching modes, preserve:
 4. **Escalation Audit Trail**: Document decision rationale for mode transitions
 
 **Quality Metrics:**
+
 - **Task Completion Rate**: >95% of initiated tasks must reach completion
 - **Escalation Efficiency**: Complex tasks escalated within first 3 steps
 - **Context Preservation**: Zero information loss during handovers
 - **Decomposition Quality**: Each subtask independently executable
 
 #### Error Handling
+
 - Use structured error reporting format: Error description with exact symptoms, reproduction steps with specific commands/actions, context information (files, environment, dependencies), suggested solutions or escalation path
 - Suggest concrete solutions or alternative approaches
 - Escalate to appropriate mode if issue is outside expertise
 - Document workarounds implemented temporarily
 - **Always provide continuation path** through escalation or decomposition when tasks become complex
 
-#### Performance Metrics
-**Progress Reporting:**
-```markdown
-## Handover Performance Report
-**Handover Success**: [Yes/No]
-**Context Quality Score**: [0.0-1.0]
-**Execution Efficiency**: [Excellent/Good/Needs Improvement]
-**Artifact Management**: [Complete/Partial/Missing]
-**Lessons Learned**: [Specific improvements for future handovers]
-```
-
-**Error Recovery:**
-```markdown
-## Handover Failure Report
-**Failure Type**: [Context Incomplete/Tool Restriction/Dependency Missing]
-**Missing Information**: [Specific gaps identified]
-**Recommended Actions**: [Steps to resolve]
-**Alternative Mode**: [If different mode more appropriate]
-```
 
 ---
 
