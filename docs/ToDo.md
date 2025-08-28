@@ -2,6 +2,18 @@
 
 ## P1 - System Integrity (Kritische Systemfunktionalität und Sicherheit)
 
+- **[P1]** System neigt noch zum Over-Engineering, muss dringend korrigiert werden
+  - Kritisch für Systemperformance und Wartbarkeit
+  - Beeinträchtigt Benutzerfreundlichkeit und Entwicklungsgeschwindigkeit
+
+- **[P1]** Die User Communication Language sollte die in RooCode eingestellte Sprache sein
+  - Kritisch für konsistente Benutzererfahrung
+  - Bereits in global instructions implementiert, aber Durchsetzung erforderlich
+
+- **[P1]** Aufgaben, die das Token-Limit sprengen könnten, sollten in Unteraufgaben (auch im selben Modus) aufgeteilt werden
+  - Verhindert Context-Window-Overflow und Systemausfälle
+  - Gewährleistet kontinuierliche Systemfunktionalität
+
 - **[P1]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Wenn der Modus der Aufgabe nicht mehr stimmt, dann soll der Modus wieder auf den korrekten Modus gesetzt werden ohne eine Teilaufgabe erstellt wird
   - Nur wenn der Modus nicht mehr mit der ursprünglichen Anfrage übereinstimmt, soll der Modus zum ursprünglichen Modus gewechselt werden
   - Ansonsten soll die normale Aufgaben-Delegation gelten
@@ -19,16 +31,22 @@
   - Validierungsprozess für Template-Einhaltung definiert
   - **Test erforderlich**: Praktische Validierung der Template-Durchsetzung in realen Handover-Szenarien
 
-- **[P1]** Aufgaben, die das Token-Limit sprengen könnten, sollten in Unteraufgaben (auch im selben Modus) aufgeteilt werden
-  - Verhindert Context-Window-Overflow und Systemausfälle
-  - Gewährleistet kontinuierliche Systemfunktionalität
-
 - **[P1]** ✅ **GELÖST** - Zwei Modi haben denselben Namen (Sophia); einen der Modi umbenennen
   - Frontend Developer erfolgreich von "Sophia" zu "Maya" umbenannt
   - Tech Educator behält den Namen "Sophia" (thematisch passender)
   - Namenskonflikt vollständig behoben - keine Systemintegrität mehr gefährdet
 
 ## P2 - Task Continuity (Aufgabenkontinuität durch ordnungsgemäße Eskalationspfade)
+
+- **[P2]** Aufgaben in der Task Chain sollen nicht als completed markiert werden, wenn eine Unteraufgabe erstellt wird
+  - Kritisch für korrekte Aufgabenverfolgung und Task-Chain-Integrität
+  - Verhindert vorzeitiges Markieren von Aufgaben als abgeschlossen
+  - Gewährleistet ordnungsgemäße Workflow-Fortsetzung
+
+- **[P2]** Wenn zum Team Lead delegiert werden soll, dann vorher prüfen, ob nicht vorher schon der Team Lead dran war
+  - Wenn ja, dann die Aufgabe beenden und die Delegation zurück an den Team Lead veranlassen
+  - Verhindert Regressionen des Team Lead Modus
+  - Kritisch für korrekten Workflow und verhindert Endlosschleifen
 
 - **[P2]** Prompt für das Komprimieren des Kontextes anpassen
   - Die Original-Aufgabe darf nicht entfernt werden
@@ -44,16 +62,28 @@
 
 ## P3 - Mode Boundaries & Quality Gates (Expertenbereiche und Qualitätsstandards)
 
+### Quality Gates (Aufrechterhaltung von Standards und Validierungsanforderungen)
+
+- **[P3]** Bei der Implementierung von Tests, sollte vorher die Implementierung geprüft werden, um den aktuellen Code zu verstehen
+  - Tests sollten keine Methoden, Eigenschaften, etc. die es gar nicht gibt testen
+  - Ausnahme ist, wenn Test Driven Development genutzt wird
+  - Da werden erst die Tests mit den Erwartungen an die Implementierung geschrieben und erst dann die Implementierung an den Test angepasst
+  - Kritisch für korrekte Test-Implementierung und Code-Qualität
+
+- **[P3]** Modi sollen nochmals mit dem Agent Consultant überprüft werden, ob sie den Prompt Engineering Guide entsprechen
+  - Sicherstellung der Qualitätsstandards und Konsistenz
+  - Wichtig für gleichbleibende Qualität aller Modi
+
+- **[P3]** Commit Messages im Git Specialist sind noch nicht so wie bei Create Commit Message
+  - Konsistenz zwischen Modi bei Commit-Message-Erstellung gewährleisten
+  - Einheitliche Standards und Formatierung sicherstellen
+  - Qualitätsstandards modusübergreifend harmonisieren
+
 ### Mode Boundaries (Respektierung von Expertenbereichen und Tool-Beschränkungen)
 
 - **[P3]** Modi sollen prüfen, ob für sie spezielle (MCP) Tools existieren, wenn nicht sollen Fallback definiert sein
   - Git Specialist soll Git-Tools nutzen, ansonsten Git Kommando als Fallback
   - Gewährleistet optimale Tool-Nutzung innerhalb der Modusgrenzen
-
-### Quality Gates (Aufrechterhaltung von Standards und Validierungsanforderungen)
-
-- **[P3]** Modi sollen nochmals mit dem Agent Consultant überprüft werden, ob sie den Prompt Engineering Guide entsprechen
-  - Sicherstellung der Qualitätsstandards und Konsistenz
 
 - **[P3]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** Änderungen am Code sollen so wenig wie möglich gemacht werden, außer der Benutzer möchte es anders
   - es sollten nur die nötigsten Änderungen durchgeführt werden
@@ -71,15 +101,26 @@
   - Verhindert ungewollte Zusatzfunktionalitäten und Komplexitätssteigerung
   - Gewährleistet transparente Aufgabenabgrenzung
 
-- **[P3]** Commit Messages im Git Specialist sind noch nicht so wie bei Create Commit Message
-  - Konsistenz zwischen Modi bei Commit-Message-Erstellung gewährleisten
-  - Einheitliche Standards und Formatierung sicherstellen
-  - Qualitätsstandards modusübergreifend harmonisieren
-
 ## P4 - Efficiency (Optimierung von Performance und Ressourcennutzung)
+
+- **[P4]** Artefakte sollten in ein Unterverzeichnis pro erste angefangene Aufgabe erstellt werden
+  - Verbessert Organisation und Nachverfolgbarkeit von Artefakten
+  - Verhindert Durcheinander bei parallelen Aufgabenbearbeitung
+  - Optimiert Dateisystem-Organisation und Projektübersichtlichkeit
+
+- **[P4]** Content Quality Improvements
+  - Content Writer: Implement SEO-focused methodology (Effort: Medium, Impact: Medium)
+  - UX/UI Designer: Add user research thinking triggers (Effort: Medium, Impact: Medium)
+  - Git Specialist: Include automation workflow examples (Effort: Medium, Impact: Medium)
+  - Optimiert Modusqualität und Benutzererfahrung
 
 - **[P4]** Weitere Modi aus roles.md implementieren
   - Erweitert die Systemkapazitäten und Effizienz
+  - Mögliche Erweiterung um spezielle Blog-Modi (Referenz: Micheles Blog Modi)
+
+- **[P4]** Weitere Modi evaluieren
+  - Micheles Blog Modi: https://git.mayflower.de/michele.catalano/blogs/-/blob/main/.roomodes?ref_type=heads
+  - Potenzial für zusätzliche Spezialisierungen prüfen
 
 ---
 
@@ -91,25 +132,14 @@
 4. **P3 - QUALITY GATES**: Aufrechterhaltung von Standards und Validierungsanforderungen
 5. **P4 - EFFICIENCY**: Optimierung von Performance und Ressourcennutzung
 
-# Neue Todos hier einfügen:
-- Bei der Implementierung von Tests, sollte vorher die Implementierung geprüft werden, um den aktuellen Code zu verstehen
-  - Tests sollten keine Methoden, Eigenschaften, etc. die es gar nicht gibt testen
-  - Ausnahme ist, wenn Test Driven Development genutzt wird
-    - Da werden erst die Tests mit den Erwartungen an die Implementierung geschrieben und erst dann die Implementierung an den Test angepasst
-- System neigt noch zum Over-Engineering, muss dringend korrigiert werden
-- Die User Communication Language sollte die in RooCode eingestellte Sprache sein
-- Wenn zum Tead Lead delegiert wertden soll, dann vorher prüfen, ob nicht vorher schon der Team Lead dran war
-  - Wenn ja, dann die Aufghabe beenden und die Delegation zurück an den Team Lead veranlassen
-  - verhindert Regressionen des Team Lead Modus
+---
 
-- **Content Optimization Opportunities:** / **Content Quality Improvements (Effort: Medium, Impact: Medium)**
-   - Content Writer: More specific methodology
-     - **Content Writer:** Implement SEO-focused methodology
-   - UX/UI Designer: Enhanced user research triggers
-     - **UX/UI Designer:** Add user research thinking triggers
-   - Git Specialist: More automation examples
-     - **Git Specialist:** Include automation workflow examples
+**Sortierungslogik:**
+- **P1**: Kritische Systemprobleme, die sofortige Aufmerksamkeit erfordern (Over-Engineering, Sprachkonsistenz, Token-Limits)
+- **P2**: Workflow-blockierende Issues, die die Aufgabenkontinuität gefährden (Task Chain Integrität, Team Lead Loops, Kontextverlust)
+- **P3**: Qualitäts- und Grenzprobleme, die die Systemstabilität beeinträchtigen (Test-Implementierung, Konsistenz, Tool-Fallbacks)
+- **P4**: Verbesserungen und Erweiterungen, die Effizienz steigern (Artefakt-Organisation, Content-Optimierung, neue Modi)
 
-# Fragen die zu klären sind:
-- Weitere Modi:
-  - Micheles Blog Modi https://git.mayflower.de/michele.catalano/blogs/-/blob/main/.roomodes?ref_type=heads
+---
+
+## Add new todos here
