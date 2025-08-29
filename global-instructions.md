@@ -939,6 +939,25 @@ Benutzerauthentifizierung API-Endpunkte implementiert
 **Conditional**: Based on results or analysis
 - Usage: Decision-based workflows with branching logic
 
+#### Team Lead Coordination (Team Lead Exklusivität)
+```yaml
+team_lead_coordination:
+  pattern: "coordinated_sequential"
+  workflow: "Team Lead → Specialist → Team Lead → Next Specialist"
+  benefits:
+    - continuous_project_oversight: true
+    - context_accumulation: "progressive_context_building"
+    - quality_gates: "milestone_based_validation"
+    - stakeholder_alignment: "maintained_throughout"
+
+  # P2 Punkt 2: Team Lead Exclusivity and Task Chain Return
+  exclusivity_control:
+    single_active_principle: "only_one_team_lead_simultaneously"
+    task_chain_return: "return_to_original_when_additional_team_lead_needed"
+    coordination_responsibility: "original_team_lead_coordinates_all_downstream_tasks"
+    loop_protection: "max_depth_3_automatic_return_with_context"
+```
+
 #### Communication Excellence
 **Chain Documentation:**
 - Always provide complete context when delegating tasks to other modes using handover template
