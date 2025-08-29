@@ -38,7 +38,7 @@
 
 ## P2 - Task Continuity (Aufgabenkontinuität durch ordnungsgemäße Eskalationspfade)
 
-- **[P2]** Aufgaben in der Task Chain sollen nicht als completed markiert werden, wenn eine Unteraufgabe erstellt wird
+- **[P2]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Aufgaben in der Task Chain sollen nicht als completed markiert werden, wenn eine Unteraufgabe erstellt wird
   - Kritisch für korrekte Aufgabenverfolgung und Task-Chain-Integrität
   - Verhindert vorzeitiges Markieren von Aufgaben als abgeschlossen
   - Gewährleistet ordnungsgemäße Workflow-Fortsetzung
@@ -47,6 +47,8 @@
   - Wenn ja, dann die Aufgabe beenden und die Delegation zurück an den Team Lead veranlassen
   - Verhindert Regressionen des Team Lead Modus
   - Kritisch für korrekten Workflow und verhindert Endlosschleifen
+  - **Implementation**: Task Chain Management mit [>] Delegated Status, Parent-Child Hierarchie und Chain-of-Thought Protokoll in [`global-instructions.md`](global-instructions.md)
+  - **73Token-Optimierung**: Bei vollständiger Funktionalität und Prompt Engineering Guide-Konformität
 
 - **[P2]** Prompt für das Komprimieren des Kontextes anpassen
   - Die Original-Aufgabe darf nicht entfernt werden

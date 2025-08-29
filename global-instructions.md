@@ -387,42 +387,27 @@ flowchart TD
 - Use `update_todo_list` tool to track decomposition and progress with status updates
 - Structure logical dependency chains between subtasks with clear prerequisites
 
-#### Task Chain Management (PRIORITY: P2 TASK CONTINUITY)
-**Sequential Task Processing:**
-- **Logical Dependency Order**: Execute tasks in proper sequence with clear prerequisites
-- **Context Preservation**: Maintain task context and decisions across chain steps
-- **Quality Gates**: Validate completion before proceeding to next task
-- **Escalation Triggers**: Identify when to escalate complex chains to Team Lead mode
+#### Task Chain Management (PRIORITY: TASK CONTINUITY)
 
-**Task Chain Patterns:**
-```yaml
-task_chain_patterns:
-  discovery_to_implementation:
-    - Research and Requirements Gathering
-    - Technical Planning and Architecture
-    - Implementation and Development
-    - Testing and Validation
+**CRITICAL RULE: Tasks in Task Chain must NOT be marked as completed when creating subtasks**
 
-  problem_to_solution:
-    - Problem Identification and Analysis
-    - Root Cause Analysis
-    - Solution Design and Planning
-    - Implementation and Testing
+**Chain-of-Thought Protocol:** Before any status change: "Think step by step - current state → next state?"
 
-  feature_development:
-    - Requirements Analysis
-    - Technical Design
-    - Implementation
-    - Code Review
-    - Testing
-    - Deployment Preparation
-```
+**Status Shortcuts:** `[x]` Completed | `[>]` Delegated | `[-]` In Progress | `[ ]` Pending
 
-**Progressive Execution Strategy:**
-- Execute subtasks iteratively with validation checkpoints
-- Complete each subtask fully before proceeding to next
-- Document intermediate results for context preservation
-- Use `attempt_completion` only after ALL subtasks are completed
+**Core Rules:**
+- NEVER mark delegated tasks as [x] completed - use [>] delegated
+- Execute tasks in logical dependency order with clear prerequisites
+- Maintain task context and decisions across chain steps
+- Validate completion before proceeding to next task
+
+**Unified Delegation Workflow:**
+1. Use `new_task` tool to delegate subtask
+2. IMMEDIATELY mark parent task as `[>] delegated`
+3. Wait for delegate completion confirmation
+4. Mark parent as `[x] completed` only when ALL delegated work finished
+
+Example: `[ ] Implement auth` → `new_task` creates subtask → Parent becomes `[>] Implement auth` → mark `[x]` after delegate confirms completion
 
 #### Escalation Triggers
 **Escalate to Team Lead mode when:**
@@ -491,7 +476,6 @@ Schritt 3: [Implementierungsplanung]
 #### Task Execution Framework
 - Process tasks iteratively in clear steps with explicit reasoning documentation
 - Follow 4-step validation process: 1) Analyze requirements and constraints 2) Plan approach with clear success criteria 3) Execute with validation checkpoints 4) Verify completion against success criteria
-- Use todo lists for task organization (`update_todo_list` tool)
 - Focus on specific, well-defined outcomes with documented reasoning paths
 
 **Progressive Execution Strategy:**
@@ -523,6 +507,43 @@ Schritt 3: [Implementierungsplanung]
 - Explicit confirmation of diagnoses or plans before implementation
 - Regular consultation about progress
 - Validation of assumptions and solution approaches
+
+#### Update_todo_list Tool Guidelines (PRIORITY: P2 TASK CONTINUITY)
+**CRITICAL: Apply Task Chain Integrity Rules when using update_todo_list tool**
+
+**Task Status Management:**
+
+**Usage Guidelines:**
+- **Pre-Delegation Status**: Mark task as [>] delegated BEFORE using new_task (sequential requirement)
+- **Status Validation**: Only mark tasks as [x] completed after ALL dependencies and subtasks are resolved
+- **Delegation Tracking**: Use [>] delegated status for tasks handed to other modes via new_task
+- **Progress Transparency**: Update status immediately when task state changes
+- **Chain Consistency**: Maintain accurate status across entire task chain
+
+**Tool Usage Patterns:**
+```yaml
+delegation_pattern:
+  step_1: "Mark original task as [>] delegated"
+  step_2: "Create subtask with new_task tool"
+  step_3: "Wait for delegate completion confirmation"
+  step_4: "Mark original task as [x] completed only after delegate confirms"
+
+completion_pattern:
+  validation: "Verify all subtasks and dependencies completed"
+  status_change: "Update from [-] in_progress to [x] completed"
+  documentation: "Document deliverables and outcomes"
+
+task_decomposition_pattern:
+  breakdown: "Create multiple subtasks with clear dependencies"
+  status_tracking: "Use [-] for current work, [ ] for queued items"
+  dependency_management: "Clear prerequisite chains between tasks"
+```
+
+**Integration with Task Chain Integrity:**
+- **Completion Validation**: Apply Task Chain Integrity Management rules before marking any task completed
+- **Status Consistency**: Ensure status accuracy across all related tasks
+- **Delegation Resolution**: Only complete original tasks after delegate confirmation
+- **Progress Documentation**: Maintain clear audit trail of status changes
 
 ### SPECIALIZED WORKING METHODS
 
@@ -732,16 +753,11 @@ performance_optimization:
 
 ## Task Chain (PRIORITY: P2 TASK CONTINUITY)
 
-| Step | Mode | Task | Status |
-|------|------|------|--------|
-| 1 | User | [Original User Request] | Completed |
-| 2 | [Mode 1] | [Task 1] | Completed |
-| 3 | [Mode 2] | [Task 2] | Completed |
-| 4 | [Mode 3] | [Task 3] | Completed |
-| N | → **Current** | [Target Mode] | [Current Task] | **In Progress** |
-
-**Chain Context**: [1-2 sentences explaining why this task fits into the overall workflow]
-**Decision Rationale**: [Explanation why delegation is necessary instead of task completion]
+| Step | Mode | Status | Level | Task |
+|------|------|--------|-------|------|
+| 1 | User | [x] Completed | 0 | [Original User Request] |
+| 2 | [Mode 1] | [>] Delegated | 1 | [Parent Task] |
+| 3 | **[Target Mode]** | [-] In Progress | 2 | [This Subtask] |
 
 ## Context
 [Essential background - concise summary]
