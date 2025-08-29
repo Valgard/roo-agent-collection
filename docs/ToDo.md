@@ -42,16 +42,19 @@
   - Kritisch für korrekte Aufgabenverfolgung und Task-Chain-Integrität
   - Verhindert vorzeitiges Markieren von Aufgaben als abgeschlossen
   - Gewährleistet ordnungsgemäße Workflow-Fortsetzung
-
-- **[P2]** Wenn zum Team Lead delegiert werden soll, dann vorher prüfen, ob nicht vorher schon der Team Lead dran war
-  - Wenn ja, dann die Aufgabe beenden und die Delegation zurück an den Team Lead veranlassen
-  - Verhindert Regressionen des Team Lead Modus
-  - Kritisch für korrekten Workflow und verhindert Endlosschleifen
   - **Implementation**: Task Chain Management mit [>] Delegated Status, Parent-Child Hierarchie und Chain-of-Thought Protokoll in [`global-instructions.md`](global-instructions.md)
   - **73Token-Optimierung**: Bei vollständiger Funktionalität und Prompt Engineering Guide-Konformität
 
+- **[P2]** Team Lead Modus Exklusivität und Task Chain Rückgabe
+  - **Ein Team Lead Prinzip**: Es darf nur eine offene Aufgabe im Team Lead Modus gleichzeitig geben
+  - **Task Chain Rückgabe**: Wenn ein weiterer Team Lead benötigt wird, wird das Problem die komplette Task Chain bis zum ursprünglichen Team Lead zurückgegeben
+  - **Koordinationsverantwortung**: Der ursprüngliche Team Lead übernimmt die Koordination und Problemlösung für alle nachgelagerten Team Lead Anforderungen
+  - **Regressions-Vermeidung**: Verhindert Team Lead Regressionen durch klare Verantwortungshierarchie in der Task Chain
+  - **Endlosschleifen-Schutz**: Maximale Task Chain Tiefe mit automatischer Rückgabe zum ursprünglichen Team Lead bei Überschreitung
+  - Kritisch für korrekten Workflow und verhindert Endlosschleifen durch strukturierte Task Chain Verwaltung
+
 - **[P2]** Prompt für das Komprimieren des Kontextes anpassen
-  - Die Original-Aufgabe darf nicht entfernt werden
+  - Die Original-Aufgabe mit allen Angaben darf nicht entfernt werden
   - Angaben zu Tools dürfen nicht verloren gehen
   - Kritisch für Aufgabenkontinuität und Kontexterhaltung
 
