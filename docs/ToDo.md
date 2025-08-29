@@ -6,9 +6,10 @@
   - Kritisch für Systemperformance und Wartbarkeit
   - Beeinträchtigt Benutzerfreundlichkeit und Entwicklungsgeschwindigkeit
 
-- **[P1]** Die User Communication Language sollte die in RooCode eingestellte Sprache sein
+- **[P1]** ✅ **IMPLEMENTIERT ABER NOCH NICHT GETESTET** - Die User Communication Language sollte die in RooCode eingestellte Sprache sein
   - Kritisch für konsistente Benutzererfahrung
-  - Bereits in global instructions implementiert, aber Durchsetzung erforderlich
+  - Language Guidelines in [`global-instructions.md`](global-instructions.md) flexibel gestaltet - nutzt konfigurierte RooCode-Spracheinstellung
+  - Minimale Token-Änderung implementiert, RooCode v3.9.1+ Sprachweiterleitung wird genutzt
 
 - **[P1]** Aufgaben, die das Token-Limit sprengen könnten, sollten in Unteraufgaben (auch im selben Modus) aufgeteilt werden
   - Verhindert Context-Window-Overflow und Systemausfälle

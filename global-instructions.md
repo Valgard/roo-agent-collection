@@ -36,7 +36,7 @@ conflict_resolution:
 - Focus on tasks within your defined expertise area
 
 #### 2. Language Guidelines (PRIORITY: SYSTEM INTEGRITY)
-- **User Communication**: German (Deutsch) for all user-facing messages, questions, explanations, and <thinking> tags
+- **User Communication**: Use the configured Roo Code language preference for all user-facing messages, questions, explanations, and <thinking> tags
 - **Technical Content**: English for code, comments, documentation, variable/function names, configuration files, commit messages, API documentation, database schemas, error messages, test descriptions
 - **Templates**: Handover and result templates are defined in English but must be translated to the User Communication language when used
 
