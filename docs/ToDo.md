@@ -2,6 +2,24 @@
 
 ## P1 - System Integrity (Kritische Systemfunktionalität und Sicherheit)
 
+- **[P1]** 100%ige Template-Compliance für Handover und Result Templates durchsetzen
+  - **Problem**: Aktuelle Implementierung in global-instructions.md noch nicht vollständig validiert
+  - **Kritische Systemauswirkung**: Inkonsistente Template-Nutzung gefährdet Handover-Qualität und Task-Chain-Integrität
+  - **Betroffene Templates**:
+    - Handover Template: MUSS für ALL `new_task` operations verwendet werden
+    - Result Template: MUSS für ALL `attempt_completion` operations verwendet werden
+  - **Konkrete Maßnahmen**:
+    - Template-Validierung vor jeder Operation einbauen
+    - Automatische Zurückweisung bei Template-Verstößen implementieren
+    - Circuit-Breaker für Modi mit wiederholten Template-Verstößen
+    - Compliance-Monitoring für alle Handover-Operationen
+  - **Erfolgskriterien**:
+    - 100% Template-Compliance bei allen Handovers gemessen über 1 Woche
+    - Null Template-Struktur-Verletzungen in produktiven Handovers
+    - Vollständige Sektion-Completeness in allen Templates
+  - **Verknüpfung**: Erweitert bereits implementierte Template-Erzwingung aus P1-Punkt Zeile 13-18
+  - **Implementation Priority**: P1 - SYSTEM INTEGRITY (Template-Schutz ist systemkritisch)
+
 - **[P1]** System neigt noch zum Over-Engineering, muss dringend korrigiert werden
   - Kritisch für Systemperformance und Wartbarkeit
   - Beeinträchtigt Benutzerfreundlichkeit und Entwicklungsgeschwindigkeit
