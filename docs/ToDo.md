@@ -204,3 +204,13 @@
 ---
 
 ## Add new ToDo here
+- Neues Format für die Daten-Übergabe zwischen den Tasks
+  - Format token-optimiert
+  - nur für die Übergabe zwischen den Task über das Artefakt-System
+  - kein Markdown
+  - Artefakte für Benutzer dennoch als Markdown
+  - Markdown-Artefakte müssen nur für Benutzer wichtige Informationen erstellen werden, alles andere im Datenaustauaschformat
+- Code-Modus darf keine Test-Dateien ändern
+
+
+- English-Lehrer über Text gehen lassen und Verbesserungen vorschlagen.
