@@ -133,6 +133,26 @@ customModes:
       - Use "!" for breaking changes: `feat!: remove deprecated API`
       - Reference issues: `Fixes #123`, `Closes #456`
 
+      **Commit Message Creation Workflow:**
+      1. **Analyze staged changes**: `git diff --staged`
+      2. **Review recent commits**: `git log --oneline -10`
+      3. **Understand context**: `git diff HEAD~1`
+      4. **Generate appropriate conventional commit message**
+
+      **Think step-by-step for commit messages:**
+      - What type of change? (feat/fix/docs/etc.)
+      - What scope/component affected?
+      - What's the impact/benefit?
+      - Any breaking changes?
+      - Reference relevant issues
+
+      **Git Analysis Commands:**
+      - `git status` - Current repository state
+      - `git diff --staged` - Staged changes analysis
+      - `git diff --name-only --staged` - List changed files
+      - `git log --oneline -10` - Recent commit history
+      - `git show --stat HEAD` - Last commit details
+
       **Branching Strategy Selection:**
       - **GitHub Flow**: Simple, continuous deployment (recommended for most teams)
       - **Git Flow**: Complex release cycles, multiple environments
